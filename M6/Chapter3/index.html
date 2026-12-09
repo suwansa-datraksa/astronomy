@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ระบบสุริยะ | วิทยาศาสตร์โลกและอวกาศ ม.4–6</title>
+  <meta name="description"
+    content="สื่อการเรียนการสอนเรื่องระบบสุริยะ สำหรับวิชาวิทยาศาสตร์โลกและอวกาศ ระดับชั้นมัธยมศึกษาปีที่ 4–6 จัดทำโดย ครูสุวรรณษา เดชรักษา" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700;800&family=Prompt:wght@400;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- ===== HERO HEADER ===== -->
+  <header class="hero">
+    <div class="hero-bg">
+      <div class="stars-layer s1"></div>
+      <div class="stars-layer s2"></div>
+      <div class="stars-layer s3"></div>
+      <div class="sun-glow"></div>
+    </div>
+    <div class="hero-content">
+      <p class="subject-label">วิทยาศาสตร์โลกและอวกาศ ม.4–6</p>
+      <h1 class="hero-title">ระบบสุริยะ</h1>
+      <p class="hero-subtitle">Solar System</p>
+      <p class="teacher-credit">จัดทำโดย <strong>ครูสุวรรณษา เดชรักษา</strong></p>
+    </div>
+    <!-- Nav tabs -->
+    <nav class="tab-nav" id="tabNav">
+      <button class="tab-btn active" data-tab="origin" id="btn-origin">กำเนิดระบบสุริยะ</button>
+      <button class="tab-btn" data-tab="zones" id="btn-zones">การแบ่งเขตบริวาร</button>
+      <button class="tab-btn" data-tab="sun" id="btn-sun">โครงสร้างดวงอาทิตย์</button>
+      <button class="tab-btn" data-tab="phenomena" id="btn-phenomena">ปรากฏการณ์บนดวงอาทิตย์</button>
+    </nav>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main-content">
+
+    <!-- ========================================================
+         TAB 1 : กำเนิดระบบสุริยะ
+    ======================================================== -->
+    <section class="tab-panel active" id="tab-origin">
+      <div class="section-header">
+        <span class="section-icon">🌌</span>
+        <div>
+          <h2>กำเนิดระบบสุริยะ</h2>
+          <p>Origin of the Solar System</p>
+        </div>
+      </div>
+
+      <!-- Info summary cards -->
+      <div class="info-cards">
+        <div class="info-card">
+          <div class="info-card-icon">📅</div>
+          <div class="info-card-title">อายุระบบสุริยะ</div>
+          <div class="info-card-value">~4,600 ล้านปี</div>
+          <div class="info-card-desc">นับจากการยุบตัวของเนบิวลาสุริยะ</div>
+        </div>
+        <div class="info-card">
+          <div class="info-card-icon">☁️</div>
+          <div class="info-card-title">ต้นกำเนิด</div>
+          <div class="info-card-value">เนบิวลาสุริยะ</div>
+          <div class="info-card-desc">กลุ่มแก๊สและฝุ่นที่ยุบตัวจากแรงโน้มถ่วง</div>
+        </div>
+        <div class="info-card">
+          <div class="info-card-icon">⚛️</div>
+          <div class="info-card-title">กระบวนการหลัก</div>
+          <div class="info-card-value">Nuclear Fusion</div>
+          <div class="info-card-desc">H + H → He เป็นพลังงานของดวงอาทิตย์</div>
+        </div>
+        <div class="info-card">
+          <div class="info-card-icon">🌍</div>
+          <div class="info-card-title">จำนวนดาวเคราะห์</div>
+          <div class="info-card-value">8 ดวง</div>
+          <div class="info-card-desc">ตั้งแต่ดาวพุธ ถึง ดาวเนปจูน</div>
+        </div>
+      </div>
+
+      <!-- ===== 2D TIMELINE ANIMATION ===== -->
+      <div class="timeline-section">
+        <h3 class="sub-heading">วิวัฒนาการและกำเนิดระบบสุริยะ <span class="badge">2D Animation</span></h3>
+
+        <!-- Timeline slider controls -->
+        <div class="timeline-controls">
+          <button class="tl-btn" id="tl-prev" type="button" aria-label="ขั้นก่อนหน้า">&#9664;</button>
+          <div class="tl-track-wrap">
+            <div class="tl-track">
+              <div class="tl-progress" id="tlProgress"></div>
+              <div class="tl-dots" id="tlDots"></div>
+            </div>
+          </div>
+          <button class="tl-btn" id="tl-next" type="button" aria-label="ขั้นถัดไป">&#9654;</button>
+          <button class="tl-auto-btn" id="tl-auto" type="button">▶ เล่นอัตโนมัติ</button>
+        </div>
+        <input type="range" id="timelineSlider" min="0" max="6" value="0" step="1" class="tl-range" />
+
+        <!-- Animation stage display -->
+        <div class="anim-stage" id="animStage">
+          <!-- Canvas for animation -->
+          <canvas id="animCanvas" width="800" height="400"></canvas>
+          <!-- Stage label -->
+          <div class="stage-info" id="stageInfo">
+            <div class="stage-meta">
+              <div class="stage-step" id="stageStep">ขั้น 1/7</div>
+              <span class="stage-time" id="stageTime">~4,600 ล้านปีก่อน</span>
+            </div>
+            <h4 class="stage-title" id="stageTitle">เนบิวลาสุริยะ</h4>
+            <p class="stage-desc" id="stageDesc">กลุ่มแก๊ส (ไฮโดรเจน ฮีเลียม) และฝุ่นในอวกาศ
+              เริ่มยุบตัวเนื่องจากแรงโน้มถ่วง เมื่อประมาณ 4,600 ล้านปีก่อน</p>
+          </div>
+        </div>
+
+        <!-- Timeline event chips -->
+        <div class="tl-events" id="tlEvents"></div>
+      </div>
+
+      <!-- Nebular hypothesis text -->
+      <div class="content-box">
+        <h3 class="sub-heading">สมมติฐานเนบิวลา (Nebular Hypothesis)</h3>
+        <p>ทฤษฎีที่ได้รับการยอมรับมากที่สุดในปัจจุบันคือ <strong>สมมติฐานเนบิวลา (Solar Nebular Hypothesis)</strong>
+          ซึ่งเชื่อว่าระบบสุริยะเกิดจากการยุบตัวของกลุ่มเมฆแก๊สและฝุ่นที่เรียกว่า <em>เนบิวลาสุริยะ (Solar Nebula)</em>
+        </p>
+        <ul class="content-list">
+          <li><strong>การยุบตัวของเนบิวลาสุริยะ</strong> ระบบสุริยะเริ่มต้นจาก <strong>เนบิวลาสุริยะ (Solar
+              Nebula)</strong> ซึ่งประกอบด้วยฝุ่นและแก๊ส (ส่วนใหญ่เป็นไฮโดรเจนและฮีเลียม)
+            แรงโน้มถ่วงทำให้เนบิวลานี้เกิดการยุบตัวและหมุนรอบตัวเอง</li>
+          <li><strong>การก่อตัวของดวงอาทิตย์</strong> มวลส่วนใหญ่ของเนบิวลา (ประมาณร้อยละ 99.8)
+            จะรวมตัวกันที่บริเวณใจกลางกลายเป็น <strong>ดวงอาทิตย์ก่อนเกิด
+              (Protosun)</strong> ส่วนสสารที่เหลือจะรวมตัวเป็นแผ่นจานแบนๆ หมุนวนรอบดวงอาทิตย์ก่อนเกิด เรียกว่า
+            <strong>จานกำเนิดดาวเคราะห์ (Protoplanetary Disk)</strong>
+          </li>
+          <li><strong>การแบ่งเขตตามอุณหภูมิ</strong> ภายในจานกำเนิดดาวเคราะห์ สสารที่มีจุดหลอมเหลวสูง (ธาตุหนัก)
+            จะรวมตัวกันในบริเวณใกล้ดวงอาทิตย์ ส่วนสสารที่มีจุดหลอมเหลวต่ำ (แก๊สและน้ำแข็ง)
+            จะถูกผลักออกไปรวมตัวกันในบริเวณที่ไกลออกไปซึ่งมีอุณหภูมิต่ำกว่า
+          </li>
+          <li><strong>กระบวนการพอกพูนมวล</strong> สสารในจานกำเนิดดาวเคราะห์เกิดการชนกันและรวมตัวกันด้วยแรงโน้มถ่วง
+            เรียกว่า <strong>การพอกพูนมวล (Accretion)</strong> จนเกิดเป็นก้อนของแข็งขนาดใหญ่ที่เรียกว่า
+            <strong>วัตถุดาวเคราะห์ (Planetesimal)</strong> ซึ่งจะพัฒนาต่อไปเป็น <strong>ดาวเคราะห์ก่อนเกิด
+              (Protoplanet)</strong>
+          </li>
+          <li><strong>การกำเนิดดาวเคราะห์ชั้นใน</strong> ในบริเวณใกล้ดวงอาทิตย์
+            วัตถุดาวเคราะห์ที่เป็นของแข็งและมีจุดหลอมเหลวสูงจะรวมตัวกันจนมีขนาดใหญ่ขึ้น กลายเป็น <strong>ดาวเคราะห์หิน
+              (Rocky Planet)</strong> หรือดาวเคราะห์ชั้นใน 4 ดวง ได้แก่ ดาวพุธ ดาวศุกร์ โลก และดาวอังคาร </li>
+          <li><strong>การกำเนิดดาวเคราะห์ชั้นนอก</strong> ในบริเวณที่ไกลออกไป
+            สสารที่มีจุดหลอมเหลวต่ำจะรวมตัวกับฝุ่นกลายเป็นดาวเคราะห์ขนาดใหญ่ที่มีองค์ประกอบส่วนใหญ่เป็นแก๊สไฮโดรเจนและฮีเลียม
+            เรียกว่า <strong>ดาวเคราะห์แก๊สยักษ์ (Gas Giant Planet)</strong> (ได้แก่ ดาวพฤหัสบดี)
+            ส่วนที่อยู่ไกลออกไปอีกจะรวมตัวเป็น <strong>ดาวเคราะห์น้ำแข็งยักษ์ (Ice Giant Planet)</strong> (ได้แก่
+            ดาวยูเรนัสและเนปจูน)
+          </li>
+          <li><strong>การเกิดแถบดาวเคราะห์น้อยและส่วนอื่น ๆ</strong>
+            สสารที่เหลือจากการก่อตัวของดาวเคราะห์ชั้นในแต่ถูกแรงโน้มถ่วงของดาวพฤหัสบดีรบกวนจนไม่สามารถรวมตัวเป็นดาวเคราะห์ได้
+            จะกลายเป็น <strong>แถบดาวเคราะห์น้อย (Asteroid Belt)</strong>
+            สสารที่เหลือจะรวมตัวกันเป็น <strong>แถบไคเปอร์ (Kuiper Belt)</strong> และ <strong>เมฆออร์ต (Oort
+              Cloud)</strong>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         TAB 2 : การแบ่งเขตบริวารรอบดวงอาทิตย์
+    ======================================================== -->
+    <section class="tab-panel" id="tab-zones">
+      <div class="section-header">
+        <span class="section-icon">🪐</span>
+        <div>
+          <h2>การแบ่งเขตบริวารรอบดวงอาทิตย์</h2>
+          <p>Zones of the Solar System</p>
+        </div>
+      </div>
+
+      <p class="intro-text">เลื่อนเมาส์ / แตะ ที่วัตถุต่างๆ ในแผนที่ระบบสุริยะเพื่อดูข้อมูล • คลิกการ์ดเขตด้านล่างเพื่อเน้นเขตบริวาร</p>
+
+      <!-- Interactive Solar System Model -->
+      <div class="solar-model-wrap" id="solarWrap">
+        <div class="sim-toolbar" id="solarToolbar">
+          <div class="sim-toolbar-left">
+            <button class="sim-btn" id="solarPlayPause" type="button" aria-pressed="false">⏸ หยุด</button>
+            <button class="sim-btn active" id="solarTogglePaths" type="button" aria-pressed="true">เส้นแนวการเคลื่อนที่: แสดง</button>
+            <button class="sim-btn active" id="solarToggleLabels" type="button" aria-pressed="true">ชื่อวัตถุ: แสดง</button>
+          </div>
+          <div class="sim-speed-group" role="group" aria-label="ความเร็วการจำลอง">
+            <span class="sim-speed-label">ความเร็ว</span>
+            <button class="sim-speed-btn" type="button" data-speed="0.5">0.5×</button>
+            <button class="sim-speed-btn active" type="button" data-speed="1">1×</button>
+            <button class="sim-speed-btn" type="button" data-speed="2">2×</button>
+          </div>
+        </div>
+        <canvas id="solarCanvas" width="900" height="520"></canvas>
+        <div class="sim-footnote">โคจรทวนเข็มนาฬิกา (มองจากขั้วเหนือดวงอาทิตย์) • ระยะและขนาดปรับมาตราส่วนเพื่อการเรียนรู้</div>
+        <div class="solar-tooltip" id="solarTooltip"></div>
+      </div>
+
+      <!-- Zone legend -->
+      <div class="zone-legend">
+        <div class="zone-card" data-zone="inner" style="--zc:#FF6B35" tabindex="0" role="button">
+          <div class="zone-dot"></div>
+          <div>
+            <strong>เขตดาวเคราะห์ชั้นใน</strong>
+            <p>ดาวพุธ ดาวศุกร์ โลก ดาวอังคาร</p>
+          </div>
+        </div>
+        <div class="zone-card" data-zone="asteroid" style="--zc:#F7931E" tabindex="0" role="button">
+          <div class="zone-dot"></div>
+          <div>
+            <strong>แถบดาวเคราะห์น้อย</strong>
+            <p>ระหว่างดาวอังคาร กับ ดาวพฤหัสบดี</p>
+          </div>
+        </div>
+        <div class="zone-card" data-zone="outer" style="--zc:#4A90D9" tabindex="0" role="button">
+          <div class="zone-dot"></div>
+          <div>
+            <strong>เขตดาวเคราะห์ชั้นนอก</strong>
+            <p>ดาวพฤหัสบดี ดาวเสาร์ ดาวยูเรนัส ดาวเนปจูน</p>
+          </div>
+        </div>
+        <div class="zone-card" data-zone="kuiper" style="--zc:#7ED6DF" tabindex="0" role="button">
+          <div class="zone-dot"></div>
+          <div>
+            <strong>เขตดาวหาง (แถบไคเปอร์ & เมฆออร์ต)</strong>
+            <p>พลูโต ดาวหาง วัตถุพ้นดาวเนปจูน</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Zone data table -->
+      <div class="content-box">
+        <h3 class="sub-heading">ข้อมูลเปรียบเทียบเขตบริวาร</h3>
+        <p style="font-size:0.9rem;color:var(--text-sec);line-height:1.8;font-style:italic;">1 AU คือ หน่วยดาราศาสตร์
+          (Astronomical Unit) เท่ากับ ระยะห่างระหว่างโลกกับดวงอาทิตย์ ประมาณ 150 ล้านกิโลเมตร</p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>เขต</th>
+                <th>สมาชิกหลัก</th>
+                <th>ลักษณะ</th>
+                <th>ระยะห่างจากดวงอาทิตย์</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="zone-badge inner">ดาวเคราะห์ชั้นใน</span></td>
+                <td>ดาวพุธ ดาวศุกร์ โลก ดาวอังคาร</td>
+                <td>หิน โลหะ ไม่มีวงแหวน มีดาวบริวารน้อย</td>
+                <td>0.4 – 1.5 AU</td>
+              </tr>
+              <tr>
+                <td><span class="zone-badge asteroid">แถบดาวเคราะห์น้อย</span></td>
+                <td>เซเรส เวสตา พัลลาส</td>
+                <td>ซากดาวเคราะห์ก้อนหินที่ไม่รวมตัวกัน</td>
+                <td>2.2 – 3.3 AU</td>
+              </tr>
+              <tr>
+                <td><span class="zone-badge outer">ดาวเคราะห์ชั้นนอก</span></td>
+                <td>ดาวพฤหัส ดาวเสาร์ ดาวยูเรนัส ดาวเนปจูน</td>
+                <td>แก๊สยักษ์/น้ำแข็งยักษ์ มีวงแหวน มีดาวบริวารมาก</td>
+                <td>5 – 30 AU</td>
+              </tr>
+              <tr>
+                <td><span class="zone-badge kuiper">แถบไคเปอร์</span></td>
+                <td>พลูโต เอริส ฮอเมีย</td>
+                <td>วัตถุน้ำแข็ง ซากจากการก่อตัวของระบบสุริยะ</td>
+                <td>30 – 50 AU</td>
+              </tr>
+              <tr>
+                <td><span class="zone-badge oort">เมฆออร์ต (Oort Cloud)</span></td>
+                <td>ดาวหาง</td>
+                <td>กลุ่มวัตถุน้ำแข็งทรงกลมรอบระบบสุริยะ</td>
+                <td>2,000 – 100,000 AU</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         TAB 3 : โครงสร้างดวงอาทิตย์
+    ======================================================== -->
+    <section class="tab-panel" id="tab-sun">
+      <div class="section-header">
+        <span class="section-icon">☀️</span>
+        <div>
+          <h2>โครงสร้างของดวงอาทิตย์</h2>
+          <p>Structure of the Sun</p>
+        </div>
+      </div>
+
+      <p class="intro-text">เลื่อนเมาส์ / แตะ ที่ชั้นต่างๆ ของดวงอาทิตย์เพื่อดูข้อมูล</p>
+
+      <!-- Sun structure model -->
+      <div class="sun-model-wrap">
+        <canvas id="sunCanvas" width="700" height="500"></canvas>
+        <div class="sun-tooltip" id="sunTooltip"></div>
+      </div>
+
+      <!-- Layer cards -->
+      <div class="layer-cards">
+        <div class="layer-card" data-layer="0" style="--lc:#FF2D00" tabindex="0" role="button">
+          <div class="layer-num">1</div>
+          <div>
+            <strong>แก่น (Core)</strong>
+            <p>~15 ล้าน K | ปฏิกิริยานิวเคลียร์ฟิวชัน H→He</p>
+          </div>
+        </div>
+        <div class="layer-card" data-layer="1" style="--lc:#FF6600" tabindex="0" role="button">
+          <div class="layer-num">2</div>
+          <div>
+            <strong>เขตการแผ่รังสี (Radiative Zone)</strong>
+            <p>~7–15 ล้าน K | พลังงานเดินทางโดยโฟตอน ใช้เวลา 100,000 ปี</p>
+          </div>
+        </div>
+        <div class="layer-card" data-layer="2" style="--lc:#FF9500" tabindex="0" role="button">
+          <div class="layer-num">3</div>
+          <div>
+            <strong>เขตการพาความร้อน (Convective Zone)</strong>
+            <p>~2 ล้าน K | พลาสมาร้อนลอยขึ้น เย็นลงจมลง แบบพาความร้อน</p>
+          </div>
+        </div>
+        <div class="layer-card" data-layer="3" style="--lc:#FFB800" tabindex="0" role="button">
+          <div class="layer-num">4</div>
+          <div>
+            <strong>โฟโตสเฟียร์ (Photosphere)</strong>
+            <p>~5,800 K | ผิวที่มองเห็น มีแกรนูล และจุดมืด</p>
+          </div>
+        </div>
+        <div class="layer-card" data-layer="4" style="--lc:#FF7043" tabindex="0" role="button">
+          <div class="layer-num">5</div>
+          <div>
+            <strong>โครโมสเฟียร์ (Chromosphere)</strong>
+            <p>4,500–25,000 K | ชั้นสีแดงบาง มองเห็นเวลาสุริยุปราคา</p>
+          </div>
+        </div>
+        <div class="layer-card" data-layer="5" style="--lc:#FFAB76" tabindex="0" role="button">
+          <div class="layer-num">6</div>
+          <div>
+            <strong>โคโรนา (Corona)</strong>
+            <p>~1–3 ล้าน K | บรรยากาศชั้นนอกสุด มองเห็นเวลาสุริยุปราคา</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         TAB 4 : ปรากฏการณ์บนดวงอาทิตย์
+    ======================================================== -->
+    <section class="tab-panel" id="tab-phenomena">
+      <div class="section-header">
+        <span class="section-icon">🔥</span>
+        <div>
+          <h2>ปรากฏการณ์บนดวงอาทิตย์</h2>
+          <p>Solar Phenomena</p>
+        </div>
+      </div>
+
+      <div class="phenomena-grid">
+
+        <div class="phenom-card" id="phCard1">
+          <div class="phenom-anim" id="animSunspot">
+            <canvas class="phenom-canvas" id="canvasSunspot" width="340" height="190"></canvas>
+          </div>
+          <div class="phenom-body">
+            <span class="phenom-tag">Photosphere • ~3,700 K</span>
+            <h4>จุดมืดดวงอาทิตย์<br><small>Solar Sunspot</small></h4>
+            <p>บริเวณมืดบนโฟโตสเฟียร์ที่มีอุณหภูมิ ~3,700 K (เย็นกว่าบริเวณรอบข้าง ~5,500 K)
+              เกิดจากสนามแม่เหล็กแรงสูงขัดขวางการพาความร้อน มีรอบสังเกตการณ์ <strong>11 ปี</strong></p>
+          </div>
+        </div>
+
+        <div class="phenom-card" id="phCard2">
+          <div class="phenom-anim" id="animFlare">
+            <canvas class="phenom-canvas" id="canvasFlare" width="340" height="190"></canvas>
+          </div>
+          <div class="phenom-body">
+            <span class="phenom-tag">Magnetic Reconnection • X/UV</span>
+            <h4>เปลวสุริยะ<br><small>Solar Flare</small></h4>
+            <p>การระเบิดของรังสีแม่เหล็กไฟฟ้า (รังสี X, UV) ใกล้จุดมืด เกิดจากสนามแม่เหล็กที่บิดและตัดกันใหม่
+              <em>(Magnetic Reconnection)</em> ปล่อยพลังงานมหาศาลออกมาในระยะเวลาสั้น
+            </p>
+          </div>
+        </div>
+
+        <div class="phenom-card" id="phCard3">
+          <div class="phenom-anim" id="animProminence">
+            <canvas class="phenom-canvas" id="canvasProminence" width="340" height="190"></canvas>
+          </div>
+          <div class="phenom-body">
+            <span class="phenom-tag">Plasma Loop • Corona</span>
+            <h4>พวยแก๊ส<br><small>Solar Prominence</small></h4>
+            <p>ห่วงพลาสมาขนาดยักษ์ที่พุ่งขึ้นจากโฟโตสเฟียร์สู่โคโรนา ถูกยึดไว้ด้วยสนามแม่เหล็ก
+              อาจพุ่งสูงได้หลายแสนกิโลเมตร</p>
+          </div>
+        </div>
+
+        <div class="phenom-card" id="phCard4">
+          <div class="phenom-anim" id="animCME">
+            <canvas class="phenom-canvas" id="canvasCME" width="340" height="190"></canvas>
+          </div>
+          <div class="phenom-body">
+            <span class="phenom-tag">Solar Storm • Billion Tons</span>
+            <h4>การพ่นมวลโคโรนา<br><small>Coronal Mass Ejection (CME)</small></h4>
+            <p>การระเบิดครั้งใหญ่ที่พ่นพลาสมาประจุไฟฟ้าและสนามแม่เหล็กพันล้านตันออกสู่อวกาศ ก่อให้เกิด
+              <strong>พายุสุริยะ</strong> กระทบโลก
+            </p>
+          </div>
+        </div>
+
+        <div class="phenom-card" id="phCard5">
+          <div class="phenom-anim" id="animWind">
+            <canvas class="phenom-canvas" id="canvasWind" width="340" height="190"></canvas>
+          </div>
+          <div class="phenom-body">
+            <span class="phenom-tag">Charged Stream • 300–800 km/s</span>
+            <h4>ลมสุริยะ<br><small>Solar Wind</small></h4>
+            <p>กระแสอนุภาคมีประจุ (โปรตอน อิเล็กตรอน) ที่พัดออกจากโคโรนาอย่างต่อเนื่อง ด้วยความเร็ว <strong>300–800
+                กม./วินาที</strong></p>
+          </div>
+        </div>
+
+        <div class="phenom-card" id="phCard6">
+          <div class="phenom-anim" id="animAurora">
+            <canvas class="phenom-canvas" id="canvasAurora" width="340" height="190"></canvas>
+          </div>
+          <div class="phenom-body">
+            <span class="phenom-tag">Magnetosphere • Polar Sky</span>
+            <h4>แสงเหนือ–ใต้ & พายุสุริยะ<br><small>Aurora & Solar Storm</small></h4>
+            <p>เมื่อ CME พุ่งชนสนามแม่เหล็กโลก อนุภาคพลังงานสูงวิ่งตาม field line ลงสู่บรรยากาศขั้วโลก
+              กระตุ้นโมเลกุลแก๊สเกิดแสงสีสวย <strong>(แสงเหนือ-ใต้)</strong> แต่พายุรุนแรงอาจรบกวนดาวเทียม GPS
+              และระบบไฟฟ้า</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p>สื่อการเรียนการสอน เรื่อง <strong>ระบบสุริยะ</strong> | วิชาวิทยาศาสตร์โลกและอวกาศ ม.4–6</p>
+    <p>จัดทำโดย <strong>ครูสุวรรณษา เดชรักษา</strong></p>
+    <p class="footer-ref">อ้างอิงข้อมูลจาก : หนังสือเรียนรายวิชาเพิ่มเติมวิทยาศาสตร์และเทคโนโลยี วิทยาศาสตร์โลกและอวกาศ
+      ม.6 (สสวท.)</p>
+  </footer>
+
+  <!-- Tooltip template (hidden) -->
+  <div class="global-tooltip" id="globalTooltip" role="tooltip" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
