@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ธรณีพิบัติภัย | วิทยาศาสตร์โลกและอวกาศ ม.4–6</title>
+  <meta name="description"
+    content="สื่อการเรียนการสอนเรื่องธรณีพิบัติภัย ได้แก่ ภูเขาไฟระเบิด แผ่นดินไหว และสึนามิ สำหรับนักเรียนระดับมัธยมศึกษาปีที่ 4-6 วิชาวิทยาศาสตร์โลกและอวกาศ" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sarabun:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Kanit:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <!-- MathJax for LaTeX rendering -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        tags: 'ams'
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+      },
+      startup: {
+        ready() {
+          MathJax.startup.defaultReady();
+        }
+      }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" id="MathJax-script" async></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <div class="header-badge">
+        <span class="badge-icon">🌍</span>
+        <div>
+          <div class="badge-subject">วิทยาศาสตร์โลกและอวกาศ ม.4–6</div>
+          <div class="badge-chapter">บทที่ 7</div>
+        </div>
+      </div>
+      <h1 class="site-title">ธรณีพิบัติภัย</h1>
+      <p class="site-subtitle">Geohazard — ภัยพิบัติทางธรณีวิทยา</p>
+      <div class="teacher-credit">จัดทำโดย ครูสุวรรณษา เดชรักษา</div>
+    </div>
+  </header>
+
+  <!-- ===== NAV ===== -->
+  <nav class="main-nav" id="main-nav" role="navigation" aria-label="เมนูหลัก">
+    <div class="nav-inner">
+      <button class="nav-btn active" data-target="intro" id="nav-btn-intro" aria-selected="true">
+        <span class="nav-icon">📖</span><span class="nav-label">บทนำ</span>
+      </button>
+      <button class="nav-btn" data-target="volcano" id="nav-btn-volcano" aria-selected="false">
+        <span class="nav-icon">🌋</span><span class="nav-label">ภูเขาไฟระเบิด</span>
+      </button>
+      <button class="nav-btn" data-target="earthquake" id="nav-btn-earthquake" aria-selected="false">
+        <span class="nav-icon">📳</span><span class="nav-label">แผ่นดินไหว</span>
+      </button>
+      <button class="nav-btn" data-target="tsunami" id="nav-btn-tsunami" aria-selected="false">
+        <span class="nav-icon">🌊</span><span class="nav-label">สึนามิ</span>
+      </button>
+      <button class="nav-btn" data-target="summary" id="nav-btn-summary" aria-selected="false">
+        <span class="nav-icon">📝</span><span class="nav-label">สรุป</span>
+      </button>
+      <button class="nav-btn" data-target="quiz" id="nav-btn-quiz" aria-selected="false">
+        <span class="nav-icon">🧩</span><span class="nav-label">แบบทดสอบ</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main-content" id="main-content">
+
+    <!-- ============================
+       SECTION: INTRO
+       ============================ -->
+    <section class="content-section active" id="section-intro" aria-label="บทนำ">
+      <div class="section-hero intro-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h2 class="section-title">ธรณีพิบัติภัย</h2>
+          <p class="section-subtitle">Geohazard</p>
+          <p class="hero-desc">การศึกษาเพื่อเข้าใจธรรมชาติและปกป้องชีวิต</p>
+        </div>
+      </div>
+      <div class="content-container">
+
+        <div class="intro-box">
+          <h3 class="box-title"><span class="box-icon">🎯</span> จุดประสงค์การเรียนรู้</h3>
+          <ol class="objectives-list">
+            <li>อธิบายสาเหตุและกระบวนการเกิดภูเขาไฟระเบิด</li>
+            <li>สืบค้นและนำเสนอข้อมูลพื้นที่เสี่ยงภัยและผลจากการเกิดภูเขาไฟระเบิด</li>
+            <li>ออกแบบแนวทางเฝ้าระวังและปฏิบัติตนให้ปลอดภัยจากภูเขาไฟระเบิด</li>
+            <li>อธิบายสาเหตุ กระบวนการเกิด ขนาดและความรุนแรงของแผ่นดินไหว</li>
+            <li>สืบค้นพื้นที่เสี่ยงภัยและผลจากการเกิดแผ่นดินไหว</li>
+            <li>ออกแบบแนวทางเฝ้าระวังและปฏิบัติตนให้ปลอดภัยจากแผ่นดินไหว</li>
+            <li>อธิบายสาเหตุและกระบวนการเกิดสึนามิ</li>
+            <li>สืบค้นพื้นที่เสี่ยงภัยและผลจากสึนามิ</li>
+            <li>ออกแบบแนวทางเฝ้าระวังและปฏิบัติตนให้ปลอดภัยจากสึนามิ</li>
+          </ol>
+        </div>
+
+        <div class="intro-text card">
+          <h3 class="box-title"><span class="box-icon">🌐</span> บทนำ</h3>
+          <p>ในปัจจุบันแต่ละบริเวณของโลกยังเผชิญกับพิบัติภัยที่เกิดขึ้นจากกระบวนการเปลี่ยนแปลงทางธรณีวิทยา เช่น
+            <strong>ภูเขาไฟระเบิด แผ่นดินไหว และสึนามิ</strong> เหตุการณ์เหล่านี้เป็นธรณีพิบัติภัย
+            ที่ก่อให้เกิดการสูญเสียชีวิตและทรัพย์สิน</p>
+          <p>นักวิทยาศาสตร์จึงศึกษาถึงสาเหตุ กระบวนการเกิด และผลของธรณีพิบัติภัยดังกล่าว
+            เพื่อทำความเข้าใจธรรมชาติของการเปลี่ยนแปลงที่เกิดขึ้นบนโลก
+            และหาแนวปฏิบัติให้มนุษย์ดำเนินชีวิตอยู่ร่วมกับธรรมชาติได้อย่างปลอดภัย</p>
+        </div>
+
+        <div class="hazard-cards-grid">
+          <div class="hazard-card hazard-volcano" role="button" tabindex="0" onclick="switchSection('volcano')"
+            id="card-volcano">
+            <div class="hazard-card-icon">🌋</div>
+            <h3>ภูเขาไฟระเบิด</h3>
+            <p>Volcanic Eruption</p>
+            <div class="hazard-card-arrow">→</div>
+          </div>
+          <div class="hazard-card hazard-earthquake" role="button" tabindex="0" onclick="switchSection('earthquake')"
+            id="card-earthquake">
+            <div class="hazard-card-icon">📳</div>
+            <h3>แผ่นดินไหว</h3>
+            <p>Earthquake</p>
+            <div class="hazard-card-arrow">→</div>
+          </div>
+          <div class="hazard-card hazard-tsunami" role="button" tabindex="0" onclick="switchSection('tsunami')"
+            id="card-tsunami">
+            <div class="hazard-card-icon">🌊</div>
+            <h3>สึนามิ</h3>
+            <p>Tsunami</p>
+            <div class="hazard-card-arrow">→</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================
+       SECTION: VOLCANO
+       ============================ -->
+    <section class="content-section" id="section-volcano" aria-label="ภูเขาไฟระเบิด">
+      <div class="section-hero volcano-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h2 class="section-title">🌋 ภูเขาไฟระเบิด</h2>
+          <p class="section-subtitle">Volcanic Eruption</p>
+        </div>
+      </div>
+      <div class="content-container">
+
+        <!-- 1. กำเนิด -->
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">🔥</span> กระบวนการเกิดภูเขาไฟระเบิด</h3>
+          <p>ภูเขาไฟระเบิดเกิดจาก <strong>การแทรกดันของหินหนืด (แมกมา)</strong> ขึ้นมาตามส่วนเปราะบาง
+            หรือรอยแตกบนเปลือกโลก เมื่อแมกมาปะทุขึ้นสู่ผิวโลกจะเรียกว่า <strong>ลาวา</strong></p>
+          <div class="key-points">
+            <div class="key-point">
+              <strong>แนวรอยต่อแผ่นธรณีเคลื่อนเข้าหากัน (Convergent)</strong><br>
+              การมุดตัวของแผ่นธรณีทำให้เกิดการหลอมเป็นแมกมา และเคลื่อนที่ขึ้นสู่ผิวโลก
+            </div>
+            <div class="key-point">
+              <strong>แนวรอยต่อแผ่นธรณีเคลื่อนแยกจากกัน (Divergent)</strong><br>
+              บริเวณรอยแตก เปลือกโลกบาง แมกมาแทรกตัวขึ้นมาได้ง่าย
+            </div>
+            <div class="key-point">
+              <strong>จุดร้อน (Hot Spot)</strong><br>
+              บริเวณที่แมกมาปะทุขึ้นภายในแผ่นธรณี ไม่ได้อยู่บริเวณรอยต่อ เช่น หมู่เกาะฮาวาย และอุทยานแห่งชาติเยลโลสโตน
+            </div>
+          </div>
+
+          <div class="image-block">
+            <img src="images/volcano_diagram.png" alt="แผนภาพกายวิภาคภูเขาไฟและกระบวนการเกิด" class="content-image"
+              loading="lazy" />
+            <p class="image-caption">แผนภาพแสดงโครงสร้างภูเขาไฟและกระบวนการปะทุ</p>
+          </div>
+        </div>
+
+        <!-- 2. วงแหวนไฟ -->
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">🗺️</span> วงแหวนไฟ (Ring of Fire)</h3>
+          <p>ภูเขาไฟที่ยังมีการปะทุอยู่บ่อยครั้งกระจายตัวต่อเนื่องบริเวณขอบทวีปรอบมหาสมุทรแปซิฟิก มีลักษณะคล้ายวงแหวน
+            จึงเรียกว่า <strong>"วงแหวนไฟ"</strong></p>
+          <div class="info-banner">
+            <span>🔴</span> ประเทศที่อยู่ในวงแหวนไฟ เช่น ญี่ปุ่น ฟิลิปปินส์ อินโดนีเซีย ชิลี เม็กซิโก อลาสก้า
+          </div>
+          <div class="image-block">
+            <img src="images/ring_of_fire_map.png" alt="แผนที่วงแหวนไฟรอบมหาสมุทรแปซิฟิก" class="content-image"
+              loading="lazy" />
+            <p class="image-caption">แผนที่แสดงวงแหวนไฟ (Ring of Fire) รอบมหาสมุทรแปซิฟิก</p>
+          </div>
+        </div>
+
+        <!-- 3. สิ่งที่ปล่อยออกมา -->
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">💨</span> สิ่งที่ปล่อยออกมาจากภูเขาไฟ</h3>
+          <div class="table-wrapper">
+            <table class="info-table">
+              <thead>
+                <tr>
+                  <th>สิ่งที่ปล่อยออกมา</th>
+                  <th>ลักษณะ</th>
+                  <th>ผลกระทบ</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>ลาวา (Lava)</strong></td>
+                  <td>หินหนืดที่ขึ้นมาถึงผิวโลก อุณหภูมิ 700–1,200°C</td>
+                  <td>เผาไหม้ทุกสิ่งที่ผ่าน ทำลายบ้านเรือนและพืชพันธุ์</td>
+                </tr>
+                <tr>
+                  <td><strong>เถ้าภูเขาไฟ (Volcanic Ash)</strong></td>
+                  <td>อนุภาคขนาดเล็กมาก ร้อนและเคลื่อนที่เร็ว</td>
+                  <td>ปกคลุมพื้นที่ ทำลายระบบทางเดินหายใจ</td>
+                </tr>
+                <tr>
+                  <td><strong>แก๊ส CO₂ และ SO₂</strong></td>
+                  <td>แก๊สพิษที่ลอยอยู่ในอากาศ</td>
+                  <td>เป็นอันตรายต่อทางเดินหายใจ ทำปฏิกิริยากับไอน้ำกลายเป็น<strong>ฝนกรด</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>กระแสไพโรคลาสติก</strong></td>
+                  <td>กลุ่มแก๊สร้อน เถ้า และหินเคลื่อนที่เร็วมาก</td>
+                  <td>อันตรายร้ายแรงที่สุด ทำลายทุกอย่างในเส้นทาง</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="info-banner warning-banner">
+            <span>⚠️</span> แก๊สและเถ้าภูเขาไฟที่แขวนลอยในอากาศยังส่งผลต่อ<strong>การเปลี่ยนแปลงภูมิอากาศโลก</strong>
+            เนื่องจากบดบังแสงอาทิตย์ ทำให้อุณหภูมิลดลง
+          </div>
+        </div>
+
+        <!-- 4. ผลกระทบ -->
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">⚖️</span> ผลกระทบจากภูเขาไฟระเบิด</h3>
+          <div class="two-col">
+            <div class="col-card col-bad">
+              <h4>🔴 โทษ</h4>
+              <ul>
+                <li>ลาวาไหลทำให้เกิดการลุกไหม้</li>
+                <li>เถ้าภูเขาไฟปกคลุมพื้นที่</li>
+                <li>แก๊สพิษทำลายทางเดินหายใจ</li>
+                <li>ฝนกรดจากแก๊ส SO₂</li>
+                <li>ทำให้ภูมิอากาศเปลี่ยนแปลง</li>
+                <li>อาจทำให้เกิดสึนามิ</li>
+              </ul>
+            </div>
+            <div class="col-card col-good">
+              <h4>🟢 ประโยชน์</h4>
+              <ul>
+                <li>แมกมาแข็งตัวเป็นหินอัคนี เช่น บะซอลต์ แอนดีไซต์</li>
+                <li>หินผุพังกลายเป็นดินที่อุดมสมบูรณ์</li>
+                <li>แมกมานำแร่อัญมณีขึ้นมา เช่น คอรันดัม การ์เนต สปิเนล</li>
+                <li>แหล่งอัญมณีในไทย เช่น จันทบุรี ตราด กาญจนบุรี</li>
+                <li>พื้นที่ท่องเที่ยว เช่น เขากระโดง เขาพนมรุ้ง</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. ภูเขาไฟในไทย -->
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">🇹🇭</span> ภูเขาไฟในประเทศไทย</h3>
+          <p>ภูเขาไฟในประเทศไทยเป็น<strong>ภูเขาไฟที่ดับสนิท</strong> แต่ยังมีร่องรอยให้เห็น</p>
+          <div class="location-list">
+            <div class="location-item">
+              <span class="loc-icon">🏔️</span>
+              <div><strong>เขากระโดง และเขาพนมรุ้ง</strong> — จ.บุรีรัมย์ (ปากปล่องภูเขาไฟ)</div>
+            </div>
+            <div class="location-item">
+              <span class="loc-icon">🪨</span>
+              <div><strong>เสาหินที่วัดแสนตุ่ม</strong> — จ.ตราด (โครงสร้างลาวาแข็งตัว)</div>
+            </div>
+            <div class="location-item">
+              <span class="loc-icon">🪨</span>
+              <div><strong>เสาหินบะซอลต์</strong> — จ.บุรีรัมย์</div>
+            </div>
+            <div class="location-item">
+              <span class="loc-icon">🪨</span>
+              <div><strong>เสาหินที่ม่อนหินกอง</strong> — จ.แพร่</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. แนวปฏิบัติ -->
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">🛡️</span> แนวทางการเฝ้าระวังและปฏิบัติตนให้ปลอดภัย</h3>
+
+          <div class="tabs-container" id="volcano-tabs">
+            <div class="tabs-nav">
+              <button class="tab-btn active" data-tab="v-before" id="tab-v-before">⏰ ก่อนเกิด</button>
+              <button class="tab-btn" data-tab="v-during" id="tab-v-during">🚨 ระหว่างเกิด</button>
+              <button class="tab-btn" data-tab="v-after" id="tab-v-after">✅ หลังเกิด</button>
+            </div>
+            <div class="tab-content active" id="v-before">
+              <ol class="safety-list">
+                <li>ศึกษาระบบการเตือนภัยและเส้นทางอพยพของท้องถิ่น</li>
+                <li>ร่วมกันวางแผนการอพยพและจุดนัดพบ</li>
+                <li>เตรียมอุปกรณ์ยังชีพ เช่น ยา อาหาร น้ำ หน้ากากป้องกันฝุ่น แว่นตากันฝุ่น วิทยุ ไฟฉาย แบตเตอรี่สำรอง
+                </li>
+                <li>ศึกษาการปฐมพยาบาลเบื้องต้น</li>
+                <li>ติดตามข่าวสารอยู่เสมอ</li>
+              </ol>
+            </div>
+            <div class="tab-content" id="v-during">
+              <ol class="safety-list">
+                <li>พยายามควบคุมสติ อย่าตื่นตระหนก</li>
+                <li>หลบอยู่ภายในอาคารที่ปิดมิดชิด ใส่เสื้อผ้าให้รัดกุม ใช้ผ้าหรือหน้ากากปิดปากจมูก</li>
+                <li>หากอยู่ในที่โล่ง ให้หลบเข้าในอาคารที่มิดชิดให้เร็วที่สุด</li>
+                <li>หลีกเลี่ยงบริเวณที่ต่ำหรือเป็นแอ่ง (อันตรายจากลาวา)</li>
+                <li>อยู่บริเวณเหนือลม (หลีกเลี่ยงแก๊สพิษ)</li>
+                <li>อยู่ห่างจากปลายแม่น้ำหรือช่องหุบเขา (หลีกเลี่ยงโคลนถล่ม)</li>
+              </ol>
+            </div>
+            <div class="tab-content" id="v-after">
+              <ol class="safety-list">
+                <li>ตรวจสอบตัวเองและบุคคลข้างเคียงว่าได้รับบาดเจ็บหรือไม่</li>
+                <li>ใส่รองเท้าหุ้มส้นเสมอ ป้องกันเศษวัสดุแหลมคม</li>
+                <li>เปิดวิทยุฟังคำแนะนำฉุกเฉิน หลีกเลี่ยงการใช้โทรศัพท์</li>
+                <li>อย่าแพร่ข่าวลือ</li>
+                <li>กลับเข้าพื้นที่เสี่ยงภัยได้เมื่อมีประกาศจากศูนย์เตือนภัยเท่านั้น</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================
+       SECTION: EARTHQUAKE
+       ============================ -->
+    <section class="content-section" id="section-earthquake" aria-label="แผ่นดินไหว">
+      <div class="section-hero earthquake-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h2 class="section-title">📳 แผ่นดินไหว</h2>
+          <p class="section-subtitle">Earthquake</p>
+        </div>
+      </div>
+      <div class="content-container">
+
+        <!-- 1. กลไก -->
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">⚡</span> กลไกการเกิดแผ่นดินไหว</h3>
+          <p>เมื่อแผ่นธรณีเคลื่อนที่จะเกิดการเสียดสีและ/หรือชนกัน ทำให้เกิด <strong>ความเค้น (Stress)</strong>
+            กระทำต่อหินในแผ่นธรณี และหินจะสะสมพลังงานไว้</p>
+          <div class="concept-flow">
+            <div class="flow-step">
+              <div class="flow-icon">⬅️➡️</div>
+              <div class="flow-label">แผ่นธรณีเคลื่อนที่<br>เข้าหากัน/เสียดสีกัน</div>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step">
+              <div class="flow-icon">🪨</div>
+              <div class="flow-label">หินรับ<strong>ความเค้น</strong><br>เกิด<strong>ความเครียด</strong><br>(โค้งงอ)
+              </div>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step">
+              <div class="flow-icon">💥</div>
+              <div class="flow-label">หินแตกหัก<br>ปลดปล่อยพลังงาน<br>เป็นคลื่นไหวสะเทือน</div>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step">
+              <div class="flow-icon">🌍</div>
+              <div class="flow-label">พื้นผิวโลก<br>สั่นสะเทือน<br>= แผ่นดินไหว</div>
+            </div>
+          </div>
+
+          <div class="definition-box">
+            <div class="def-item">
+              <strong>ความเค้น (Stress)</strong> — แรงที่กระทำต่อพื้นที่ของวัตถุ
+            </div>
+            <div class="def-item">
+              <strong>ความเครียด (Strain)</strong> — การเปลี่ยนรูปร่างของวัตถุเมื่อรับความเค้น
+            </div>
+            <div class="def-item">
+              <strong>ศูนย์เกิดแผ่นดินไหว (Earthquake Focus/Hypocenter)</strong> —
+              บริเวณต้นกำเนิดของคลื่นไหวสะเทือนภายในโลก
+            </div>
+            <div class="def-item">
+              <strong>จุดเหนือศูนย์เกิดแผ่นดินไหว (Epicenter)</strong> —
+              ตำแหน่งบนพื้นผิวโลกที่อยู่เหนือศูนย์กำเนิดแผ่นดินไหวโดยตรง ได้รับผลกระทบมากที่สุด
+            </div>
+          </div>
+
+          <div class="image-block">
+            <img src="images/earthquake_diagram.png" alt="แผนภาพแสดงกลไกการเกิดแผ่นดินไหวและคลื่นไหวสะเทือน"
+              class="content-image" loading="lazy" />
+            <p class="image-caption">แผนภาพแสดงกลไกการเกิดแผ่นดินไหว ศูนย์เกิดแผ่นดินไหว และจุดเหนือศูนย์เกิดแผ่นดินไหว
+            </p>
+          </div>
+        </div>
+
+        <!-- 2. คลื่นไหวสะเทือน -->
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">〰️</span> คลื่นไหวสะเทือน (Seismic Waves)</h3>
+          <div class="wave-cards">
+            <div class="wave-card wave-p">
+              <div class="wave-header">
+                <span class="wave-badge">P</span>
+                <strong>คลื่นปฐมภูมิ (Primary Wave)</strong>
+              </div>
+              <ul>
+                <li>เคลื่อนที่ได้ทั้งในของแข็ง ของเหลว และก๊าซ</li>
+                <li><strong>เร็วที่สุด</strong> ถูกตรวจวัดได้เป็นอันดับแรก</li>
+                <li>เป็นคลื่นตามยาว (อัด-ขยาย ในทิศทางเดียวกับการเคลื่อนที่)</li>
+              </ul>
+            </div>
+            <div class="wave-card wave-s">
+              <div class="wave-header">
+                <span class="wave-badge">S</span>
+                <strong>คลื่นทุติยภูมิ (Secondary Wave)</strong>
+              </div>
+              <ul>
+                <li>เคลื่อนที่ได้เฉพาะในของแข็ง</li>
+                <li><strong>ช้ากว่าคลื่น P</strong> ถูกตรวจวัดเป็นอันดับสอง</li>
+                <li>เป็นคลื่นตามขวาง (เคลื่อนที่ตั้งฉากกับทิศทางการเคลื่อนที่)</li>
+              </ul>
+            </div>
+            <div class="wave-card wave-surface">
+              <div class="wave-header">
+                <span class="wave-badge">L/R</span>
+                <strong>คลื่นพื้นผิว (Surface Waves)</strong>
+              </div>
+              <ul>
+                <li><strong>คลื่นเลิฟ (Love Wave)</strong> — เคลื่อนที่ตามผิวโลกในแนวนอน</li>
+                <li><strong>คลื่นเรย์ลี (Rayleigh Wave)</strong> — เคลื่อนที่แบบวงกลมย้อนทิศ เหมือนคลื่นน้ำ</li>
+                <li><strong>ช้าที่สุด</strong> แต่ก่อความเสียหายมากที่สุดที่ผิวโลก</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="image-block">
+            <img src="images/seismic_waves.png" alt="แผนภาพแสดงประเภทของคลื่นไหวสะเทือน P S Love Rayleigh"
+              class="content-image" loading="lazy" />
+            <p class="image-caption">แผนภาพแสดงประเภทและลักษณะการเคลื่อนที่ของคลื่นไหวสะเทือน</p>
+          </div>
+          <div class="info-banner">
+            <span>📡</span> <strong>เครื่องวัดคลื่นไหวสะเทือน (Seismograph)</strong> ใช้ตรวจวัดคลื่นไหวสะเทือน
+            เพื่อคำนวณหาตำแหน่งศูนย์เกิดแผ่นดินไหว โดยนำข้อมูลจาก<strong>สถานีตรวจวัดอย่างน้อย 3 แห่ง</strong>มาคำนวณ
+          </div>
+        </div>
+
+        <!-- 3. มาตรวัด -->
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">📏</span> มาตรวัดขนาดและความรุนแรง</h3>
+          <div class="two-col">
+            <div class="col-card">
+              <h4>📊 ขนาดแผ่นดินไหว (Magnitude)</h4>
+              <p>วัดจากปริมาณพลังงานที่ปลดปล่อยออกมา แสดงโดยใช้:</p>
+              <ul>
+                <li><strong>มาตราริกเตอร์ ($M_L$, Local Magnitude)</strong> — พัฒนาโดย Charles Francis Richter ปี ค.ศ.
+                  1935 เหมาะสำหรับระยะไม่เกิน 650 km</li>
+                <li><strong>ขนาดโมเมนต์แผ่นดินไหว ($M_w$, Moment Magnitude)</strong> — นิยมใช้ในปัจจุบัน แม่นยำกว่า
+                  วัดได้ทั่วโลก</li>
+              </ul>
+              <div class="formula-block">
+                <p class="formula-label">ความสัมพันธ์ระหว่างขนาดและพลังงาน:</p>
+                <p>แผ่นดินไหวขนาด <strong>5</strong> ปลดปล่อยพลังงาน ≈ 1.8 ล้าน kg ของระเบิด</p>
+                <p>แผ่นดินไหวขนาด <strong>4</strong> ปลดปล่อยพลังงาน ≈ 56,000 kg ของระเบิด</p>
+                <div class="mathjax-box">
+                  $$\log_{10} E = 11.8 + 1.5\,M_S$$
+                  <div class="var-desc">
+                    <p>โดยที่</p>
+                    <ul>
+                      <li>$E$ = พลังงานที่ปลดปล่อยออกมา (หน่วย เออร์ก)</li>
+                      <li>$M_S$ = ขนาดของแผ่นดินไหว (surface-wave magnitude)</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-card">
+              <h4>💥 ความรุนแรง (Intensity)</h4>
+              <p>ผลของแผ่นดินไหวที่คนรู้สึกถึงการสั่นสะเทือน หรือลักษณะความเสียหาย วัดโดย
+                <strong>มาตราเมอร์คัลลีปรับปรุงใหม่ (Modified Mercalli Scale)</strong> แบ่งเป็น 12 ระดับ</p>
+              <p class="note-text">⚠️ ความรุนแรงขึ้นอยู่กับระยะทางจากจุดเหนือศูนย์เกิดแผ่นดินไหว ความลึก
+                และลักษณะพื้นดิน</p>
+            </div>
+          </div>
+
+          <!-- Mercalli Scale Table -->
+          <h4 style="margin-top:1.5rem;">ตาราง 7.1 มาตราเมอร์คัลลีปรับปรุงใหม่</h4>
+          <div class="table-wrapper">
+            <table class="info-table mercalli-table">
+              <thead>
+                <tr>
+                  <th>ระดับ</th>
+                  <th>ลักษณะความรุนแรง</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="level-low">
+                  <td><strong>I</strong></td>
+                  <td>คนไม่รู้สึกถึงการสั่นไหว แต่เครื่องมือตรวจวัดได้</td>
+                </tr>
+                <tr class="level-low">
+                  <td><strong>II</strong></td>
+                  <td>รู้สึกได้เฉพาะบางคน โดยเฉพาะที่อยู่บนอาคารสูง</td>
+                </tr>
+                <tr class="level-low">
+                  <td><strong>III</strong></td>
+                  <td>คนในอาคารรู้สึกสั่นเล็กน้อย เหมือนรถบรรทุกแล่นผ่านไกล ๆ</td>
+                </tr>
+                <tr class="level-low">
+                  <td><strong>IV</strong></td>
+                  <td>รู้สึกเหมือนรถบรรทุกวิ่งชนอาคาร ของในบ้านสั่นไหว</td>
+                </tr>
+                <tr class="level-mid">
+                  <td><strong>V</strong></td>
+                  <td>รู้สึกได้เกือบทุกคน จาน ชาม หน้าต่างอาจแตก ลูกตุ้มนาฬิกาอาจหยุด</td>
+                </tr>
+                <tr class="level-mid">
+                  <td><strong>VI</strong></td>
+                  <td>ทุกคนรู้สึกได้ เครื่องเรือนขนาดใหญ่อาจเคลื่อนที่ เกิดความเสียหายเล็กน้อย</td>
+                </tr>
+                <tr class="level-mid">
+                  <td><strong>VII</strong></td>
+                  <td>อาคารที่ได้มาตรฐานเสียหายบางส่วน อาคารไม่ได้มาตรฐานเสียหายมาก</td>
+                </tr>
+                <tr class="level-high">
+                  <td><strong>VIII</strong></td>
+                  <td>อาคารไม่ได้มาตรฐานพังทลาย อาคารมาตรฐานเสียหายมากที่โครงสร้าง</td>
+                </tr>
+                <tr class="level-high">
+                  <td><strong>IX</strong></td>
+                  <td>อาคารที่ได้มาตรฐานเสียหาย โครงสร้างบิดเบี้ยว บางส่วนพังทลาย</td>
+                </tr>
+                <tr class="level-high">
+                  <td><strong>X</strong></td>
+                  <td>อาคารส่วนใหญ่ถูกทำลาย รางรถไฟบิดงอ</td>
+                </tr>
+                <tr class="level-extreme">
+                  <td><strong>XI</strong></td>
+                  <td>อาคารพังทลายเกือบหมด สะพานถูกทำลาย แผ่นดินแยก ดินถล่ม</td>
+                </tr>
+                <tr class="level-extreme">
+                  <td><strong>XII</strong></td>
+                  <td>ทุกสิ่งถูกทำลาย พื้นดินเป็นลอนคลื่น วัตถุกระเด็นขึ้นในอากาศ</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 4. พื้นที่เสี่ยงภัย -->
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">📍</span> พื้นที่เสี่ยงภัยแผ่นดินไหว</h3>
+          <p>แผ่นดินไหวส่วนใหญ่เกิดบริเวณ<strong>แนวรอยต่อของแผ่นธรณี</strong> เช่น แนววงแหวนไฟ แนวเทือกเขาหิมาลัย
+            แนวเทือกเขาแอลป์</p>
+
+          <h4 class="sub-title">รอยเลื่อนมีพลังในประเทศไทย</h4>
+          <div class="fault-grid">
+            <div class="fault-item">รอยเลื่อนแม่จัน</div>
+            <div class="fault-item">รอยเลื่อนแม่ทา</div>
+            <div class="fault-item">รอยเลื่อนเจดีย์สามองค์</div>
+            <div class="fault-item">รอยเลื่อนศรีสวัสดิ์</div>
+            <div class="fault-item">รอยเลื่อนระนอง</div>
+            <div class="fault-item">รอยเลื่อนคลองมะรุ่ย</div>
+          </div>
+          <div class="info-banner">
+            <span>🔴</span> ภาคเหนือของไทยเป็นพื้นที่เสี่ยงภัยที่มีความรุนแรงมากที่สุดในประเทศ
+            เนื่องจากมีรอยเลื่อนมีพลังกระจายอยู่หนาแน่น
+          </div>
+        </div>
+
+        <!-- 5. แนวปฏิบัติ -->
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">🛡️</span> แนวทางการเฝ้าระวังและปฏิบัติตนให้ปลอดภัย</h3>
+          <div class="tabs-container" id="eq-tabs">
+            <div class="tabs-nav">
+              <button class="tab-btn active" data-tab="eq-before" id="tab-eq-before">⏰ ก่อนเกิด</button>
+              <button class="tab-btn" data-tab="eq-during" id="tab-eq-during">🚨 ระหว่างเกิด</button>
+              <button class="tab-btn" data-tab="eq-after" id="tab-eq-after">✅ หลังเกิด</button>
+            </div>
+            <div class="tab-content active" id="eq-before">
+              <ol class="safety-list">
+                <li>ศึกษาระบบการเตือนภัยและเส้นทางอพยพของท้องถิ่น</li>
+                <li>เตรียมอุปกรณ์ยังชีพ เช่น ยา อาหาร น้ำ วิทยุ ไฟฉาย แบตเตอรี่สำรอง เครื่องมือดับเพลิง</li>
+                <li>ทราบตำแหน่งวาล์วปิดท่อน้ำ สะพานไฟฟ้าสำหรับตัดกระแสไฟ</li>
+                <li>อย่าวางสิ่งของหนักบนชั้นสูง ผูกเครื่องใช้หนักให้แน่นกับพื้นและผนัง</li>
+                <li>สร้างอาคารให้ถูกมาตรฐาน ตรวจสอบโครงสร้างอาคารสม่ำเสมอ</li>
+                <li>วางแผนการอพยพและจุดนัดพบ ซักซ้อมเป็นประจำ</li>
+                <li>ศึกษาการปฐมพยาบาลเบื้องต้น</li>
+                <li>ติดตามข่าวสารอยู่เสมอ</li>
+              </ol>
+            </div>
+            <div class="tab-content" id="eq-during">
+              <ol class="safety-list">
+                <li>อย่าตื่นตกใจ พยายามควบคุมสติ</li>
+                <li><strong>ในอาคาร:</strong> หมอบใต้โต๊ะหรืออยู่ในส่วนที่มีโครงสร้างแข็งแรง ห่างจากประตู หน้าต่าง กระจก
+                  ระเบียง</li>
+                <li><strong>ในอาคารสูง:</strong> หลังแผ่นดินไหวหยุดให้รีบออกจากอาคาร
+                  <strong>ห้ามใช้ลิฟท์โดยเด็ดขาด</strong></li>
+                <li><strong>ที่โล่งแจ้ง:</strong> อยู่ห่างจากอาคารสูง เสาไฟฟ้า สิ่งห้อยแขวน</li>
+                <li>อย่าใช้เทียน ไม้ขีดไฟ หรือสิ่งที่ทำให้เกิดประกายไฟ (อาจมีแก๊สรั่ว)</li>
+                <li><strong>ในรถ:</strong> หยุดรถ อยู่ภายในรถจนการสั่นสะเทือนหยุด</li>
+                <li><strong>ชายทะเล:</strong> อยู่ห่างจากชายฝั่ง เพราะอาจเกิดสึนามิ</li>
+              </ol>
+            </div>
+            <div class="tab-content" id="eq-after">
+              <ol class="safety-list">
+                <li>สำรวจตัวเองและบุคคลข้างเคียงว่าบาดเจ็บหรือไม่ ทำการปฐมพยาบาล</li>
+                <li>ใส่รองเท้าหุ้มส้นเสมอ</li>
+                <li>ตรวจสอบสภาพความเสียหายของบ้านและอาคาร</li>
+                <li>ตรวจสอบแก๊สรั่วด้วยการดมกลิ่น หากรั่วให้ปิดวาล์ว เปิดประตูหน้าต่าง ห้ามจุดไฟ</li>
+                <li>หากอาคารเสียหาย ให้อพยพไปจุดนัดพบทันที</li>
+                <li>ไม่เข้าไปในเขตที่มีความเสียหายสูง หรือบริเวณที่สายไฟขาด</li>
+                <li>เปิดวิทยุฟังคำแนะนำ อย่าแพร่ข่าวลือ</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================
+       SECTION: TSUNAMI
+       ============================ -->
+    <section class="content-section" id="section-tsunami" aria-label="สึนามิ">
+      <div class="section-hero tsunami-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h2 class="section-title">🌊 สึนามิ</h2>
+          <p class="section-subtitle">Tsunami</p>
+        </div>
+      </div>
+      <div class="content-container">
+
+        <!-- 1. ความหมาย -->
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">📖</span> ความหมายของสึนามิ</h3>
+          <div class="vocab-box">
+            <span class="vocab-word">津波 (สึนามิ)</span>
+            <p>คำในภาษาญี่ปุ่น แปลว่า <strong>"คลื่นท่าเรือ"</strong> เนื่องจากเป็นคลื่นที่สร้างความเสียหายรุนแรง
+              โดยเฉพาะบริเวณท่าเรือของหมู่บ้านชาวประมงในญี่ปุ่น</p>
+          </div>
+          <div class="info-banner">
+            <span>📅</span> สึนามิในไทย พ.ศ. 2547: เกิดขึ้นวันที่ 26 ธันวาคม พ.ศ. 2547 ในมหาสมุทรอินเดีย
+            สร้างความเสียหายอย่างหนักบริเวณชายฝั่งทะเลอันดามันของประเทศไทย
+          </div>
+        </div>
+
+        <!-- 2. กระบวนการเกิด -->
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">🌊</span> กระบวนการเกิดสึนามิ</h3>
+          <p>สึนามิเกิดจากการแทนที่ของ<strong>มวลน้ำปริมาณมากอย่างเฉียบพลัน</strong>
+            ทำให้เกิดระลอกคลื่นแผ่กระจายออกไปทุกทิศทาง</p>
+
+          <h4 class="sub-title">สาเหตุที่ทำให้เกิดสึนามิ</h4>
+          <div class="cause-list">
+            <div class="cause-item cause-main">
+              <span class="cause-icon">🌍</span>
+              <div><strong>แผ่นดินไหวใต้ทะเล</strong> (พบบ่อยที่สุด) — การเลื่อนตัวของแผ่นเปลือกโลกในแนวดิ่ง
+                ทำให้พื้นมหาสมุทรยกตัวหรือจมตัว</div>
+            </div>
+            <div class="cause-item">
+              <span class="cause-icon">🏔️</span>
+              <div><strong>แผ่นดินถล่มขนาดใหญ่</strong> — ดินหรือหินขนาดใหญ่พังลงสู่ทะเล</div>
+            </div>
+            <div class="cause-item">
+              <span class="cause-icon">🌋</span>
+              <div><strong>ภูเขาไฟระเบิดใต้มหาสมุทร</strong> — การระเบิดดันมวลน้ำ</div>
+            </div>
+            <div class="cause-item">
+              <span class="cause-icon">☄️</span>
+              <div><strong>อุกกาบาตขนาดใหญ่ตก</strong> — กระแทกน้ำในมหาสมุทร</div>
+            </div>
+          </div>
+
+          <div class="image-block">
+            <img src="images/tsunami_diagram.png" alt="แผนภาพกระบวนการเกิดและการเคลื่อนที่ของคลื่นสึนามิ"
+              class="content-image" loading="lazy" />
+            <p class="image-caption">แผนภาพแสดงกระบวนการเกิดสึนามิ ตั้งแต่ต้นกำเนิดจนถึงชายฝั่ง</p>
+          </div>
+        </div>
+
+        <!-- 3. คุณสมบัติคลื่น -->
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">📐</span> คุณสมบัติของคลื่นสึนามิ</h3>
+
+          <div class="comparison-table-wrapper">
+            <div class="comparison-header">เปรียบเทียบสึนามิในทะเลลึกและชายฝั่ง</div>
+            <div class="comparison-grid">
+              <div class="comp-col comp-deep">
+                <h4>🌊 ในทะเลลึก</h4>
+                <ul>
+                  <li>ความสูงคลื่น: <strong>ต่ำ</strong> สังเกตเห็นได้ยาก</li>
+                  <li>ความยาวคลื่น: <strong>สูงถึง 200 km</strong></li>
+                  <li>ความเร็ว: <strong>สูงถึง 950 km/h</strong></li>
+                  <li>สามารถเคลื่อนที่ได้ไกลหลาย<strong>พันกิโลเมตร</strong></li>
+                </ul>
+                <div class="mathjax-box">
+                  $$v = \sqrt{g \cdot d}$$
+                  <div class="var-desc">
+                    <ul>
+                      <li>$v$ = ความเร็วของคลื่นสึนามิ (m/s)</li>
+                      <li>$g$ = ความเร่งเนื่องจากแรงโน้มถ่วง ≈ 9.8 m/s²</li>
+                      <li>$d$ = ความลึกของน้ำทะเล (m)</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="comp-col comp-shallow">
+                <h4>🏖️ ใกล้ชายฝั่ง (น้ำตื้น)</h4>
+                <ul>
+                  <li>ความสูงคลื่น: <strong>เพิ่มสูงขึ้นมาก</strong> อาจสูงถึง 30 m หรือมากกว่า</li>
+                  <li>ความยาวคลื่น: <strong>ลดลง</strong></li>
+                  <li>ความเร็ว: <strong>ลดลง</strong></li>
+                  <li>มวลน้ำท่วมลึกเข้าบนแผ่นดินได้ไกลหลาย<strong>ร้อยเมตร</strong></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-banner warning-banner">
+            <span>⚠️</span> <strong>สัญญาณเตือน:</strong> หากระดับน้ำทะเลลดลงอย่างผิดปกติ หรือถอยห่างจากชายฝั่ง
+            ให้รีบหนีขึ้นที่สูงทันที นั่นคือสัญญาณว่าสึนามิกำลังมา!
+          </div>
+        </div>
+
+        <!-- 4. ผลกระทบ -->
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">💔</span> ผลกระทบจากสึนามิ</h3>
+          <div class="two-col">
+            <div class="col-card col-bad">
+              <h4>🔴 ต่อชีวิตและทรัพย์สิน</h4>
+              <ul>
+                <li>มีผู้เสียชีวิต บาดเจ็บ และสูญหายจำนวนมาก</li>
+                <li>อาคารบ้านเรือนและสิ่งก่อสร้างพังทลาย</li>
+                <li>สถานที่ท่องเที่ยวเสียหาย</li>
+                <li>เรือประมงและอุปกรณ์การประมงเสียหาย</li>
+              </ul>
+            </div>
+            <div class="col-card col-bad">
+              <h4>🔴 ต่อสิ่งแวดล้อม</h4>
+              <ul>
+                <li>ปะการังแตกหักเสียหาย</li>
+                <li>ต้นไม้ในป่าชายเลนหักโค่น</li>
+                <li>ชายหาดถูกกัดเซาะ</li>
+                <li>โรคระบาดหลังเหตุการณ์</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. ระบบเตือนภัย -->
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">🚨</span> ระบบเฝ้าระวังและเตือนภัยสึนามิ</h3>
+          <div class="process-steps">
+            <div class="process-step">
+              <div class="step-num">1</div>
+              <div class="step-body">
+                <h4>การตรวจวัดข้อมูล</h4>
+                <p>เครื่องมือที่ติดตั้งในมหาสมุทรตรวจวัด ความดันน้ำทะเล การสั่นสะเทือนของแผ่นธรณี
+                  และการเปลี่ยนแปลงระดับน้ำ ส่งข้อมูลผ่านดาวเทียมไปยังศูนย์เตือนภัย</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="step-num">2</div>
+              <div class="step-body">
+                <h4>การประมวลผล</h4>
+                <p>ใช้แบบจำลองทางคณิตศาสตร์คำนวณพยากรณ์ความสูงคลื่น และระยะเวลาที่คลื่นจะเดินทางถึงชายฝั่ง</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="step-num">3</div>
+              <div class="step-body">
+                <h4>การประกาศเตือนภัย</h4>
+                <p>เผยแพร่ข้อมูลจากศูนย์เตือนภัยไปยังประชาชนและองค์กรสาธารณะ เพื่อเตรียมพร้อมรับมือ</p>
+              </div>
+            </div>
+          </div>
+          <div class="info-banner">
+            <span>📡</span> <strong>คาบอุบัติซ้ำ (Return Period)</strong>
+            คือช่วงเวลาเฉลี่ยระหว่างเหตุการณ์ธรรมชาติขนาดใหญ่ที่เกิดซ้ำ ๆ
+            นักวิทยาศาสตร์ศึกษาจากชั้นตะกอนสึนามิในอดีตเพื่อประเมินความเสี่ยงในอนาคต
+          </div>
+        </div>
+
+        <!-- 6. แนวปฏิบัติ -->
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">🛡️</span> แนวทางการปฏิบัติตนให้ปลอดภัย</h3>
+          <div class="tabs-container" id="ts-tabs">
+            <div class="tabs-nav">
+              <button class="tab-btn active" data-tab="ts-before" id="tab-ts-before">⏰ ก่อนเกิด</button>
+              <button class="tab-btn" data-tab="ts-during" id="tab-ts-during">🚨 ระหว่างเกิด</button>
+              <button class="tab-btn" data-tab="ts-after" id="tab-ts-after">✅ หลังเกิด</button>
+            </div>
+            <div class="tab-content active" id="ts-before">
+              <ol class="safety-list">
+                <li>ทำความเข้าใจเกี่ยวกับสึนามิ วิธีรับมือ และให้ความรู้กับครอบครัว</li>
+                <li>ศึกษาการอพยพ ป้ายแสดงเขตเสี่ยงภัย ป้ายเส้นทางอพยพ</li>
+                <li>เตรียมชุดอุปกรณ์ฉุกเฉิน: อาหาร น้ำดื่ม ยา ไฟฉาย ชุดปฐมพยาบาล เสื้อผ้าสำรอง</li>
+              </ol>
+            </div>
+            <div class="tab-content" id="ts-during">
+              <ol class="safety-list">
+                <li><strong>วิ่งหนีขึ้นที่สูง</strong> อย่าวิ่งขนานไปกับชายฝั่ง</li>
+                <li>หากไม่ทันให้วิ่งขึ้นอาคารสูงหรือปีนต้นไม้สูง</li>
+                <li>อยู่ในที่ปลอดภัยจนกว่าจะได้รับแจ้งว่าปลอดภัย</li>
+                <li><strong>ไม่ควรหลบในรถยนต์</strong> คลื่นสามารถพัดรถไปได้</li>
+                <li>ติดตามข่าวสารและคำสั่งอย่างต่อเนื่อง</li>
+                <li><strong>บนเรือ:</strong> ให้แล่นออกไปบริเวณน้ำลึก ลอยเรืออยู่กลางทะเล</li>
+              </ol>
+            </div>
+            <div class="tab-content" id="ts-after">
+              <ol class="safety-list">
+                <li>ไม่เข้าไปในพื้นที่ที่แจ้งว่าเป็นพื้นที่อันตราย</li>
+                <li>ตรวจสอบบ้านและเครื่องใช้ไฟฟ้าให้แน่ใจก่อนใช้</li>
+                <li>ระมัดระวังโรคระบาดหลังเกิดสึนามิ</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================
+       SECTION: SUMMARY
+       ============================ -->
+    <section class="content-section" id="section-summary" aria-label="สรุป">
+      <div class="section-hero summary-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h2 class="section-title">📝 สรุปบทเรียน</h2>
+          <p class="section-subtitle">Summary</p>
+        </div>
+      </div>
+      <div class="content-container">
+
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">🌍</span> ธรณีพิบัติภัย</h3>
+          <p>ธรณีพิบัติภัยที่สำคัญ ได้แก่ <strong>ภูเขาไฟระเบิด แผ่นดินไหว และสึนามิ</strong>
+            มีกระบวนการเกิดและผลต่อสิ่งมีชีวิตและสิ่งแวดล้อมที่แตกต่างกัน
+            ธรณีพิบัติภัยเหล่านี้ในบางกรณีมีกระบวนการเกิดที่<strong>สัมพันธ์กัน</strong>
+            บางเหตุการณ์เป็นผลจากอีกเหตุการณ์หนึ่ง</p>
+        </div>
+
+        <div class="summary-cards">
+          <div class="summary-card">
+            <div class="summary-icon">🌋</div>
+            <h3>ภูเขาไฟระเบิด</h3>
+            <ul>
+              <li>เกิดจากการแทรกดันของแมกมาขึ้นสู่ผิวโลก</li>
+              <li>พบหนาแน่นบริเวณรอยต่อแผ่นธรณี</li>
+              <li>วงแหวนไฟล้อมรอบมหาสมุทรแปซิฟิก</li>
+              <li>มีทั้งประโยชน์และโทษ</li>
+            </ul>
+          </div>
+          <div class="summary-card">
+            <div class="summary-icon">📳</div>
+            <h3>แผ่นดินไหว</h3>
+            <ul>
+              <li>เกิดจากการปลดปล่อยพลังงานของเปลือกโลก</li>
+              <li>คลื่นไหวสะเทือน: P, S, พื้นผิว</li>
+              <li>วัดขนาด: มาตราริกเตอร์ / ขนาดโมเมนต์ ($M_w$)</li>
+              <li>วัดความรุนแรง: มาตราเมอร์คัลลี (12 ระดับ)</li>
+            </ul>
+          </div>
+          <div class="summary-card">
+            <div class="summary-icon">🌊</div>
+            <h3>สึนามิ</h3>
+            <ul>
+              <li>เกิดจากการแทนที่มวลน้ำอย่างเฉียบพลัน</li>
+              <li>ในทะเลลึก: เร็วสูงถึง 950 km/h ยาวถึง 200 km</li>
+              <li>ใกล้ชายฝั่ง: สูงขึ้นถึง 30+ เมตร</li>
+              <li>สัญญาณเตือน: น้ำทะเลลดลงผิดปกติ</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Mind Map / Relationship diagram -->
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">🔗</span> ความสัมพันธ์ระหว่างธรณีพิบัติภัย</h3>
+          <div class="relationship-diagram">
+            <div class="rel-center">การเคลื่อนที่ของแผ่นธรณี</div>
+            <div class="rel-arrows">
+              <div class="rel-branch">
+                <div class="rel-arrow-line"></div>
+                <div class="rel-box volcano-box">ภูเขาไฟระเบิด</div>
+                <div class="rel-sub">→ ถล่มลงมหาสมุทร</div>
+                <div class="rel-box tsunami-box">สึนามิ</div>
+              </div>
+              <div class="rel-branch">
+                <div class="rel-arrow-line"></div>
+                <div class="rel-box quake-box">แผ่นดินไหวใต้ทะเล</div>
+                <div class="rel-sub">→ ยกตัวพื้นทะเล</div>
+                <div class="rel-box tsunami-box">สึนามิ</div>
+              </div>
+            </div>
+          </div>
+          <p class="note-text">ภูเขาไฟระเบิดและแผ่นดินไหวต่างเป็นสาเหตุที่ทำให้เกิดสึนามิได้</p>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title"><span class="card-icon">📊</span> ตารางเปรียบเทียบธรณีพิบัติภัย</h3>
+          <div class="table-wrapper">
+            <table class="info-table">
+              <thead>
+                <tr>
+                  <th>ประเด็น</th>
+                  <th>🌋 ภูเขาไฟ</th>
+                  <th>📳 แผ่นดินไหว</th>
+                  <th>🌊 สึนามิ</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>สาเหตุหลัก</strong></td>
+                  <td>แมกมาดันขึ้นสู่ผิวโลก</td>
+                  <td>หินแตกหักปลดปล่อยพลังงาน</td>
+                  <td>มวลน้ำถูกแทนที่อย่างเฉียบพลัน</td>
+                </tr>
+                <tr>
+                  <td><strong>ตำแหน่งเสี่ยง</strong></td>
+                  <td>รอยต่อแผ่นธรณี, จุดร้อน</td>
+                  <td>รอยต่อแผ่นธรณี, รอยเลื่อนมีพลัง</td>
+                  <td>ชายฝั่งมหาสมุทร</td>
+                </tr>
+                <tr>
+                  <td><strong>มาตรวัด</strong></td>
+                  <td>ระดับการปะทุ VEI</td>
+                  <td>ริกเตอร์ ($M_L$), โมเมนต์ ($M_w$), เมอร์คัลลี</td>
+                  <td>ความสูงคลื่น (เมตร)</td>
+                </tr>
+                <tr>
+                  <td><strong>สัญญาณเตือน</strong></td>
+                  <td>แก๊ส, ความสั่นไหว, ความร้อน</td>
+                  <td>การสั่นสะเทือน</td>
+                  <td>แผ่นดินไหว, น้ำทะเลลด</td>
+                </tr>
+                <tr>
+                  <td><strong>สัมพันธ์กัน</strong></td>
+                  <td colspan="3" style="text-align:center;">
+                    ภูเขาไฟระเบิดและแผ่นดินไหวอาจทำให้เกิด<strong>สึนามิ</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================
+       SECTION: QUIZ
+       ============================ -->
+    <section class="content-section" id="section-quiz" aria-label="แบบทดสอบ">
+      <div class="section-hero quiz-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h2 class="section-title">🧩 แบบทดสอบ</h2>
+          <p class="section-subtitle">ทดสอบความรู้ของคุณ</p>
+        </div>
+      </div>
+      <div class="content-container">
+
+        <!-- Quiz set selector -->
+        <div class="quiz-set-selector">
+          <button class="quiz-set-btn active" data-set="1" id="quiz-set-btn-1">📋 ชุดที่ 1</button>
+          <button class="quiz-set-btn" data-set="2" id="quiz-set-btn-2">📋 ชุดที่ 2</button>
+        </div>
+
+        <!-- Quiz Set 1 -->
+        <div class="quiz-container" id="quiz-set-1">
+          <div class="quiz-progress-bar">
+            <div class="quiz-progress" id="quiz-progress-1"></div>
+          </div>
+          <div class="quiz-status">
+            <span id="quiz-q-num-1">ข้อที่ 1</span>
+            <span id="quiz-q-total-1">จาก 10 ข้อ</span>
+            <span class="quiz-score-display">คะแนน: <span id="quiz-score-1">0</span>/10</span>
+          </div>
+
+          <!-- Question display -->
+          <div class="quiz-card" id="quiz-card-1">
+            <!-- filled by JS -->
+          </div>
+
+          <div class="quiz-nav">
+            <button class="quiz-nav-btn" id="quiz-prev-1" onclick="prevQuestion(1)" disabled>← ก่อนหน้า</button>
+            <button class="quiz-nav-btn primary" id="quiz-next-1" onclick="nextQuestion(1)" disabled>ถัดไป →</button>
+          </div>
+          <div class="quiz-result" id="quiz-result-1" style="display:none;"></div>
+        </div>
+
+        <!-- Quiz Set 2 -->
+        <div class="quiz-container" id="quiz-set-2" style="display:none;">
+          <div class="quiz-progress-bar">
+            <div class="quiz-progress" id="quiz-progress-2"></div>
+          </div>
+          <div class="quiz-status">
+            <span id="quiz-q-num-2">ข้อที่ 1</span>
+            <span id="quiz-q-total-2">จาก 10 ข้อ</span>
+            <span class="quiz-score-display">คะแนน: <span id="quiz-score-2">0</span>/10</span>
+          </div>
+
+          <div class="quiz-card" id="quiz-card-2">
+          </div>
+
+          <div class="quiz-nav">
+            <button class="quiz-nav-btn" id="quiz-prev-2" onclick="prevQuestion(2)" disabled>← ก่อนหน้า</button>
+            <button class="quiz-nav-btn primary" id="quiz-next-2" onclick="nextQuestion(2)" disabled>ถัดไป →</button>
+          </div>
+          <div class="quiz-result" id="quiz-result-2" style="display:none;"></div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-credit">จัดทำโดย <strong>ครูสุวรรณษา เดชรักษา</strong></p>
+      <p class="footer-subject">วิชาวิทยาศาสตร์โลกและอวกาศ | ระดับชั้น ม.4–6 | บทที่ 7 ธรณีพิบัติภัย</p>
+      <p class="footer-copy">อ้างอิงจากหนังสือเรียนวิทยาศาสตร์โลกและอวกาศ ม.6 สสวท.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scroll-top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})"
+    aria-label="เลื่อนขึ้นบน" title="กลับขึ้นบน">↑</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
