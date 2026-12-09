@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>โครงสร้างโลก | วิทยาศาสตร์โลกและอวกาศ ม.4-6</title>
+  <meta name="description"
+    content="สื่อการเรียนการสอนเรื่องโครงสร้างโลก วิชาวิทยาศาสตร์โลกและอวกาศ ระดับมัธยมศึกษา ครอบคลุมการแบ่งชั้นโครงสร้างโลกตามองค์ประกอบทางเคมีและสมบัติเชิงกล">
+  <meta name="keywords"
+    content="โครงสร้างโลก, Earth Structure, เปลือกโลก, เนื้อโลก, แก่นโลก, ธรณีภาค, คลื่นไหวสะเทือน, วิทยาศาสตร์โลก">
+  <meta name="author" content="ครูสุวรรณษา เดชรักษา">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="โครงสร้างโลก | วิทยาศาสตร์โลกและอวกาศ">
+  <meta property="og:description" content="สื่อการเรียนการสอนเรื่องโครงสร้างโลก ม.4-6 ครบถ้วน มีแบบทดสอบ">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sarabun:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- MathJax -->
+  <script>
+    MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        packages: { '[+]': ['mhchem'] }
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+      },
+      startup: {
+        ready() {
+          MathJax.startup.defaultReady();
+        }
+      }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" id="MathJax-script"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" role="navigation" aria-label="เมนูหลัก">
+    <div class="navbar-inner">
+      <a href="#" class="navbar-brand">
+        <div class="brand-icon">🌍</div>
+        <div>
+          <div style="font-size:0.9rem;font-weight:800;color:var(--primary-dark)">โครงสร้างโลก</div>
+          <div style="font-size:0.72rem;color:var(--gray-500);font-weight:400">วิทยาศาสตร์โลกและอวกาศ</div>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#intro" id="nav-intro">บทนำ</a></li>
+        <li><a href="#study-methods" id="nav-study">ข้อมูลการศึกษา</a></li>
+        <li><a href="#chemical-layers" id="nav-chem">ตามเคมี</a></li>
+        <li><a href="#mechanical-layers" id="nav-mech">ตามสมบัติเชิงกล</a></li>
+        <li><a href="#comparison" id="nav-comp">เปรียบเทียบ</a></li>
+        <li><a href="#quiz" id="nav-quiz">แบบทดสอบ</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="เปิดเมนู">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="intro">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge">📚 บทที่ 5 | วิทยาศาสตร์โลกและอวกาศ</div>
+        <h1>โครงสร้างโลก
+          <span>Earth's Structure</span>
+        </h1>
+        <p class="hero-desc">
+          สำรวจชั้นต่าง ๆ ของโลกอย่างละเอียด ตั้งแต่เปลือกโลกจนถึงใจกลางโลก
+          พร้อมทำความเข้าใจหลักฐานทางวิทยาศาสตร์ที่ใช้ศึกษาโครงสร้างภายในโลก
+        </p>
+        <div class="hero-meta">
+          <div class="hero-meta-item">🎓 ม.4 – ม.6</div>
+          <div class="hero-meta-item">📖 วิทยาศาสตร์โลกและอวกาศ</div>
+          <div class="hero-meta-item">✏️ ครูสุวรรณษา เดชรักษา</div>
+        </div>
+        <a href="#study-methods" class="btn btn-primary"
+          style="background:rgba(255,255,255,0.2);border-color:rgba(255,255,255,0.5);color:#fff;backdrop-filter:blur(5px)">
+          🔍 เริ่มเรียนรู้
+        </a>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-earth-visual" title="โมเดลโลก" aria-label="ภาพโลก"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS BAR ===== -->
+  <div class="stats-bar">
+    <div class="stats-grid">
+      <div class="stat-item fade-in">
+        <div class="stat-number">3</div>
+        <div class="stat-label">ชั้นตามเคมี</div>
+      </div>
+      <div class="stat-item fade-in">
+        <div class="stat-number">5</div>
+        <div class="stat-label">ชั้นตามสมบัติเชิงกล</div>
+      </div>
+      <div class="stat-item fade-in">
+        <div class="stat-number">6,371</div>
+        <div class="stat-label">รัศมีโลก (กม.)</div>
+      </div>
+      <div class="stat-item fade-in">
+        <div class="stat-number">20</div>
+        <div class="stat-label">ข้อแบบทดสอบ</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SECTION 1: ข้อมูลในการศึกษา ===== -->
+  <section class="section" id="study-methods">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-label">5.1</div>
+        <h2>ข้อมูลในการศึกษาและแบ่งชั้นโครงสร้างโลก</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">
+          นักวิทยาศาสตร์ใช้หลักฐานหลายประเภทในการศึกษาโครงสร้างภายในโลก
+          ซึ่งไม่สามารถสังเกตได้โดยตรงด้วยตาเปล่า
+        </p>
+      </div>
+
+      <!-- การกำเนิดโลก -->
+      <div class="fade-in">
+        <div class="info-box primary">
+          <div class="info-box-icon">🌌</div>
+          <div class="info-box-content">
+            <strong>การกำเนิดโลก</strong>
+            <p>โลกกำเนิดขึ้นเมื่อประมาณ 4,500 ล้านปีก่อน
+              โดยการพอกพูนมวลจากการปะทะและหลอมรวมกันของวัตถุที่เหลือจากการก่อตัวของดวงอาทิตย์
+              ในช่วงแรกของการกำเนิด โลกมีอุณหภูมิสูงทำให้สสารต่าง ๆ หลอมเข้าด้วยกัน ต่อมาอุณหภูมิค่อย ๆ ลดลง
+              สสารจึงแยกชั้นจากกันตาม<strong>ความหนาแน่น</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formation image -->
+      <figure class="img-figure fade-in">
+        <img src="image/earth_formation_process.png"
+          alt="กระบวนการกำเนิดโลก แสดงการปะทะของวัตถุ การเย็นตัว และการแบ่งชั้นของโลก" loading="lazy">
+        <figcaption>รูปที่ 1: กระบวนการกำเนิดโลก (ก) การปะทะและหลอมรวมของวัตถุ (ข) การเย็นตัวและการแยกชั้น (ค)
+          โครงสร้างโลกปัจจุบัน</figcaption>
+      </figure>
+
+      <!-- หลักฐาน 3 ประเภท -->
+      <h3 style="font-size:1.3rem;margin:2.5rem 0 1.5rem;color:var(--gray-800)" class="fade-in">
+        🔬 หลักฐานที่ใช้ในการศึกษาโครงสร้างโลก
+      </h3>
+
+      <div class="layer-grid">
+        <!-- 1. กฎแรงโน้มถ่วง -->
+        <div class="layer-card fade-in">
+          <div class="layer-card-header" style="background: linear-gradient(135deg, #1a6fa8, #0d4f7a)">
+            <div class="layer-card-icon">🍎</div>
+            <div>
+              <h3>กฎแรงโน้มถ่วงสากล</h3>
+              <div class="layer-en">Newton's Law of Universal Gravitation</div>
+            </div>
+          </div>
+          <div class="layer-card-body">
+            <p class="layer-desc">
+              <strong>เซอร์ไอแซค นิวตัน</strong> (Sir Isaac Newton) ศึกษาความโน้มถ่วงของโลก
+              นักวิทยาศาสตร์ในภายหลังใช้กฎแรงโน้มถ่วงสากลคำนวณหาความหนาแน่นเฉลี่ยของโลก
+              พบว่ามีค่าเป็น <strong>2 เท่าของความหนาแน่นของหินบนผิวโลก</strong>
+              จึงสันนิษฐานว่าโลกไม่ได้เป็นเนื้อเดียวกัน และส่วนที่อยู่ลึกลงไปมีความหนาแน่นมากกว่าหินบนผิวโลก
+            </p>
+            <!-- Equation Box -->
+            <div class="equation-box" style="margin-top:1rem">
+              <div class="equation-box-inner">
+                <div class="equation-title">⚡ กฎแรงโน้มถ่วงสากลของนิวตัน</div>
+                <div class="equation-display equation-dark">
+                  \[ F = G\frac{m_1 m_2}{r^2} \]
+                </div>
+                <ul class="variable-list">
+                  <li><span class="var-symbol">\(F\)</span> แรงโน้มถ่วงระหว่างวัตถุสองก้อน (หน่วย: นิวตัน, N)</li>
+                  <li><span class="var-symbol">\(G\)</span> ค่าคงที่แรงโน้มถ่วงสากล \( = 6.674 \times 10^{-11} \)
+                    N·m²·kg⁻²</li>
+                  <li><span class="var-symbol">\(m_1, m_2\)</span> มวลของวัตถุแต่ละก้อน (หน่วย: กิโลกรัม, kg)</li>
+                  <li><span class="var-symbol">\(r\)</span> ระยะห่างระหว่างศูนย์กลางมวลของวัตถุทั้งสอง (หน่วย: เมตร, m)
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. หินและอุกกาบาต -->
+        <div class="layer-card fade-in">
+          <div class="layer-card-header" style="background: linear-gradient(135deg, #8b6914, #5c4208)">
+            <div class="layer-card-icon">🪨</div>
+            <div>
+              <h3>หินและอุกกาบาตเหล็ก</h3>
+              <div class="layer-en">Rocks & Iron Meteorites</div>
+            </div>
+          </div>
+          <div class="layer-card-body">
+            <p class="layer-desc">
+              นักวิทยาศาสตร์ศึกษา:
+            </p>
+            <ul style="list-style:none;padding:0;margin:0.5rem 0">
+              <li style="padding:0.5rem 0;border-bottom:1px solid var(--gray-100);font-size:0.9rem">
+                🔸 <strong>หินบนเปลือกโลก</strong> — มีสมบัติทางกายภาพและองค์ประกอบทางเคมีคล้ายหินจากภูเขาไฟ
+              </li>
+              <li style="padding:0.5rem 0;border-bottom:1px solid var(--gray-100);font-size:0.9rem">
+                🔸 <strong>หินแปลกปลอม (Xenolith)</strong> — ถูกลาวาพาขึ้นมา มีเหล็กและแมกนีเซียมมากกว่าหินบนผิวโลก
+                (แสดงองค์ประกอบของเนื้อโลก)
+              </li>
+              <li style="padding:0.5rem 0;font-size:0.9rem">
+                🔸 <strong>อุกกาบาตเหล็ก (Iron Meteorite)</strong> — มีองค์ประกอบหลักเป็นเหล็กและนิกเกิล
+                สนับสนุนว่าแก่นโลกมีองค์ประกอบเหล็กและนิกเกิล
+              </li>
+            </ul>
+            <figure class="img-figure" style="margin:1rem 0">
+              <img src="image/iron_meteorite.png" alt="อุกกาบาตเหล็ก แคมโป เดล เซียโล ประเทศอาร์เจนตินา" loading="lazy"
+                style="max-height:200px;width:auto;margin:auto">
+              <figcaption>อุกกาบาตเหล็ก แคมโป เดล เซียโล (Campo del Cielo) ประเทศอาร์เจนตินา</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- 3. คลื่นไหวสะเทือน -->
+        <div class="layer-card fade-in">
+          <div class="layer-card-header" style="background: linear-gradient(135deg, #2d8f5e, #1a5c3a)">
+            <div class="layer-card-icon">〰️</div>
+            <div>
+              <h3>คลื่นไหวสะเทือน</h3>
+              <div class="layer-en">Seismic Waves</div>
+            </div>
+          </div>
+          <div class="layer-card-body">
+            <p class="layer-desc">
+              คลื่นไหวสะเทือนเป็นคลื่นกลที่เกิดจากแรงสั่นสะเทือนจากแผ่นดินไหวหรือที่มนุษย์สร้างขึ้น
+              เมื่อเคลื่อนที่ผ่านตัวกลางต่างชนิดกันจะเกิดการ<strong>หักเห สะท้อน</strong> และเปลี่ยนความเร็ว
+              ทำให้ทราบว่าภายในโลกมีการแบ่งเป็นชั้น
+            </p>
+            <div class="wave-comparison" style="margin-top:1rem">
+              <div class="wave-card">
+                <div class="wave-card-header" style="background:#1a6fa8">
+                  〰️ คลื่นปฐมภูมิ (P-wave)
+                </div>
+                <div class="wave-card-body">
+                  <ul>
+                    <li>คลื่นตามยาว (Longitudinal)</li>
+                    <li>อนุภาคสั่นในทิศเดียวกับคลื่น</li>
+                    <li>เคลื่อนที่ผ่านได้ทุกสถานะ</li>
+                    <li>ความเร็วสูงสุด เดินทางมาถึงก่อน</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="wave-card">
+                <div class="wave-card-header" style="background:#c0392b">
+                  ≋ คลื่นทุติยภูมิ (S-wave)
+                </div>
+                <div class="wave-card-body">
+                  <ul>
+                    <li>คลื่นตามขวาง (Transverse)</li>
+                    <li>อนุภาคสั่นตั้งฉากกับคลื่น</li>
+                    <li>เคลื่อนที่ผ่านได้เฉพาะของแข็ง</li>
+                    <li>ความเร็วน้อยกว่า เดินทางมาทีหลัง</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Seismic wave diagram -->
+      <figure class="img-figure fade-in">
+        <img src="image/seismic_waves_diagram.png"
+          alt="แผนภาพแสดงการเคลื่อนที่ของคลื่นปฐมภูมิ (P-wave) และคลื่นทุติยภูมิ (S-wave)" loading="lazy">
+        <figcaption>รูปที่ 2: ลักษณะการเคลื่อนที่ของคลื่นปฐมภูมิ (P-wave) เทียบกับคลื่นทุติยภูมิ (S-wave)</figcaption>
+      </figure>
+
+      <!-- เขตอับคลื่น -->
+      <div class="highlight-box fade-in" style="margin-top:2rem">
+        <h4 style="font-size:1.05rem;margin-bottom:0.75rem;color:var(--primary)">⚠️ เขตอับคลื่น (Shadow Zone)</h4>
+        <p style="margin-bottom:0.75rem">
+          เมื่อคลื่นปฐมภูมิและคลื่นทุติยภูมิเคลื่อนที่ผ่านภายในโลก
+          มีบางบริเวณที่<strong>ไม่สามารถตรวจวัดคลื่น</strong>ที่เคลื่อนที่โดยตรงจากศูนย์เกิดแผ่นดินไหวได้
+          เรียกบริเวณเหล่านี้ว่า <strong>เขตอับคลื่น (Shadow Zone)</strong>
+        </p>
+        <p style="margin-bottom:0">
+          เขตอับคลื่นเกิดจากการ<strong>สะท้อนและหักเหของคลื่น</strong>เมื่อผ่านชั้นโครงสร้างโลกที่มีสมบัติแตกต่างกัน
+          ทำให้นักวิทยาศาสตร์คาดว่าภายในโลกไม่ได้เป็นเนื้อเดียวกัน
+        </p>
+      </div>
+
+      <figure class="img-figure fade-in">
+        <img src="image/seismic_shadow_zone.png"
+          alt="แผนภาพแสดงเขตอับคลื่น (Shadow Zone) เมื่อคลื่นไหวสะเทือนเคลื่อนที่ผ่านภายในโลก" loading="lazy">
+        <figcaption>รูปที่ 3: เขตอับคลื่น (Shadow Zone) - บริเวณที่ไม่สามารถรับคลื่นไหวสะเทือนได้โดยตรง (เขมา)
+        </figcaption>
+      </figure>
+
+      <!-- ความดันและอุณหภูมิ -->
+      <div class="info-box accent fade-in">
+        <div class="info-box-icon">🌡️</div>
+        <div class="info-box-content">
+          <strong>ความดันและอุณหภูมิภายในโลก</strong>
+          <p>จากการเจาะสำรวจทำให้ทราบว่าโลกมี<strong>อุณหภูมิและความดันเพิ่มขึ้นตามระดับความลึก</strong>
+            โดยบริเวณใจกลางโลกมีอุณหภูมิสูงถึงประมาณ 5,000 – 6,000°C
+            และมีความดันสูงถึงประมาณ 360 GPa สภาพดังกล่าวทำให้วัสดุในชั้นต่าง ๆ ของโลกมีสมบัติเชิงกลแตกต่างกัน</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 2: การแบ่งตามองค์ประกอบทางเคมี ===== -->
+  <section class="section section-alt" id="chemical-layers">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-label">5.2.1</div>
+        <h2>การแบ่งโครงสร้างโลกตามองค์ประกอบทางเคมี</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">
+          โลกแบ่งออกเป็น 3 ชั้นหลักตามองค์ประกอบทางเคมีที่แตกต่างกัน
+          ได้แก่ เปลือกโลก เนื้อโลก และแก่นโลก
+        </p>
+      </div>
+
+      <!-- ภาพ Cross-section -->
+      <figure class="img-figure fade-in">
+        <img src="image/earth_chemical_layers.png"
+          alt="แผนภาพโครงสร้างโลกแบ่งตามองค์ประกอบทางเคมี 3 ชั้น: เปลือกโลก เนื้อโลก และแก่นโลก" loading="lazy">
+        <figcaption>รูปที่ 4: การแบ่งโครงสร้างโลกตามองค์ประกอบทางเคมี แสดงองค์ประกอบของแต่ละชั้น</figcaption>
+      </figure>
+
+      <!-- องค์ประกอบของโลก -->
+      <div class="info-box secondary fade-in">
+        <div class="info-box-icon">⚗️</div>
+        <div class="info-box-content">
+          <strong>องค์ประกอบทางเคมีของโลกโดยรวม</strong>
+          <p>โลกประกอบไปด้วยธาตุหลายชนิด โดยประมาณ<strong>ร้อยละ 90</strong> เป็นเหล็ก (\(\text{Fe}\)) ออกซิเจน
+            (\(\text{O}\)) ซิลิกอน (\(\text{Si}\)) และแมกนีเซียม (\(\text{Mg}\)) โดยเหล็กมีมากที่สุดถึงประมาณ 32%
+            ของมวลทั้งหมด</p>
+        </div>
+      </div>
+
+      <!-- 3 Chemical Layers -->
+      <div class="layer-grid" style="margin-top:2rem">
+
+        <!-- เปลือกโลก -->
+        <div class="layer-card fade-in">
+          <div class="layer-card-header" style="background:linear-gradient(135deg, #c4956a, #8b6914)">
+            <div class="layer-card-icon">🏔️</div>
+            <div>
+              <h3>เปลือกโลก</h3>
+              <div class="layer-en">Crust</div>
+            </div>
+          </div>
+          <div class="layer-card-body">
+            <div class="layer-props">
+              <div class="layer-prop">
+                <div class="layer-prop-label">ความลึก</div>
+                <div class="layer-prop-value">0 – 70 กม.</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">ความหนา</div>
+                <div class="layer-prop-value">5 – 70 กม.</div>
+              </div>
+            </div>
+            <p class="layer-desc">เปลือกโลกเป็นชั้นนอกสุดที่ห่อหุ้มโลก แบ่งออกเป็น 2 ประเภท:</p>
+
+            <div style="background:var(--gray-50);border-radius:var(--border-radius-sm);padding:1rem;margin:0.75rem 0">
+              <div style="font-weight:700;font-size:0.9rem;margin-bottom:0.5rem;color:var(--primary)">🏝️ เปลือกโลกทวีป
+                (Continental Crust)</div>
+              <ul style="list-style:none;font-size:0.85rem;color:var(--gray-700)">
+                <li>• อีกชื่อคือ<strong> ชั้นไซอัล (Sial)</strong> มาจากคำว่า <strong>Si</strong>licon (ซิลิคอน)
+                  กับ <strong>Al</strong>uminium (อะลูมิเนียม)</li>
+                <li>• ความหนา: <strong>30 – 70 กิโลเมตร</strong></li>
+                <li>• หินหลัก: หินแกรนิต</li>
+                <li>• องค์ประกอบหลัก: <strong>ซิลิกอน (Si) + อะลูมิเนียม (Al)</strong></li>
+                <li>• ความหนาแน่น: ~2.7 g/cm³ (น้อยกว่าเปลือกโลกมหาสมุทร)</li>
+              </ul>
+            </div>
+
+            <div style="background:var(--primary-light);border-radius:var(--border-radius-sm);padding:1rem">
+              <div style="font-weight:700;font-size:0.9rem;margin-bottom:0.5rem;color:var(--primary)">🌊
+                เปลือกโลกมหาสมุทร (Oceanic Crust)</div>
+              <ul style="list-style:none;font-size:0.85rem;color:var(--gray-700)">
+                <li>• อีกชื่อคือ<strong> ชั้นไซมา (Sima)</strong> มาจากคำว่า <strong>Si</strong>licon (ซิลิคอน)
+                  กับ <strong>Ma</strong>gnesium (แมกนีเซียม)</li>
+                <li>• ความหนา: <strong>5 – 10 กิโลเมตร</strong></li>
+                <li>• หินหลัก: หินบะซอลต์</li>
+                <li>• องค์ประกอบหลัก: <strong>ซิลิกอน (Si) + แมกนีเซียม (Mg)</strong></li>
+                <li>• ความหนาแน่น: ~3.0 g/cm³ (มากกว่าเปลือกโลกทวีป)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- เนื้อโลก -->
+        <div class="layer-card fade-in">
+          <div class="layer-card-header" style="background:linear-gradient(135deg, #8b4513, #5c2c0a)">
+            <div class="layer-card-icon">🫧</div>
+            <div>
+              <h3>เนื้อโลก</h3>
+              <div class="layer-en">Mantle</div>
+            </div>
+          </div>
+          <div class="layer-card-body">
+            <div class="layer-props">
+              <div class="layer-prop">
+                <div class="layer-prop-label">ความลึก</div>
+                <div class="layer-prop-value">70 – 2,900 กม.</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">ความหนา</div>
+                <div class="layer-prop-value">~2,830 กม.</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">ความหนาแน่น</div>
+                <div class="layer-prop-value">3.3 – 5.0 g/cm³</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">สัดส่วน</div>
+                <div class="layer-prop-value">~84% ของปริมาตรโลก</div>
+              </div>
+            </div>
+            <p class="layer-desc">
+              เนื้อโลกเป็นชั้นที่อยู่ถัดจากเปลือกโลก นักวิทยาศาสตร์ศึกษา<strong>หินแปลกปลอม (Xenolith)</strong>
+              ที่ลาวาพาขึ้นมาบนผิวโลก พบว่ามีองค์ประกอบหลักเป็น:
+            </p>
+            <div
+              style="text-align:center;padding:1rem;background:var(--gray-50);border-radius:var(--border-radius-sm);margin:0.75rem 0">
+              <p style="margin:0;font-size:0.9rem">
+                <strong>ซิลิกอน (Si) + แมกนีเซียม (Mg) + เหล็ก (Fe)</strong>
+              </p>
+              <p style="margin:0.25rem 0 0;font-size:0.8rem;color:var(--gray-500)">สารประกอบออกไซด์ของธาตุเหล่านี้</p>
+            </div>
+            <p class="layer-desc">เนื้อโลกส่วนใหญ่มีสถานะเป็นของแข็ง แต่บางบริเวณ (เขตความเร็วต่ำ)
+              สามารถหลอมตัวได้บางส่วน ซึ่งเป็นแหล่งกำเนิดของแมกมา</p>
+          </div>
+        </div>
+
+        <!-- แก่นโลก -->
+        <div class="layer-card fade-in">
+          <div class="layer-card-header" style="background:linear-gradient(135deg, #d4380d, #8b1e0a)">
+            <div class="layer-card-icon">🔴</div>
+            <div>
+              <h3>แก่นโลก</h3>
+              <div class="layer-en">Core</div>
+            </div>
+          </div>
+          <div class="layer-card-body">
+            <div class="layer-props">
+              <div class="layer-prop">
+                <div class="layer-prop-label">ความลึก</div>
+                <div class="layer-prop-value">2,900 – 6,371 กม.</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">ความหนา</div>
+                <div class="layer-prop-value">~3,471 กม.</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">ความหนาแน่น</div>
+                <div class="layer-prop-value">11.0 – 13.0 g/cm³</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">อุณหภูมิ</div>
+                <div class="layer-prop-value">~5,000 – 6,000°C</div>
+              </div>
+            </div>
+            <p class="layer-desc">
+              แก่นโลกเป็นโครงสร้างชั้นในสุด ประกอบด้วย:
+            </p>
+            <ul style="list-style:none;padding:0;font-size:0.9rem">
+              <li style="padding:0.4rem 0;border-bottom:1px solid var(--gray-100)">
+                🔸 <strong>เหล็ก (Fe)</strong> — องค์ประกอบหลัก
+              </li>
+              <li style="padding:0.4rem 0;border-bottom:1px solid var(--gray-100)">
+                🔸 <strong>นิกเกิล (Ni)</strong> — องค์ประกอบรอง
+              </li>
+              <li style="padding:0.4rem 0;border-bottom:1px solid var(--gray-100)">
+                🔸 ออกซิเจน (O), ซิลิกอน (Si), ซัลเฟอร์ (S) — ปริมาณน้อย
+              </li>
+              <li style="padding:0.4rem 0;font-size:0.85rem;color:var(--gray-500)">
+                💡 หลักฐาน: อุกกาบาตเหล็ก + ทฤษฎีกำเนิดระบบสุริยะ
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- ภาพเปลือกโลก -->
+      <figure class="img-figure fade-in">
+        <img src="image/earth_crust_types.png" alt="แผนภาพเปรียบเทียบเปลือกโลกทวีปและเปลือกโลกมหาสมุทร" loading="lazy">
+        <figcaption>รูปที่ 5: การเปรียบเทียบเปลือกโลกทวีป (Continental Crust) และเปลือกโลกมหาสมุทร (Oceanic Crust)
+        </figcaption>
+      </figure>
+
+      <!-- ตารางสรุป -->
+      <h3 style="font-size:1.2rem;margin:2rem 0 1rem;color:var(--gray-800)" class="fade-in">📊
+        ตารางสรุปโครงสร้างโลกตามองค์ประกอบทางเคมี</h3>
+      <div class="data-table-wrapper fade-in">
+        <table class="data-table" role="table" aria-label="ตารางโครงสร้างโลกตามองค์ประกอบทางเคมี">
+          <thead>
+            <tr>
+              <th>ชั้น</th>
+              <th>ความลึก (กม.)</th>
+              <th>องค์ประกอบหลัก</th>
+              <th>ความหนาแน่น (g/cm³)</th>
+              <th>หมายเหตุ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>เปลือกโลกทวีป</strong><br><small style="color:var(--gray-500)">Continental Crust</small></td>
+              <td>0 – 70</td>
+              <td>Si + Al (หินแกรนิต)</td>
+              <td>~2.7</td>
+              <td>หนาแต่ความหนาแน่นน้อย</td>
+            </tr>
+            <tr>
+              <td><strong>เปลือกโลกมหาสมุทร</strong><br><small style="color:var(--gray-500)">Oceanic Crust</small></td>
+              <td>0 – 10</td>
+              <td>Si + Mg (หินบะซอลต์)</td>
+              <td>~3.0</td>
+              <td>บางแต่ความหนาแน่นมาก</td>
+            </tr>
+            <tr>
+              <td><strong>เนื้อโลก</strong><br><small style="color:var(--gray-500)">Mantle</small></td>
+              <td>70 – 2,900</td>
+              <td>Si + Mg + Fe (เพอริโดไทต์)</td>
+              <td>3.3 – 5.0</td>
+              <td>ใหญ่สุด ~84% ของปริมาตรโลก</td>
+            </tr>
+            <tr>
+              <td><strong>แก่นโลก</strong><br><small style="color:var(--gray-500)">Core</small></td>
+              <td>2,900 – 6,371</td>
+              <td>Fe + Ni (เหล็ก-นิกเกิล)</td>
+              <td>11.0 – 13.0</td>
+              <td>ความหนาแน่นสูงสุด</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 3: การแบ่งตามสมบัติเชิงกล ===== -->
+  <section class="section" id="mechanical-layers">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-label">5.2.2</div>
+        <h2>การแบ่งโครงสร้างโลกตามสมบัติเชิงกล</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">
+          ใช้ข้อมูลคลื่นไหวสะเทือนเป็นหลัก แบ่งโครงสร้างโลกออกเป็น 5 ชั้น
+          ตามพฤติกรรมของวัสดุต่อแรงกระทำจากภายนอก
+        </p>
+      </div>
+
+      <!-- Mohorovicic -->
+      <div class="info-box primary fade-in">
+        <div class="info-box-icon">🧑‍🔬</div>
+        <div class="info-box-content">
+          <strong>แอนดริจา โมโฮโรวิซิก (Andrija Mohorovičić) — ค.ศ. 1909</strong>
+          <p>นักวิทยาศาสตร์ชาวโครเอเชียผู้ศึกษาข้อมูลการเคลื่อนที่ของคลื่นไหวสะเทือนจากแผ่นดินไหว
+            พบว่าความเร็วของคลื่นเมื่อเคลื่อนที่ผ่านตัวกลางต่างชนิดกัน มีการ<strong>หักเห สะท้อน</strong>
+            และเคลื่อนที่ด้วยความเร็วที่แตกต่างกัน จึงสรุปว่าโครงสร้างภายในโลกมีการ<strong>แบ่งชั้น</strong>
+            และได้แบ่งโครงสร้างโลกออกเป็น 5 ชั้นตามสมบัติเชิงกล</p>
+        </div>
+      </div>
+
+      <!-- ภาพกราฟคลื่นไหวสะเทือน -->
+      <figure class="img-figure fade-in">
+        <img src="image/seismic_wave_graph.png"
+          alt="กราฟแสดงความสัมพันธ์ระหว่างความเร็วของคลื่นไหวสะเทือน (P-wave และ S-wave) กับระดับความลึกภายในโลก"
+          loading="lazy">
+        <figcaption>รูปที่ 6: กราฟแสดงความเร็วของคลื่นปฐมภูมิ (P-wave) และคลื่นทุติยภูมิ (S-wave)
+          ตามระดับความลึกของโครงสร้างโลก — สังเกตว่า S-wave หายไปที่ระดับ 2,900 กม. (รอยต่อแก่นโลกชั้นนอก)</figcaption>
+      </figure>
+
+      <!-- 5 Mechanical Layers -->
+      <h3 style="font-size:1.2rem;margin:2rem 0 1rem;color:var(--gray-800)" class="fade-in">🌐 โครงสร้างโลก 5
+        ชั้นตามสมบัติเชิงกล</h3>
+
+      <!-- ภาพ mechanical layers -->
+      <figure class="img-figure fade-in">
+        <img src="image/earth_mechanical_layers.png"
+          alt="แผนภาพโครงสร้างโลกแบ่งตามสมบัติเชิงกล 5 ชั้น: ธรณีภาค ฐานธรณีภาค มัชฌิมภาค แก่นโลกชั้นนอก แก่นโลกชั้นใน"
+          loading="lazy">
+        <figcaption>รูปที่ 7: การแบ่งโครงสร้างโลกตามสมบัติเชิงกล 5 ชั้น</figcaption>
+      </figure>
+
+      <!-- 5 Layer Cards -->
+      <div class="layer-grid" style="grid-template-columns:repeat(auto-fit, minmax(280px,1fr))">
+
+        <!-- 1. ธรณีภาค -->
+        <div class="layer-card fade-in">
+          <div class="layer-card-header" style="background:linear-gradient(135deg, #5a7aad, #3a5580)">
+            <div class="layer-card-icon" style="font-size:1.3rem">①</div>
+            <div>
+              <h3>ธรณีภาค</h3>
+              <div class="layer-en">Lithosphere</div>
+            </div>
+          </div>
+          <div class="layer-card-body">
+            <div class="layer-props">
+              <div class="layer-prop">
+                <div class="layer-prop-label">ความลึก</div>
+                <div class="layer-prop-value">0 – 100 กม.</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">ความหนาแน่น</div>
+                <div class="layer-prop-value">~2.9 g/cm³</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">สถานะ</div>
+                <div class="layer-prop-value">ของแข็ง (แข็งเกร็ง)</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">ส่วนประกอบ</div>
+                <div class="layer-prop-value">เปลือกโลก + เนื้อโลกบน</div>
+              </div>
+            </div>
+            <p class="layer-desc">
+              ชั้นโครงสร้างภายนอกสุดของโลก ประกอบด้วยเปลือกโลกและเนื้อโลกตอนบนสุด
+              มีสภาพ<strong>แข็งเกร็ง (rigidity)</strong>
+              คลื่นปฐมภูมิและคลื่นทุติยภูมิเคลื่อนที่ผ่านด้วยความเร็วเพิ่มขึ้นอย่างรวดเร็ว
+            </p>
+            <div class="info-box primary" style="margin:0.75rem 0 0;padding:0.75rem 1rem">
+              <div class="info-box-icon" style="font-size:1rem">📌</div>
+              <div class="info-box-content">
+                <p style="font-size:0.82rem;margin:0">ธรณีภาคแบ่งเป็นแผ่น ๆ (แผ่นธรณีภาค/Tectonic Plates)
+                  ซึ่งเคลื่อนที่บนชั้นฐานธรณีภาค ก่อให้เกิดแผ่นดินไหวและภูเขาไฟ</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. ฐานธรณีภาค -->
+        <div class="layer-card fade-in">
+          <div class="layer-card-header" style="background:linear-gradient(135deg, #9db87a, #6a8a3a)">
+            <div class="layer-card-icon" style="font-size:1.3rem">②</div>
+            <div>
+              <h3>ฐานธรณีภาค</h3>
+              <div class="layer-en">Asthenosphere</div>
+            </div>
+          </div>
+          <div class="layer-card-body">
+            <div class="layer-props">
+              <div class="layer-prop">
+                <div class="layer-prop-label">ความลึก</div>
+                <div class="layer-prop-value">100 – 660 กม.</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">ความหนาแน่น</div>
+                <div class="layer-prop-value">~3.3 g/cm³</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">สถานะ</div>
+                <div class="layer-prop-value">ของแข็ง (พลาสติก)</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">ส่วนประกอบ</div>
+                <div class="layer-prop-value">เนื้อโลกตอนบน</div>
+              </div>
+            </div>
+            <p class="layer-desc">
+              มีสถานะเป็นของแข็งที่มีสภาพ<strong>พลาสติก (plasticity)</strong>
+              การเคลื่อนที่ของคลื่นไหวสะเทือนมีการเปลี่ยนแปลงความเร็วไม่สม่ำเสมอ แบ่งเป็น 2 เขตย่อย:
+            </p>
+            <div
+              style="background:var(--warning-light);border-radius:var(--border-radius-sm);padding:0.85rem;margin:0.5rem 0;border-left:3px solid var(--warning)">
+              <div style="font-weight:700;font-size:0.85rem;color:var(--gray-800);margin-bottom:0.35rem">🔸
+                เขตความเร็วต่ำ (Low Velocity Zone)</div>
+              <p style="font-size:0.82rem;margin:0;color:var(--gray-600)">ความลึก ~100-400 กม.
+                คลื่นไหวสะเทือนมี<strong>ความเร็วลดลง</strong>
+                เป็นบริเวณที่มีความดันสูงไม่พอที่จะทำให้แร่คงสภาพเป็นของแข็ง สสารบางส่วนหลอมตัวได้
+                เป็น<strong>แหล่งกำเนิดแมกมา</strong></p>
+            </div>
+            <div
+              style="background:var(--secondary-light);border-radius:var(--border-radius-sm);padding:0.85rem;border-left:3px solid var(--secondary)">
+              <div style="font-weight:700;font-size:0.85rem;color:var(--gray-800);margin-bottom:0.35rem">🔸
+                เขตเปลี่ยนแปลง (Transition Zone)</div>
+              <p style="font-size:0.82rem;margin:0;color:var(--gray-600)">ความลึก ~400-660 กม.
+                คลื่นไหวสะเทือนมีความเร็วเพิ่มขึ้น<strong>ในอัตราไม่สม่ำเสมอ</strong>
+                เนื่องจากโครงสร้างของแร่มีการเปลี่ยนแปลง</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. มัชฌิมภาค -->
+        <div class="layer-card fade-in">
+          <div class="layer-card-header" style="background:linear-gradient(135deg, #5a7a4a, #3a5230)">
+            <div class="layer-card-icon" style="font-size:1.3rem">③</div>
+            <div>
+              <h3>มัชฌิมภาค</h3>
+              <div class="layer-en">Mesosphere</div>
+            </div>
+          </div>
+          <div class="layer-card-body">
+            <div class="layer-props">
+              <div class="layer-prop">
+                <div class="layer-prop-label">ความลึก</div>
+                <div class="layer-prop-value">660 – 2,900 กม.</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">ความหนาแน่น</div>
+                <div class="layer-prop-value">~5.0 g/cm³</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">สถานะ</div>
+                <div class="layer-prop-value">ของแข็ง</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">ส่วนประกอบ</div>
+                <div class="layer-prop-value">เนื้อโลกตอนล่าง</div>
+              </div>
+            </div>
+            <p class="layer-desc">
+              ชั้นที่อยู่ใต้ฐานธรณีภาค เป็นส่วนของเนื้อโลกตอนล่าง (Lower Mantle)
+              มีสถานะเป็น<strong>ของแข็ง</strong>
+              คลื่นไหวสะเทือนเคลื่อนที่ด้วยความเร็วเพิ่มขึ้น<strong>อย่างสม่ำเสมอ</strong>
+              เนื่องจากความดันที่เพิ่มขึ้นตามความลึกทำให้แร่คงสภาพเป็นของแข็ง
+            </p>
+          </div>
+        </div>
+
+        <!-- 4. แก่นโลกชั้นนอก -->
+        <div class="layer-card fade-in">
+          <div class="layer-card-header" style="background:linear-gradient(135deg, #e8a020, #b07010)">
+            <div class="layer-card-icon" style="font-size:1.3rem">④</div>
+            <div>
+              <h3>แก่นโลกชั้นนอก</h3>
+              <div class="layer-en">Outer Core</div>
+            </div>
+          </div>
+          <div class="layer-card-body">
+            <div class="layer-props">
+              <div class="layer-prop">
+                <div class="layer-prop-label">ความลึก</div>
+                <div class="layer-prop-value">2,900 – 5,150 กม.</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">ความหนาแน่น</div>
+                <div class="layer-prop-value">~11.0 g/cm³</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">สถานะ</div>
+                <div class="layer-prop-value"><span style="color:var(--danger);font-weight:700">ของเหลว</span></div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">หลักฐาน</div>
+                <div class="layer-prop-value">S-wave ไม่ผ่าน</div>
+              </div>
+            </div>
+            <p class="layer-desc">
+              ประกอบด้วยสสารที่มีสถานะเป็น<strong>ของเหลว</strong>
+              เป็นเขตที่คลื่นปฐมภูมิมีความเร็วลดลงอย่างฉับพลันเมื่อเข้าสู่ชั้นนี้
+              แล้วจึงเพิ่มขึ้น ในขณะที่<strong>คลื่นทุติยภูมิไม่สามารถเคลื่อนที่ผ่านได้</strong>
+              (เนื่องจาก S-wave ผ่านได้เฉพาะของแข็ง)
+            </p>
+            <div class="info-box warning" style="margin:0.75rem 0 0;padding:0.75rem 1rem">
+              <div class="info-box-icon" style="font-size:1rem">🧲</div>
+              <div class="info-box-content">
+                <p style="font-size:0.82rem;margin:0">
+                  การหมุนเวียนของโลหะเหลวในแก่นโลกชั้นนอกทำให้เกิด<strong>สนามแม่เหล็กโลก (Geomagnetic Field)</strong>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. แก่นโลกชั้นใน -->
+        <div class="layer-card fade-in">
+          <div class="layer-card-header" style="background:linear-gradient(135deg, #d4380d, #8b1e0a)">
+            <div class="layer-card-icon" style="font-size:1.3rem">⑤</div>
+            <div>
+              <h3>แก่นโลกชั้นใน</h3>
+              <div class="layer-en">Inner Core</div>
+            </div>
+          </div>
+          <div class="layer-card-body">
+            <div class="layer-props">
+              <div class="layer-prop">
+                <div class="layer-prop-label">ความลึก</div>
+                <div class="layer-prop-value">5,150 – 6,371 กม.</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">ความหนาแน่น</div>
+                <div class="layer-prop-value">~13.0 g/cm³</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">สถานะ</div>
+                <div class="layer-prop-value">ของแข็ง</div>
+              </div>
+              <div class="layer-prop">
+                <div class="layer-prop-label">รัศมี</div>
+                <div class="layer-prop-value">~1,220 กม.</div>
+              </div>
+            </div>
+            <p class="layer-desc">
+              บริเวณใจกลางโลก มีสถานะเป็น<strong>ของแข็ง</strong> มีความหนาแน่นสูงที่สุดในโลก
+              มีเพียงคลื่นปฐมภูมิที่สามารถเดินทางมาถึงได้ แต่ในทางทฤษฎีเชื่อว่าเมื่อ P-wave
+              เคลื่อนที่ผ่านรอยต่อระหว่างแก่นโลกชั้นนอกและชั้นใน
+              สามารถทำให้เกิด<strong>คลื่น S-wave ขึ้นใหม่ได้</strong>
+              ในชั้นนี้คลื่นทั้งสองเคลื่อนที่ด้วยความเร็วค่อนข้างคงที่
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ตาราง 5 ชั้น -->
+      <h3 style="font-size:1.2rem;margin:2.5rem 0 1rem;color:var(--gray-800)" class="fade-in">📊
+        ตารางสรุปโครงสร้างโลกตามสมบัติเชิงกล</h3>
+      <div class="data-table-wrapper fade-in">
+        <table class="data-table" role="table" aria-label="ตารางโครงสร้างโลกตามสมบัติเชิงกล">
+          <thead>
+            <tr>
+              <th>ชั้น</th>
+              <th>ความลึก (กม.)</th>
+              <th>สถานะ</th>
+              <th>ความหนาแน่น (g/cm³)</th>
+              <th>ลักษณะคลื่น</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>ธรณีภาค</strong><br><small>Lithosphere</small></td>
+              <td>0 – 100</td>
+              <td><span class="badge badge-blue">ของแข็ง (แข็งเกร็ง)</span></td>
+              <td>2.9</td>
+              <td>P, S ผ่าน — ความเร็วเพิ่มขึ้นเร็ว</td>
+            </tr>
+            <tr>
+              <td><strong>ฐานธรณีภาค</strong><br><small>Asthenosphere</small></td>
+              <td>100 – 660</td>
+              <td><span class="badge badge-green">ของแข็ง (พลาสติก)</span></td>
+              <td>3.3</td>
+              <td>P, S ผ่าน — ความเร็วไม่สม่ำเสมอ มี LVZ</td>
+            </tr>
+            <tr>
+              <td><strong>มัชฌิมภาค</strong><br><small>Mesosphere</small></td>
+              <td>660 – 2,900</td>
+              <td><span class="badge badge-blue">ของแข็ง</span></td>
+              <td>5.0</td>
+              <td>P, S ผ่าน — ความเร็วเพิ่มสม่ำเสมอ</td>
+            </tr>
+            <tr>
+              <td><strong>แก่นโลกชั้นนอก</strong><br><small>Outer Core</small></td>
+              <td>2,900 – 5,150</td>
+              <td><span class="badge badge-orange">ของเหลว</span></td>
+              <td>11.0</td>
+              <td>P ผ่าน (ความเร็วลดแล้วเพิ่ม) — <strong>S ไม่ผ่าน</strong></td>
+            </tr>
+            <tr>
+              <td><strong>แก่นโลกชั้นใน</strong><br><small>Inner Core</small></td>
+              <td>5,150 – 6,371</td>
+              <td><span class="badge badge-red">ของแข็ง</span></td>
+              <td>13.0</td>
+              <td>P เท่านั้น — ความเร็วค่อนข้างคงที่</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 4: เปรียบเทียบ ===== -->
+  <section class="section section-alt" id="comparison">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-label">สรุป</div>
+        <h2>เปรียบเทียบการแบ่งโครงสร้างโลกทั้งสองเกณฑ์</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">
+          การแบ่งโครงสร้างโลกตามองค์ประกอบทางเคมีและตามสมบัติเชิงกลไม่ตรงกันทุกชั้น
+          เพราะใช้เกณฑ์ที่แตกต่างกัน
+        </p>
+      </div>
+
+      <!-- Comparison Table -->
+      <div class="data-table-wrapper fade-in">
+        <table class="data-table" role="table" aria-label="ตารางเปรียบเทียบการแบ่งโครงสร้างโลกสองเกณฑ์">
+          <thead>
+            <tr>
+              <th>ความลึก (กม.)</th>
+              <th>ตามองค์ประกอบทางเคมี</th>
+              <th>ตามสมบัติเชิงกล</th>
+              <th>สถานะ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>0 – 70</td>
+              <td>เปลือกโลก (Crust)</td>
+              <td>ธรณีภาค (Lithosphere)</td>
+              <td>ของแข็ง แข็งเกร็ง</td>
+            </tr>
+            <tr>
+              <td>70 – 100</td>
+              <td>เนื้อโลก (Mantle)</td>
+              <td>ธรณีภาค (Lithosphere)</td>
+              <td>ของแข็ง แข็งเกร็ง</td>
+            </tr>
+            <tr>
+              <td>100 – 400</td>
+              <td>เนื้อโลก (Mantle)</td>
+              <td>ฐานธรณีภาค — เขตความเร็วต่ำ (LVZ)</td>
+              <td>ของแข็ง พลาสติก บางส่วนหลอมเหลว</td>
+            </tr>
+            <tr>
+              <td>400 – 660</td>
+              <td>เนื้อโลก (Mantle)</td>
+              <td>ฐานธรณีภาค — เขตเปลี่ยนแปลง</td>
+              <td>ของแข็ง พลาสติก</td>
+            </tr>
+            <tr>
+              <td>660 – 2,900</td>
+              <td>เนื้อโลก (Mantle)</td>
+              <td>มัชฌิมภาค (Mesosphere)</td>
+              <td>ของแข็ง</td>
+            </tr>
+            <tr>
+              <td>2,900 – 5,150</td>
+              <td>แก่นโลก (Core)</td>
+              <td>แก่นโลกชั้นนอก (Outer Core)</td>
+              <td>ของเหลว</td>
+            </tr>
+            <tr>
+              <td>5,150 – 6,371</td>
+              <td>แก่นโลก (Core)</td>
+              <td>แก่นโลกชั้นใน (Inner Core)</td>
+              <td>ของแข็ง</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Summary boxes -->
+      <div class="comparison-grid fade-in">
+        <div class="comparison-card">
+          <div class="comparison-header"
+            style="background:linear-gradient(135deg, var(--primary), var(--primary-dark))">
+            <span style="font-size:1.5rem">⚗️</span>
+            <h3>ตามองค์ประกอบทางเคมี</h3>
+          </div>
+          <div class="comparison-body">
+            <p style="font-size:0.9rem;margin-bottom:1rem">
+              แบ่งตาม<strong>ชนิดของธาตุและสารประกอบ</strong>ที่เป็นองค์ประกอบ</p>
+            <ul style="list-style:none;padding:0">
+              <li style="padding:0.6rem 0;border-bottom:1px solid var(--gray-100);font-size:0.9rem">
+                <span class="badge badge-blue" style="margin-right:0.5rem">1</span>
+                <strong>เปลือกโลก (Crust)</strong> — Si, Al, Mg
+              </li>
+              <li style="padding:0.6rem 0;border-bottom:1px solid var(--gray-100);font-size:0.9rem">
+                <span class="badge badge-green" style="margin-right:0.5rem">2</span>
+                <strong>เนื้อโลก (Mantle)</strong> — Si, Mg, Fe
+              </li>
+              <li style="padding:0.6rem 0;font-size:0.9rem">
+                <span class="badge badge-orange" style="margin-right:0.5rem">3</span>
+                <strong>แก่นโลก (Core)</strong> — Fe, Ni
+              </li>
+            </ul>
+            <div class="info-box primary" style="margin-top:1rem;padding:0.75rem 1rem">
+              <div class="info-box-icon" style="font-size:1rem">🔬</div>
+              <div class="info-box-content">
+                <p style="font-size:0.82rem;margin:0">ข้อมูลจาก: หินบนผิวโลก, หินแปลกปลอม (Xenolith), อุกกาบาตเหล็ก</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="comparison-card">
+          <div class="comparison-header" style="background:linear-gradient(135deg, var(--secondary), var(--secondary))">
+            <span style="font-size:1.5rem">🌊</span>
+            <h3>ตามสมบัติเชิงกล</h3>
+          </div>
+          <div class="comparison-body">
+            <p style="font-size:0.9rem;margin-bottom:1rem">แบ่งตาม<strong>พฤติกรรมของวัสดุเมื่อมีแรงกระทำ</strong>
+              โดยดูจากคลื่นไหวสะเทือน</p>
+            <ul style="list-style:none;padding:0">
+              <li style="padding:0.5rem 0;border-bottom:1px solid var(--gray-100);font-size:0.88rem">
+                <span class="badge badge-blue" style="margin-right:0.5rem">1</span>
+                <strong>ธรณีภาค</strong> — แข็งเกร็ง
+              </li>
+              <li style="padding:0.5rem 0;border-bottom:1px solid var(--gray-100);font-size:0.88rem">
+                <span class="badge badge-green" style="margin-right:0.5rem">2</span>
+                <strong>ฐานธรณีภาค</strong> — พลาสติก (มี LVZ)
+              </li>
+              <li style="padding:0.5rem 0;border-bottom:1px solid var(--gray-100);font-size:0.88rem">
+                <span class="badge badge-green" style="margin-right:0.5rem">3</span>
+                <strong>มัชฌิมภาค</strong> — ของแข็ง
+              </li>
+              <li style="padding:0.5rem 0;border-bottom:1px solid var(--gray-100);font-size:0.88rem">
+                <span class="badge badge-orange" style="margin-right:0.5rem">4</span>
+                <strong>แก่นโลกชั้นนอก</strong> — ของเหลว
+              </li>
+              <li style="padding:0.5rem 0;font-size:0.88rem">
+                <span class="badge badge-red" style="margin-right:0.5rem">5</span>
+                <strong>แก่นโลกชั้นใน</strong> — ของแข็ง
+              </li>
+            </ul>
+            <div class="info-box secondary" style="margin-top:1rem;padding:0.75rem 1rem">
+              <div class="info-box-icon" style="font-size:1rem">〰️</div>
+              <div class="info-box-content">
+                <p style="font-size:0.82rem;margin:0">ข้อมูลจาก: ความเร็วคลื่นปฐมภูมิ (P-wave) และคลื่นทุติยภูมิ
+                  (S-wave)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Key Insights -->
+      <div class="highlight-box fade-in">
+        <h4 style="font-size:1.05rem;margin-bottom:1rem;color:var(--primary)">💡 สรุปประเด็นสำคัญ</h4>
+        <ul style="list-style:none;padding:0">
+          <li
+            style="padding:0.5rem 0;border-bottom:1px solid rgba(26,111,168,0.15);font-size:0.92rem;display:flex;gap:0.75rem;align-items:flex-start">
+            <span>✅</span>
+            <span>ข้อมูลสำคัญในการแบ่งโครงสร้างโลกตามองค์ประกอบทางเคมี ได้แก่ องค์ประกอบทางเคมีของหิน อุกกาบาตเหล็ก
+              และข้อมูลคลื่นไหวสะเทือน</span>
+          </li>
+          <li
+            style="padding:0.5rem 0;border-bottom:1px solid rgba(26,111,168,0.15);font-size:0.92rem;display:flex;gap:0.75rem;align-items:flex-start">
+            <span>✅</span>
+            <span>คลื่นปฐมภูมิ (P-wave) เคลื่อนที่ผ่านตัวกลางได้ทุกสถานะ ส่วนคลื่นทุติยภูมิ (S-wave)
+              เคลื่อนที่ผ่านได้เฉพาะของแข็ง</span>
+          </li>
+          <li
+            style="padding:0.5rem 0;border-bottom:1px solid rgba(26,111,168,0.15);font-size:0.92rem;display:flex;gap:0.75rem;align-items:flex-start">
+            <span>✅</span>
+            <span>การหายไปของ S-wave ที่ระดับ 2,900 กม. เป็นหลักฐานว่าแก่นโลกชั้นนอกมีสถานะเป็นของเหลว</span>
+          </li>
+          <li style="padding:0.5rem 0;font-size:0.92rem;display:flex;gap:0.75rem;align-items:flex-start">
+            <span>✅</span>
+            <span>เนื้อโลก (Mantle) สอดคล้องกับ 3 ชั้นตามสมบัติเชิงกล ได้แก่ ส่วนบนของธรณีภาค ฐานธรณีภาค
+              และมัชฌิมภาค</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUIZ SECTION ===== -->
+  <section class="quiz-section" id="quiz">
+    <div class="quiz-container">
+      <div class="quiz-header-section fade-in">
+        <div class="section-label" style="background:rgba(255,255,255,0.2);color:#fff">🧪 แบบทดสอบ</div>
+        <h2>ทดสอบความรู้เรื่องโครงสร้างโลก</h2>
+        <p>แบบทดสอบ 2 ชุด ชุดละ 10 ข้อ — ตอบแล้วมีเฉลยพร้อมคำอธิบาย</p>
+      </div>
+
+      <div class="quiz-selector fade-in">
+        <button class="quiz-selector-btn active" id="quiz-set1-btn" data-set="1">
+          📝 ชุดที่ 1 — ข้อมูลการศึกษา & เคมี
+        </button>
+        <button class="quiz-selector-btn" id="quiz-set2-btn" data-set="2">
+          📝 ชุดที่ 2 — สมบัติเชิงกล & เปรียบเทียบ
+        </button>
+      </div>
+
+      <div class="quiz-card fade-in">
+        <!-- Progress -->
+        <div class="quiz-progress-bar">
+          <div class="quiz-progress-fill" id="quiz-progress" style="width:10%"></div>
+        </div>
+
+        <!-- Question Container -->
+        <div id="quiz-question-container">
+          <div class="quiz-info">
+            <div class="quiz-counter" id="quiz-counter">ข้อที่ 1 จาก 10 ข้อ</div>
+            <div class="quiz-score-display" id="quiz-score">คะแนน: 0/10</div>
+          </div>
+
+          <div class="quiz-question">
+            <p class="quiz-question-text" id="quiz-question-text">กำลังโหลดคำถาม...</p>
+            <div class="quiz-options" id="quiz-options"></div>
+          </div>
+
+          <div class="quiz-feedback" id="quiz-feedback"></div>
+
+          <div class="quiz-actions">
+            <button class="btn btn-primary" id="btn-check" disabled>✅ ตรวจคำตอบ</button>
+            <button class="btn btn-success" id="btn-next" style="display:none">➡️ ข้อถัดไป</button>
+          </div>
+        </div>
+
+        <!-- Result -->
+        <div id="quiz-result" style="display:none">
+          <div class="quiz-result-card">
+            <div class="quiz-result-stars" id="result-stars">⭐⭐⭐</div>
+            <div class="quiz-result-score" id="result-score">8/10</div>
+            <div class="quiz-result-label" id="result-percent">คะแนน 80%</div>
+            <p class="quiz-result-msg" id="result-msg">เก่งมาก!</p>
+            <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+              <button class="btn btn-primary" id="btn-retry">🔄 ทำแบบทดสอบอีกครั้ง</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">🌍 โครงสร้างโลก</div>
+          <p class="footer-desc">
+            สื่อการเรียนการสอนดิจิทัล วิชาวิทยาศาสตร์โลกและอวกาศ บทที่ 5: โครงสร้างโลก
+            สำหรับนักเรียนระดับมัธยมศึกษาปีที่ 4-6 ตามหลักสูตรสถาบันส่งเสริมการสอนวิทยาศาสตร์และเทคโนโลยี (สสวท.)
+          </p>
+          <p class="footer-desc" style="margin-top:0.75rem">
+            ✏️ จัดทำโดย <strong style="color:rgba(255,255,255,0.9)">ครูสุวรรณษา เดชรักษา</strong>
+          </p>
+        </div>
+        <div>
+          <div class="footer-heading">เนื้อหา</div>
+          <ul class="footer-links">
+            <li><a href="#intro">บทนำ</a></li>
+            <li><a href="#study-methods">ข้อมูลในการศึกษา</a></li>
+            <li><a href="#chemical-layers">ตามองค์ประกอบทางเคมี</a></li>
+            <li><a href="#mechanical-layers">ตามสมบัติเชิงกล</a></li>
+            <li><a href="#comparison">เปรียบเทียบ</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-heading">แบบทดสอบ</div>
+          <ul class="footer-links">
+            <li><a href="#quiz">ชุดที่ 1 — ข้อมูลการศึกษา</a></li>
+            <li><a href="#quiz">ชุดที่ 2 — สมบัติเชิงกล</a></li>
+          </ul>
+          <div class="footer-heading" style="margin-top:1.5rem">อ้างอิง</div>
+          <ul class="footer-links">
+            <li><a href="#" style="cursor:default;opacity:0.7">หนังสือเรียนวิทยาศาสตร์โลกและอวกาศ ม.6, สสวท.</a></li>
+            <li><a href="#" style="cursor:default;opacity:0.7">บทที่ 5 หน้า 88-113</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2567 สื่อการเรียนการสอน โครงสร้างโลก | วิทยาศาสตร์โลกและอวกาศ ม.4-6</p>
+        <p style="margin-top:0.25rem">จัดทำโดย ครูสุวรรณษา เดชรักษา</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scroll-top" title="กลับด้านบน" aria-label="กลับด้านบน">↑</button>
+
+  <script src="quiz.js"></script>
+</body>
+
+</html>
