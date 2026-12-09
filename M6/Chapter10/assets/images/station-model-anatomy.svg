@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 460" width="100%" height="auto" role="img" aria-labelledby="title-station desc-station">
+  <title id="title-station">โครงสร้างสัญลักษณ์สถานีตรวจอากาศผิวพื้น (WMO Station Model)</title>
+  <desc id="desc-station">ตัวอย่างสัญลักษณ์แสดงองค์ประกอบลมฟ้าอากาศจากสถานีตรวจอากาศผิวพื้น ตามหนังสือเรียน สสวท. รูป 10.2 อุณหภูมิ 29 จุดน้ำค้าง 20 ความกดอากาศ 998 เมฆ 7/8 พายุฝนฟ้าคะนอง ลม SSE 15 knots</desc>
+  <defs>
+    <marker id="ptr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0369a1"/>
+    </marker>
+    <filter id="boxDrop" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="780" height="460" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="16" width="740" height="42" rx="10" fill="#e0f2fe"/>
+  <text x="390" y="42" text-anchor="middle" font-family="'Prompt','Sarabun',sans-serif" font-size="16" font-weight="700" fill="#0c4a6e">
+    องค์ประกอบของสัญลักษณ์สถานีตรวจอากาศผิวพื้น (อ้างอิงรูป 10.2 สสวท. และมาตรฐาน WMO)
+  </text>
+
+  <!-- Central Station Model Canvas Area -->
+  <rect x="240" y="76" width="300" height="270" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" filter="url(#boxDrop)"/>
+
+  <!-- Station Circle at (390, 215), r=24 -> 7/8 cloud cover (black with vertical white slit) -->
+  <circle cx="390" cy="215" r="24" fill="#0f172a" stroke="#0f172a" stroke-width="2.5"/>
+  <rect x="387" y="191.5" width="6" height="47" fill="#ffffff"/>
+  <circle cx="390" cy="215" r="24" fill="none" stroke="#0f172a" stroke-width="2.5"/>
+
+  <!-- Wind Shaft from SSE (155 deg): outward unit ux=0.4226, uy=0.9063; clockwise perp px=-0.9063, py=0.4226 -->
+  <line x1="400.1" y1="236.8" x2="425.5" y2="291.1" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Full barb (10 knots) at tip -->
+  <line x1="425.5" y1="291.1" x2="405.8" y2="307.2" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+  <!-- Half barb (5 knots) 11px inward -->
+  <line x1="420.9" y1="281.2" x2="409.9" y2="290.1" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Temperature (Top Left) -->
+  <text x="342" y="176" text-anchor="end" font-family="'JetBrains Mono','Sarabun',monospace" font-size="24" font-weight="700" fill="#dc2626">29</text>
+
+  <!-- Present Weather (Mid Left: Thunderstorm R-bolt) -->
+  <g transform="translate(318, 203)" stroke="#0f172a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 0 0 L 0 22 M 0 2 L 13 2 L 5 11 L 15 22 L 10 22"/>
+    <path d="M 15 22 L 18 19 M 15 22 L 11 24"/>
+  </g>
+
+  <!-- Dew Point (Bottom Left) -->
+  <text x="342" y="271" text-anchor="end" font-family="'JetBrains Mono','Sarabun',monospace" font-size="24" font-weight="700" fill="#dc2626">20</text>
+
+  <!-- Sea-Level Pressure 3-digit (Top Right) -->
+  <text x="438" y="176" text-anchor="start" font-family="'JetBrains Mono','Sarabun',monospace" font-size="24" font-weight="700" fill="#0f172a">998</text>
+
+  <!-- Pressure Tendency (Mid Right: rising then falling) -->
+  <polyline points="452,223 464,209 476,217" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Past Weather (Bottom Right: Shower / Inverted triangle in circle) -->
+  <g transform="translate(454, 260)">
+    <circle cx="0" cy="0" r="14" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+    <polygon points="-8,-6 8,-6 0,9" fill="none" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Callout Labels Left Column -->
+  <g font-family="'Sarabun',sans-serif">
+    <!-- Temperature -->
+    <rect x="20" y="138" width="190" height="44" rx="8" fill="#ffffff" stroke="#fecaca" stroke-width="1.5" filter="url(#boxDrop)"/>
+    <text x="32" y="157" font-size="13" font-weight="700" fill="#991b1b">อุณหภูมิอากาศ (T)</text>
+    <text x="32" y="174" font-size="12" fill="#475569">อ่านค่าได้ 29 °C (ตำแหน่งบนซ้าย)</text>
+    <line x1="210" y1="160" x2="298" y2="168" stroke="#0369a1" stroke-width="1.5" marker-end="url(#ptr)"/>
+
+    <!-- Present Weather -->
+    <rect x="20" y="193" width="190" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#boxDrop)"/>
+    <text x="32" y="212" font-size="13" font-weight="700" fill="#0f172a">สภาพลมฟ้าอากาศปัจจุบัน</text>
+    <text x="32" y="229" font-size="12" fill="#475569">สัญลักษณ์พายุฝนฟ้าคะนอง</text>
+    <line x1="210" y1="216" x2="306" y2="216" stroke="#0369a1" stroke-width="1.5" marker-end="url(#ptr)"/>
+
+    <!-- Dew Point -->
+    <rect x="20" y="250" width="190" height="46" rx="8" fill="#ffffff" stroke="#fecaca" stroke-width="1.5" filter="url(#boxDrop)"/>
+    <text x="32" y="269" font-size="13" font-weight="700" fill="#991b1b">อุณหภูมิจุดน้ำค้าง (Td)</text>
+    <text x="32" y="286" font-size="12" fill="#475569">อ่านค่าได้ 20 °C (ตำแหน่งล่างซ้าย)</text>
+    <line x1="210" y1="268" x2="298" y2="265" stroke="#0369a1" stroke-width="1.5" marker-end="url(#ptr)"/>
+
+    <!-- Wind -->
+    <rect x="20" y="308" width="205" height="52" rx="8" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5" filter="url(#boxDrop)"/>
+    <text x="32" y="327" font-size="13" font-weight="700" fill="#0c4a6e">ทิศทางและอัตราเร็วลม</text>
+    <text x="32" y="344" font-size="12" fill="#475569">พัดจากทิศ SSE (155°) ที่ 15 knots</text>
+    <line x1="225" y1="325" x2="402" y2="288" stroke="#0369a1" stroke-width="1.5" marker-end="url(#ptr)"/>
+  </g>
+
+  <!-- Callout Labels Top & Right Column -->
+  <g font-family="'Sarabun',sans-serif">
+    <!-- Cloud cover -->
+    <rect x="278" y="84" width="224" height="42" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+    <text x="390" y="102" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">ปริมาณเมฆปกคลุมท้องฟ้า</text>
+    <text x="390" y="119" text-anchor="middle" font-size="12" fill="#475569">7/8 ส่วน (เมฆมาก มีช่องว่างเล็กน้อย)</text>
+    <line x1="390" y1="126" x2="390" y2="184" stroke="#0369a1" stroke-width="1.5" marker-end="url(#ptr)"/>
+
+    <!-- Pressure -->
+    <rect x="565" y="138" width="195" height="54" rx="8" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5" filter="url(#boxDrop)"/>
+    <text x="577" y="157" font-size="13" font-weight="700" fill="#0c4a6e">ความกดอากาศที่ระดับน้ำทะเล</text>
+    <text x="577" y="174" font-size="12" fill="#475569">รหัส 998 → 999.8 hPa</text>
+    <text x="577" y="187" font-size="11" fill="#0369a1">(เลขตัวแรก ≥ 5 เติม 9 ด้านหน้า)</text>
+    <line x1="565" y1="166" x2="495" y2="168" stroke="#0369a1" stroke-width="1.5" marker-end="url(#ptr)"/>
+
+    <!-- Pressure Tendency -->
+    <rect x="565" y="200" width="195" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#boxDrop)"/>
+    <text x="577" y="219" font-size="13" font-weight="700" fill="#0f172a">แนวโน้มความกดอากาศ 3 ชม.</text>
+    <text x="577" y="236" font-size="12" fill="#475569">เพิ่มขึ้นแล้วลดลง (ไม่เสถียร)</text>
+    <line x1="565" y1="220" x2="486" y2="217" stroke="#0369a1" stroke-width="1.5" marker-end="url(#ptr)"/>
+
+    <!-- Past Weather -->
+    <rect x="565" y="256" width="195" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#boxDrop)"/>
+    <text x="577" y="275" font-size="13" font-weight="700" fill="#0f172a">สภาพลมฟ้าอากาศที่ผ่านมา</text>
+    <text x="577" y="292" font-size="12" fill="#475569">มีฝนตกซู่ (Shower) ใน 3–6 ชม. ก่อน</text>
+    <line x1="565" y1="274" x2="474" y2="265" stroke="#0369a1" stroke-width="1.5" marker-end="url(#ptr)"/>
+  </g>
+
+  <!-- Bottom note strip -->
+  <rect x="20" y="382" width="740" height="62" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="36" y="405" font-family="'Sarabun',sans-serif" font-size="13" font-weight="700" fill="#0c4a6e">
+    หลักสำคัญในการอ่านสัญลักษณ์สถานีตรวจอากาศผิวพื้น:
+  </text>
+  <text x="36" y="424" font-family="'Sarabun',sans-serif" font-size="12.5" fill="#334155">
+    1) ตำแหน่งของข้อมูลทุกตัวจะคงที่เสมอ ยกเว้นก้านลมซึ่งหันไปตามทิศทางที่ลมพัดมา  2) ในซีกโลกเหนือ ขนนกลมจะชี้เข้าด้านตามเข็มนาฬิกา (สู่หย่อมความกดอากาศต่ำ)
+  </text>
+  <text x="36" y="439" font-family="'Sarabun',sans-serif" font-size="12" fill="#475569">
+    3) การถอดรหัสความกดอากาศ: ถ้าเลขขึ้นต้น 0–4 ให้เติม 10 นำหน้า (เช่น 124 → 1012.4 hPa) | ถ้าขึ้นต้น 5–9 ให้เติม 9 นำหน้า (เช่น 998 → 999.8 hPa)
+  </text>
+</svg>

@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="100%" height="auto" role="img" aria-labelledby="title-radar desc-radar">
+  <title id="title-radar">หลักการทำงานของเรดาร์ตรวจอากาศและภาพแบบ PPI</title>
+  <desc id="desc-radar">เรดาร์ตรวจอากาศปล่อยคลื่นไมโครเวฟมุมเงยต่ำสุดกระทบหยาดน้ำฟ้าในเมฆฝน สะท้อนกลับเป็นค่าเดซิเบล dBZ กวาดมุม 360 องศา สร้างภาพ PPI</desc>
+
+  <rect x="0" y="0" width="820" height="440" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <rect x="18" y="14" width="784" height="38" rx="10" fill="#e0f2fe"/>
+  <text x="410" y="39" text-anchor="middle" font-family="'Prompt','Sarabun',sans-serif" font-size="15.5" font-weight="700" fill="#0c4a6e">
+    หลักการทำงานของเรดาร์ตรวจอากาศ (Weather Radar) และภาพเรดาร์แบบ PPI (อ้างอิงรูป 10.11 – 10.12 สสวท.)
+  </text>
+
+  <!-- Left Panel: Side-view Microwave Beam -->
+  <rect x="18" y="64" width="440" height="360" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="238" y="88" text-anchor="middle" font-family="'Prompt','Sarabun',sans-serif" font-size="14" font-weight="700" fill="#0369a1">
+    1. การปล่อยคลื่นไมโครเวฟและรับสัญญาณสะท้อนกลับ
+  </text>
+
+  <!-- Scene -->
+  <rect x="32" y="100" width="412" height="225" rx="10" fill="#eff6ff"/>
+  <!-- Ground + Buildings obstacle -->
+  <rect x="32" y="294" width="412" height="31" fill="#86efac"/>
+  <rect x="148" y="274" width="16" height="20" fill="#94a3b8" stroke="#475569"/>
+  <rect x="168" y="266" width="14" height="28" fill="#cbd5e1" stroke="#475569"/>
+  <text x="162" y="313" text-anchor="middle" font-family="'Sarabun',sans-serif" font-size="10.5" fill="#0f172a">สิ่งกีดขวาง/อาคาร</text>
+
+  <!-- Radar Tower -->
+  <g transform="translate(74, 260)">
+    <polygon points="-10,34 10,34 6,6 -6,6" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.5"/>
+    <circle cx="0" cy="-6" r="14" fill="#ffffff" stroke="#0369a1" stroke-width="2"/>
+    <path d="M 3 -14 Q 14 -6 3 4" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  </g>
+
+  <!-- Microwave Beam Cone above building -->
+  <polygon points="88,252 385,152 395,244" fill="#facc15" fill-opacity="0.22" stroke="#d97706" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <!-- Outgoing waves (orange) -->
+  <g fill="none" stroke="#ea580c" stroke-width="2.2">
+    <path d="M 122 232 Q 130 244 125 258"/>
+    <path d="M 162 218 Q 172 236 165 254"/>
+    <path d="M 205 204 Q 218 228 210 250"/>
+  </g>
+  <!-- Reflected waves (blue dashed) -->
+  <g fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="4 3">
+    <path d="M 272 192 Q 260 215 268 238"/>
+    <path d="M 232 206 Q 222 224 228 242"/>
+  </g>
+  <text x="176" y="200" font-family="'Sarabun',sans-serif" font-size="11.5" font-weight="700" fill="#c2410c">คลื่นไมโครเวฟส่งออก →</text>
+  <text x="208" y="271" font-family="'Sarabun',sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">← สัญญาณสะท้อนกลับ (dBZ)</text>
+
+  <!-- Rain Cloud & Precipitation -->
+  <path d="M 285 162 Q 290 124 328 122 Q 355 106 388 122 Q 422 126 420 162 Q 408 178 394 176 L 302 176 Q 282 174 285 162 Z" fill="#64748b" stroke="#334155" stroke-width="1.6"/>
+  <text x="352" y="152" text-anchor="middle" font-family="'Sarabun',sans-serif" font-size="12" font-weight="700" fill="#ffffff">เมฆฝนฟ้าคะนอง</text>
+  <!-- Raindrops in cloud path -->
+  <g stroke="#0284c7" stroke-width="2" stroke-dasharray="4 4">
+    <line x1="315" y1="180" x2="305" y2="290"/>
+    <line x1="335" y1="180" x2="325" y2="290"/>
+    <line x1="355" y1="180" x2="345" y2="290"/>
+    <line x1="375" y1="180" x2="365" y2="290"/>
+    <line x1="395" y1="180" x2="385" y2="290"/>
+  </g>
+
+  <text x="32" y="346" font-family="'Sarabun',sans-serif" font-size="12" fill="#0f172a">
+    • ตั้งค่ามุมเงยเดียวใกล้พื้นโลกที่สุดที่ข้ามสิ่งกีดขวางได้ และกวาดหมุน 360°
+  </text>
+  <text x="32" y="366" font-family="'Sarabun',sans-serif" font-size="12" fill="#0f172a">
+    • ตรวจวัด "หยาดน้ำฟ้าที่เกิดขึ้นแล้วในบรรยากาศ" (ยังไม่ใช่ฝนที่ตกถึงพื้นดิน)
+  </text>
+  <text x="32" y="386" font-family="'Sarabun',sans-serif" font-size="12" fill="#dc2626">
+    • ข้อควรระวัง: แถบยาวออกจากสถานีหรือขอบรัศมีมักเป็นสัญญาณรบกวน
+  </text>
+  <text x="32" y="406" font-family="'Sarabun',sans-serif" font-size="12" fill="#475569">
+    • ใช้ภาพต่อเนื่องหลายเวลาคาดคะเนทิศทางกลุ่มฝน (ควรตรวจร่วมกับดาวเทียม)
+  </text>
+
+  <!-- Right Panel: PPI Top View & dBZ Scale -->
+  <rect x="474" y="64" width="328" height="360" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="638" y="88" text-anchor="middle" font-family="'Prompt','Sarabun',sans-serif" font-size="14" font-weight="700" fill="#0369a1">
+    2. ภาพมุมมองด้านบน PPI &amp; สเกล dBZ
+  </text>
+
+  <!-- PPI Radar Scope -->
+  <g transform="translate(606, 224)">
+    <circle cx="0" cy="0" r="106" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+    <circle cx="0" cy="0" r="78" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="3 3"/>
+    <circle cx="0" cy="0" r="50" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="3 3"/>
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="-106" y1="0" x2="106" y2="0" stroke="#334155" stroke-width="1"/>
+    <line x1="0" y1="-106" x2="0" y2="106" stroke="#334155" stroke-width="1"/>
+
+    <!-- Rain Echoes -->
+    <ellipse cx="-32" cy="18" rx="34" ry="22" fill="#22c55e" fill-opacity="0.85"/>
+    <ellipse cx="-34" cy="18" rx="22" ry="14" fill="#facc15" fill-opacity="0.9"/>
+    <ellipse cx="-36" cy="18" rx="11" ry="8" fill="#f97316"/>
+    <circle cx="-38" cy="18" r="4" fill="#ef4444"/>
+
+    <!-- Secondary echo -->
+    <ellipse cx="42" cy="-38" rx="22" ry="15" fill="#22c55e" fill-opacity="0.8"/>
+    <ellipse cx="42" cy="-38" rx="10" ry="7" fill="#facc15"/>
+
+    <!-- Center Station -->
+    <circle cx="0" cy="0" r="3.5" fill="#38bdf8"/>
+    <line x1="0" y1="0" x2="72" y2="78" stroke="#38bdf8" stroke-width="1.6"/>
+    <text x="0" y="-92" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9.5" fill="#94a3b8">120 km</text>
+    <text x="0" y="-64" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9.5" fill="#94a3b8">90 km</text>
+    <text x="0" y="-36" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9.5" fill="#94a3b8">60 km</text>
+  </g>
+
+  <!-- Vertical dBZ Scale on far right -->
+  <g transform="translate(734, 122)" font-family="'Sarabun',sans-serif" font-size="11">
+    <rect x="0" y="0" width="18" height="28" fill="#a855f7"/>
+    <rect x="0" y="28" width="18" height="32" fill="#ef4444"/>
+    <rect x="0" y="60" width="18" height="34" fill="#f97316"/>
+    <rect x="0" y="94" width="18" height="34" fill="#facc15"/>
+    <rect x="0" y="128" width="18" height="36" fill="#22c55e"/>
+    <rect x="0" y="164" width="18" height="28" fill="#38bdf8"/>
+    <rect x="0" y="0" width="18" height="192" fill="none" stroke="#475569" stroke-width="1"/>
+    <text x="23" y="16" font-weight="700" fill="#7e22ce">60+ dBZ</text>
+    <text x="23" y="47" font-weight="700" fill="#dc2626">50+ dBZ</text>
+    <text x="23" y="79" font-weight="700" fill="#ea580c">40 dBZ</text>
+    <text x="23" y="114" font-weight="700" fill="#a16207">30 dBZ</text>
+    <text x="23" y="148" font-weight="700" fill="#15803d">20 dBZ</text>
+    <text x="23" y="182" fill="#0369a1">&lt;20 dBZ</text>
+  </g>
+
+  <text x="492" y="362" font-family="'Sarabun',sans-serif" font-size="12" fill="#0f172a">
+    • ค่า &lt; 20 dBZ: ละอองเมฆ/ไม่ใช่ฝนตกจริง
+  </text>
+  <text x="492" y="382" font-family="'Sarabun',sans-serif" font-size="12" fill="#15803d">
+    • 20–30 dBZ (เขียว-เหลือง): ฝนเล็กน้อย-ปานกลาง
+  </text>
+  <text x="492" y="402" font-family="'Sarabun',sans-serif" font-size="12" fill="#c2410c">
+    • 40+ dBZ (ส้ม-แดง-ม่วง): ฝนหนักถึงลูกเห็บ
+  </text>
+</svg>

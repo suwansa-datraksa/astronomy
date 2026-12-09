@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="100%" height="auto" role="img" aria-labelledby="title-wmo-chart desc-wmo-chart">
+  <title id="title-wmo-chart">ตารางสัญลักษณ์มาตรฐาน WMO: เมฆปกคลุม ขนนกแสดงความเร็วลม และสภาพอากาศปัจจุบัน</title>
+  <desc id="desc-wmo-chart">แสดงสัญลักษณ์ปริมาณเมฆ 0/8 ถึง 9/8 สัญลักษณ์ขนนกความเร็วลม 0 ถึง 65 นอต และสัญลักษณ์สภาพอากาศปัจจุบันมาตรฐาน WMO</desc>
+
+  <rect x="0" y="0" width="820" height="470" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Section 1: Cloud Cover Oktas -->
+  <rect x="18" y="16" width="784" height="128" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="34" y="40" font-family="'Prompt','Sarabun',sans-serif" font-size="14" font-weight="700" fill="#0c4a6e">
+    1. สัดส่วนปริมาณเมฆปกคลุมท้องฟ้า (Cloud Cover — หน่วย Oktas หรือส่วนในแปด)
+  </text>
+
+  <!-- 10 cloud circles across x=58, 134, 210, 286, 362, 438, 514, 590, 666, 742 at cy=82 r=18 -->
+  <g stroke="#0f172a" stroke-width="2" font-family="'Sarabun',sans-serif" text-anchor="middle">
+    <!-- 0/8 -->
+    <circle cx="58" cy="82" r="18" fill="#ffffff"/>
+    <text x="58" y="118" stroke="none" font-size="12" font-weight="700" fill="#0f172a">0/8</text>
+    <text x="58" y="134" stroke="none" font-size="11" fill="#475569">ท้องฟ้าโปร่ง</text>
+
+    <!-- 1/8 -->
+    <circle cx="134" cy="82" r="18" fill="#ffffff"/>
+    <line x1="134" y1="64" x2="134" y2="100"/>
+    <text x="134" y="118" stroke="none" font-size="12" font-weight="700" fill="#0f172a">1/8</text>
+    <text x="134" y="134" stroke="none" font-size="11" fill="#475569">เมฆเล็กน้อย</text>
+
+    <!-- 2/8 -->
+    <circle cx="210" cy="82" r="18" fill="#ffffff"/>
+    <path d="M 210 82 L 210 64 A 18 18 0 0 1 228 82 Z" fill="#0f172a"/>
+    <text x="210" y="118" stroke="none" font-size="12" font-weight="700" fill="#0f172a">2/8</text>
+    <text x="210" y="134" stroke="none" font-size="11" fill="#475569">เมฆบางส่วน</text>
+
+    <!-- 3/8 -->
+    <circle cx="286" cy="82" r="18" fill="#ffffff"/>
+    <path d="M 286 82 L 286 64 A 18 18 0 0 1 304 82 Z" fill="#0f172a"/>
+    <line x1="286" y1="82" x2="286" y2="100"/>
+    <text x="286" y="118" stroke="none" font-size="12" font-weight="700" fill="#0f172a">3/8</text>
+    <text x="286" y="134" stroke="none" font-size="11" fill="#475569">เมฆโปร่ง</text>
+
+    <!-- 4/8 -->
+    <circle cx="362" cy="82" r="18" fill="#ffffff"/>
+    <path d="M 362 64 A 18 18 0 0 1 362 100 Z" fill="#0f172a"/>
+    <text x="362" y="118" stroke="none" font-size="12" font-weight="700" fill="#0f172a">4/8</text>
+    <text x="362" y="134" stroke="none" font-size="11" fill="#475569">ครึ่งท้องฟ้า</text>
+
+    <!-- 5/8 -->
+    <circle cx="438" cy="82" r="18" fill="#ffffff"/>
+    <path d="M 438 64 A 18 18 0 0 1 438 100 Z" fill="#0f172a"/>
+    <line x1="420" y1="82" x2="438" y2="82"/>
+    <text x="438" y="118" stroke="none" font-size="12" font-weight="700" fill="#0f172a">5/8</text>
+    <text x="438" y="134" stroke="none" font-size="11" fill="#475569">เมฆปานกลาง</text>
+
+    <!-- 6/8 -->
+    <circle cx="514" cy="82" r="18" fill="#ffffff"/>
+    <path d="M 514 82 L 496 82 A 18 18 0 1 1 514 100 Z" fill="#0f172a"/>
+    <text x="514" y="118" stroke="none" font-size="12" font-weight="700" fill="#0f172a">6/8</text>
+    <text x="514" y="134" stroke="none" font-size="11" fill="#475569">เมฆเป็นส่วนมาก</text>
+
+    <!-- 7/8 -->
+    <circle cx="590" cy="82" r="18" fill="#0f172a"/>
+    <rect x="587.8" y="64.5" width="4.4" height="35" fill="#ffffff" stroke="none"/>
+    <circle cx="590" cy="82" r="18" fill="none"/>
+    <text x="590" y="118" stroke="none" font-size="12" font-weight="700" fill="#0f172a">7/8</text>
+    <text x="590" y="134" stroke="none" font-size="11" fill="#475569">เมฆมาก</text>
+
+    <!-- 8/8 -->
+    <circle cx="666" cy="82" r="18" fill="#0f172a"/>
+    <text x="666" y="118" stroke="none" font-size="12" font-weight="700" fill="#0f172a">8/8</text>
+    <text x="666" y="134" stroke="none" font-size="11" fill="#475569">มืดครึ้มเต็มฟ้า</text>
+
+    <!-- 9/8 -->
+    <circle cx="742" cy="82" r="18" fill="#ffffff"/>
+    <line x1="729" y1="69" x2="755" y2="95"/>
+    <line x1="755" y1="69" x2="729" y2="95"/>
+    <text x="742" y="118" stroke="none" font-size="12" font-weight="700" fill="#0f172a">9/8 (X)</text>
+    <text x="742" y="134" stroke="none" font-size="11" fill="#475569">ท้องฟ้าถูกบดบัง</text>
+  </g>
+
+  <!-- Section 2: Wind Barbs (Northern Hemisphere, shaft pointing RIGHT/East into the wind -> clockwise barb is DOWNWARD!) -->
+  <rect x="18" y="158" width="784" height="156" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="34" y="182" font-family="'Prompt','Sarabun',sans-serif" font-size="14" font-weight="700" fill="#0c4a6e">
+    2. ขนนกแสดงความเร็วลม (Wind Barbs — ซีกโลกเหนือ: ธงสามเหลี่ยม = 50 kt, ขีดยาว = 10 kt, ขีดสั้น = 5 kt; 1 knot ≈ 0.5144 m/s)
+  </text>
+
+  <!-- 8 Wind Barb Examples in 2 rows x 4 cols -->
+  <g stroke="#0f172a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" font-family="'Sarabun',sans-serif">
+    <!-- Row 1: Calm (0), 5 kt, 10 kt, 15 kt -->
+    <!-- Calm (0 kt) -->
+    <g transform="translate(88, 218)">
+      <circle cx="0" cy="0" r="8" fill="#ffffff"/>
+      <circle cx="0" cy="0" r="14" fill="none"/>
+      <text x="26" y="4" stroke="none" font-size="12.5" font-weight="700" fill="#0f172a">0 knots</text>
+      <text x="26" y="19" stroke="none" font-size="11" fill="#475569">ลมสงบ (Calm)</text>
+    </g>
+
+    <!-- 5 kt: half barb inset from tip -->
+    <g transform="translate(260, 218)">
+      <circle cx="0" cy="0" r="5" fill="#0f172a"/>
+      <line x1="5" y1="0" x2="54" y2="0"/>
+      <line x1="45" y1="0" x2="50" y2="11"/>
+      <text x="64" y="4" stroke="none" font-size="12.5" font-weight="700" fill="#0f172a">5 knots</text>
+      <text x="64" y="19" stroke="none" font-size="11" fill="#475569">(≈ 2.6 m/s)</text>
+    </g>
+
+    <!-- 10 kt: 1 full barb at tip -->
+    <g transform="translate(445, 218)">
+      <circle cx="0" cy="0" r="5" fill="#0f172a"/>
+      <line x1="5" y1="0" x2="54" y2="0"/>
+      <line x1="54" y1="0" x2="62" y2="18"/>
+      <text x="72" y="4" stroke="none" font-size="12.5" font-weight="700" fill="#0f172a">10 knots</text>
+      <text x="72" y="19" stroke="none" font-size="11" fill="#475569">(≈ 5.1 m/s)</text>
+    </g>
+
+    <!-- 15 kt: 1 full + 1 half -->
+    <g transform="translate(632, 218)">
+      <circle cx="0" cy="0" r="5" fill="#0f172a"/>
+      <line x1="5" y1="0" x2="54" y2="0"/>
+      <line x1="54" y1="0" x2="62" y2="18"/>
+      <line x1="45" y1="0" x2="50" y2="11"/>
+      <text x="72" y="4" stroke="none" font-size="12.5" font-weight="700" fill="#0f172a">15 knots</text>
+      <text x="72" y="19" stroke="none" font-size="11" fill="#475569">(≈ 7.7 m/s)</text>
+    </g>
+
+    <!-- Row 2: 20 kt, 25 kt, 50 kt, 65 kt -->
+    <!-- 20 kt -->
+    <g transform="translate(72, 276)">
+      <circle cx="0" cy="0" r="5" fill="#0f172a"/>
+      <line x1="5" y1="0" x2="54" y2="0"/>
+      <line x1="54" y1="0" x2="62" y2="18"/>
+      <line x1="45" y1="0" x2="53" y2="18"/>
+      <text x="70" y="4" stroke="none" font-size="12.5" font-weight="700" fill="#0f172a">20 knots</text>
+      <text x="70" y="19" stroke="none" font-size="11" fill="#475569">(≈ 10.3 m/s)</text>
+    </g>
+
+    <!-- 25 kt -->
+    <g transform="translate(256, 276)">
+      <circle cx="0" cy="0" r="5" fill="#0f172a"/>
+      <line x1="5" y1="0" x2="54" y2="0"/>
+      <line x1="54" y1="0" x2="62" y2="18"/>
+      <line x1="45" y1="0" x2="53" y2="18"/>
+      <line x1="36" y1="0" x2="41" y2="11"/>
+      <text x="70" y="4" stroke="none" font-size="12.5" font-weight="700" fill="#0f172a">25 knots</text>
+      <text x="70" y="19" stroke="none" font-size="11" fill="#475569">(≈ 12.9 m/s)</text>
+    </g>
+
+    <!-- 50 kt (filled pennant) -->
+    <g transform="translate(445, 276)">
+      <circle cx="0" cy="0" r="5" fill="#0f172a"/>
+      <line x1="5" y1="0" x2="54" y2="0"/>
+      <polygon points="54,0 40,0 50,18" fill="#0369a1" stroke="#0369a1"/>
+      <text x="72" y="4" stroke="none" font-size="12.5" font-weight="700" fill="#0369a1">50 knots</text>
+      <text x="72" y="19" stroke="none" font-size="11" fill="#475569">(≈ 25.7 m/s)</text>
+    </g>
+
+    <!-- 65 kt (1 pennant + 1 full + 1 half = 50+10+5) -->
+    <g transform="translate(632, 276)">
+      <circle cx="0" cy="0" r="5" fill="#0f172a"/>
+      <line x1="5" y1="0" x2="54" y2="0"/>
+      <polygon points="54,0 40,0 50,18" fill="#dc2626" stroke="#dc2626"/>
+      <line x1="33" y1="0" x2="41" y2="18" stroke="#dc2626"/>
+      <line x1="25" y1="0" x2="30" y2="11" stroke="#dc2626"/>
+      <text x="70" y="4" stroke="none" font-size="12.5" font-weight="700" fill="#dc2626">65 knots</text>
+      <text x="70" y="19" stroke="none" font-size="11" fill="#475569">(พายุไต้ฝุ่น ≥64 kt)</text>
+    </g>
+  </g>
+
+  <!-- Section 3: Common Present Weather Symbols -->
+  <rect x="18" y="328" width="784" height="126" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="34" y="352" font-family="'Prompt','Sarabun',sans-serif" font-size="14" font-weight="700" fill="#0c4a6e">
+    3. สัญลักษณ์สภาพลมฟ้าอากาศปัจจุบัน (Present Weather — WMO)
+  </text>
+
+  <g font-family="'Sarabun',sans-serif" text-anchor="middle">
+    <!-- Haze / Mist -->
+    <g transform="translate(86, 392)">
+      <line x1="-14" y1="-6" x2="14" y2="-6" stroke="#64748b" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="-14" y1="3" x2="14" y2="3" stroke="#64748b" stroke-width="2.6" stroke-linecap="round"/>
+      <text x="0" y="30" font-size="12" font-weight="700" fill="#0f172a">หมอกน้ำค้าง / ฟ้าหลัว</text>
+      <text x="0" y="46" font-size="11" fill="#64748b">Mist (=)</text>
+    </g>
+
+    <!-- Fog -->
+    <g transform="translate(215, 392)">
+      <line x1="-14" y1="-9" x2="14" y2="-9" stroke="#475569" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="-14" y1="-2" x2="14" y2="-2" stroke="#475569" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="-14" y1="5" x2="14" y2="5" stroke="#475569" stroke-width="2.6" stroke-linecap="round"/>
+      <text x="0" y="30" font-size="12" font-weight="700" fill="#0f172a">หมอกหนา</text>
+      <text x="0" y="46" font-size="11" fill="#64748b">Fog (≡)</text>
+    </g>
+
+    <!-- Drizzle -->
+    <g transform="translate(338, 392)">
+      <circle cx="-7" cy="-3" r="3" fill="#0284c7"/>
+      <path d="M -5 -2 Q -6 5 -10 7" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+      <circle cx="7" cy="-3" r="3" fill="#0284c7"/>
+      <path d="M 9 -2 Q 8 5 4 7" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+      <text x="0" y="30" font-size="12" font-weight="700" fill="#0f172a">ฝนละออง</text>
+      <text x="0" y="46" font-size="11" fill="#64748b">Drizzle</text>
+    </g>
+
+    <!-- Moderate Rain -->
+    <g transform="translate(462, 392)">
+      <circle cx="-8" cy="-5" r="3.6" fill="#0369a1"/>
+      <circle cx="8" cy="-5" r="3.6" fill="#0369a1"/>
+      <circle cx="0" cy="4" r="3.6" fill="#0369a1"/>
+      <text x="0" y="30" font-size="12" font-weight="700" fill="#0f172a">ฝนตกปานกลาง-หนัก</text>
+      <text x="0" y="46" font-size="11" fill="#64748b">Rain (•••)</text>
+    </g>
+
+    <!-- Thunderstorm -->
+    <g transform="translate(592, 392)">
+      <g transform="translate(-8, -12)" stroke="#dc2626" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 0 0 L 0 20 M 0 2 L 12 2 L 4 10 L 14 20"/>
+      </g>
+      <text x="0" y="30" font-size="12" font-weight="700" fill="#dc2626">พายุฝนฟ้าคะนอง</text>
+      <text x="0" y="46" font-size="11" fill="#64748b">Thunderstorm</text>
+    </g>
+
+    <!-- Snow & Hail -->
+    <g transform="translate(722, 392)">
+      <g transform="translate(-14, -2)" stroke="#0284c7" stroke-width="2" stroke-linecap="round">
+        <line x1="-6" y1="0" x2="6" y2="0"/>
+        <line x1="-3" y1="-5" x2="3" y2="5"/>
+        <line x1="-3" y1="5" x2="3" y2="-5"/>
+      </g>
+      <polygon points="14,-9 21,5 7,5" fill="#1d4ed8" stroke="#0f172a" stroke-width="1.2"/>
+      <text x="0" y="30" font-size="12" font-weight="700" fill="#0f172a">หิมะ (*) / ลูกเห็บ (▲)</text>
+      <text x="0" y="46" font-size="11" fill="#64748b">Snow / Hail</text>
+    </g>
+  </g>
+</svg>
