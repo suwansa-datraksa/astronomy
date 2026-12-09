@@ -1,1050 +1,852 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>บทที่ 8 การเกิดลมฟ้าอากาศและภูมิอากาศ | วิทยาศาสตร์โลกและอวกาศ ม.4–ม.6</title>
-  <meta name="description" content="สื่อการเรียนรู้แบบโต้ตอบ เรื่อง การเกิดลมฟ้าอากาศและภูมิอากาศ วิชาวิทยาศาสตร์โลกและอวกาศ ม.4–ม.6 พร้อมแบบจำลองฟิสิกส์ HTML5 Canvas และแบบทดสอบท้ายบท">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>บทที่ 9 การเปลี่ยนแปลงภูมิอากาศ | วิทยาศาสตร์โลกและอวกาศ ม.6</title>
+  <meta name="description" content="สื่อการเรียนรู้เชิงโต้ตอบเรื่อง การเปลี่ยนแปลงภูมิอากาศ วิทยาศาสตร์โลกและอวกาศ ม.4–ม.6 พร้อมแบบจำลอง HTML5 Canvas สมการฟิสิกส์ KaTeX และแบบทดสอบวัดความรู้ 20 ข้อ" />
 
-  <!-- Google Fonts: Sarabun & Prompt -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Thai Academic Typography (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;600;700&family=Sarabun:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
 
   <!-- KaTeX via CDN -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
 
-  <link rel="stylesheet" href="./styles.css">
+  <!-- Styles & Scripts (Relative Paths for GitHub Pages) -->
+  <link rel="stylesheet" href="./styles.css" />
+  <script defer src="./app.js"></script>
 </head>
 <body>
-  <div class="reading-progress-bar" id="readingProgressBar" aria-hidden="true"></div>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
 
-  <!-- Sticky Header -->
+  <!-- Navigation Header -->
   <header class="site-header">
-    <div class="header-inner">
-      <div class="header-left">
-        <button type="button" class="hamburger-toc-btn" id="tocToggleBtn" aria-expanded="false" aria-controls="tocSidebar" aria-label="เปิดสารบัญบทเรียน">
-          <span class="hamburger-lines" aria-hidden="true">
-            <span></span>
-            <span></span>
-            <span></span>
-          </span>
-          <span class="hamburger-label">สารบัญ</span>
-        </button>
+    <div class="nav-container">
+      <a href="#intro" class="brand">
+        <div class="brand-badge">9</div>
+        <div class="brand-text">
+          <strong>การเปลี่ยนแปลงภูมิอากาศ</strong>
+          <span>วิทยาศาสตร์โลกและอวกาศ ม.6 (สสวท.)</span>
+        </div>
+      </a>
 
-        <a href="#intro" class="brand-group">
-          <div class="brand-icon" aria-hidden="true">8</div>
-          <div>
-            <div class="brand-title">การเกิดลมฟ้าอากาศและภูมิอากาศ</div>
-            <div class="brand-subtitle">วิทยาศาสตร์โลกและอวกาศ ม.4–ม.6 (หน่วยที่ 3 บทที่ 8)</div>
-          </div>
-        </a>
-      </div>
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">
+        เมนูบทเรียน ☰
+      </button>
 
-      <nav class="main-nav" id="mainNav" aria-label="เมนูหลัก">
-        <a href="#module-1" class="nav-link">8.1 รังสีดวงอาทิตย์</a>
-        <a href="#module-2" class="nav-link">8.2 การหมุนเวียนอากาศ</a>
-        <a href="#module-3" class="nav-link">8.3 น้ำผิวหน้ามหาสมุทร</a>
-        <a href="#module-4" class="nav-link">8.4 เอลนีโญ-ลานีญา</a>
-        <a href="#module-5" class="nav-link">สรุป &amp; แบบฝึกหัด</a>
-        <a href="#module-6" class="nav-link">แบบทดสอบ 20 ข้อ</a>
+      <nav class="nav-links" id="navLinks" aria-label="เมนูนำทางบทเรียน">
+        <a href="#intro" class="nav-link active">บทนำ</a>
+        <a href="#sec-9-1" class="nav-link">9.1 สมดุลพลังงาน</a>
+        <a href="#sec-9-2" class="nav-link">9.2 ปัจจัยภูมิอากาศ</a>
+        <a href="#sec-9-3" class="nav-link">9.3 ผลกระทบ &amp; รับมือ</a>
+        <a href="#sec-summary" class="nav-link">สรุปบทเรียน</a>
+        <a href="#sec-quiz" class="nav-link nav-quiz">แบบทดสอบ (20 ข้อ)</a>
       </nav>
     </div>
   </header>
 
-  <!-- Slide-out TOC Backdrop & Drawer -->
-  <div class="toc-backdrop" id="tocBackdrop" aria-hidden="true"></div>
-  <aside class="toc-sidebar" id="tocSidebar" aria-label="สารบัญบทเรียน" aria-hidden="true">
-    <div class="toc-drawer-header">
-      <div class="toc-title">📚 สารบัญบทเรียน</div>
-      <button type="button" class="toc-close-btn" id="tocCloseBtn" aria-label="ปิดสารบัญบทเรียน">✕</button>
-    </div>
-    <ul class="toc-list">
-      <li><a href="#precheck" class="toc-link">ตรวจสอบความรู้ก่อนเรียน</a></li>
-      <li><a href="#module-1" class="toc-link">8.1 การรับรังสีดวงอาทิตย์</a></li>
-      <li><a href="#sec-8-1-1" class="toc-link toc-sublink">8.1.1 สัณฐานและการเอียงแกนโลก</a></li>
-      <li><a href="#sec-8-1-2" class="toc-link toc-sublink">8.1.2 เมฆและละอองลอย</a></li>
-      <li><a href="#sec-8-1-3" class="toc-link toc-sublink">8.1.3 ลักษณะพื้นผิวและ Albedo</a></li>
-      <li><a href="#sim-solar" class="toc-link toc-sublink">🔬 Simulator 1: รังสีและ Albedo</a></li>
-      <li><a href="#module-2" class="toc-link">8.2 การหมุนเวียนของอากาศ</a></li>
-      <li><a href="#sec-8-2-1" class="toc-link toc-sublink">8.2.1 ความกดอากาศและมรสุม</a></li>
-      <li><a href="#sec-8-2-2" class="toc-link toc-sublink">8.2.2 แรงคอริออลิส</a></li>
-      <li><a href="#sec-8-2-3" class="toc-link toc-sublink">8.2.3 การหมุนเวียน 3 วงจร</a></li>
-      <li><a href="#sim-coriolis" class="toc-link toc-sublink">🔬 Simulator 2: คอริออลิสและวงจรลม</a></li>
-      <li><a href="#module-3" class="toc-link">8.3 น้ำผิวหน้ามหาสมุทร</a></li>
-      <li><a href="#module-4" class="toc-link">8.4 เอลนีโญและลานีญา (ENSO)</a></li>
-      <li><a href="#sim-enso" class="toc-link toc-sublink">🔬 Simulator 3: สวิตช์ ENSO</a></li>
-      <li><a href="#module-5" class="toc-link">สรุปบทเรียน &amp; เฉลยแบบฝึกหัด</a></li>
-      <li><a href="#module-6" class="toc-link">แบบทดสอบวัดความรู้ (20 ข้อ)</a></li>
-    </ul>
-  </aside>
-
-  <!-- Hero Section -->
-  <section class="hero-section" id="intro">
-    <div class="hero-inner">
+  <main class="main-container">
+    <!-- Hero / Introduction -->
+    <section id="intro" class="hero-section">
       <div>
-        <div class="hero-badge">หน่วยที่ 3 ลมฟ้าอากาศและภูมิอากาศ • หลักสูตร สสวท.</div>
-        <h1 class="hero-title">บทที่ 8: การเกิดลมฟ้าอากาศและภูมิอากาศ<br><span style="font-size: 0.68em; color: #0369a1;">(Formation of Weather and Climate)</span></h1>
-        <p class="hero-lead">
-          โลกเป็นดาวเคราะห์ดวงหนึ่งในระบบสุริยะที่มีดวงอาทิตย์เป็นแหล่งพลังงานหลัก ชั้นบรรยากาศที่ห่อหุ้มโลกช่วยให้มีอุณหภูมิเหมาะสมต่อสิ่งมีชีวิต และก่อให้เกิดปรากฏการณ์ลมฟ้าอากาศทั้งเมฆ ลม ฝน มรสุม ตลอดจนความแปรปรวนของภูมิอากาศระดับโลกอย่างปรากฏการณ์เอลนีโญและลานีญา
+        <div class="hero-tag">บทที่ 9 • วิทยาศาสตร์โลกและอวกาศ ม.4–ม.6</div>
+        <h1 class="hero-title">การเปลี่ยนแปลงภูมิอากาศ (Climate Change)</h1>
+        <p class="hero-subtitle">
+          เรียนรู้กระบวนการรักษาสมดุลพลังงานของโลก ปัจจัยทางธรรมชาติและกิจกรรมของมนุษย์ที่ส่งผลต่อภูมิอากาศโลก ผลกระทบต่อระบบโลกและสิ่งมีชีวิต แนวทางการลดแก๊สเรือนกระจกและการปรับตัว พร้อมชุดจำลองเชิงโต้ตอบและแบบทดสอบวัดความรู้ท้ายบทเรียน
         </p>
         <div class="hero-actions">
-          <a href="#module-1" class="btn btn-primary">เริ่มศึกษาบทที่ 8.1</a>
-          <a href="#sim-solar" class="btn btn-secondary">ทดลองแบบจำลองโต้ตอบ</a>
-          <a href="#module-6" class="btn btn-secondary">ทำแบบทดสอบท้ายบท (20 ข้อ)</a>
+          <a href="#sec-9-1" class="btn btn-primary">เริ่มศึกษาบทที่ 9</a>
+          <a href="#sim-energy" class="btn btn-secondary">ทดลองจำลองสมดุลพลังงาน</a>
+          <a href="#sec-quiz" class="btn btn-emerald">ทำแบบทดสอบ 2 ชุด</a>
         </div>
       </div>
 
-      <aside class="hero-objectives-card">
-        <h2>🎯 จุดประสงค์การเรียนรู้ประจำบท</h2>
+      <aside class="hero-objectives" aria-label="จุดประสงค์การเรียนรู้">
+        <h2>จุดประสงค์การเรียนรู้</h2>
         <ol class="objectives-list">
-          <li>อธิบายปัจจัยสำคัญที่ทำให้แต่ละบริเวณบนโลกได้รับรังสีดวงอาทิตย์แตกต่างกัน</li>
-          <li>อธิบายการหมุนเวียนของอากาศที่เป็นผลมาจากความแตกต่างของความกดอากาศ</li>
-          <li>อธิบายลมฟ้าอากาศที่เป็นผลจากการหมุนเวียนของอากาศ</li>
-          <li>อธิบายทิศทางการเคลื่อนที่ของอากาศที่เป็นผลมาจากการหมุนรอบตัวเองของโลก</li>
-          <li>วิเคราะห์และอธิบายการหมุนเวียนของอากาศตามเขตละติจูด และผลที่มีต่อภูมิอากาศ</li>
-          <li>วิเคราะห์และอธิบายรูปแบบการหมุนเวียนน้ำผิวหน้ามหาสมุทร</li>
-          <li>สืบค้น วิเคราะห์ และอธิบายผลของการหมุนเวียนอากาศและน้ำผิวหน้ามหาสมุทรที่มีต่อภูมิอากาศ สิ่งมีชีวิต และสิ่งแวดล้อม</li>
+          <li>อธิบายกระบวนการที่ทำให้เกิดสมดุลพลังงานของโลก</li>
+          <li>วิเคราะห์และอธิบายความสัมพันธ์ของการเปลี่ยนแปลงภูมิอากาศกับปัจจัยที่เกี่ยวข้อง</li>
+          <li>อธิบายผลจากการเปลี่ยนแปลงภูมิอากาศที่มีต่อสิ่งมีชีวิตและสิ่งแวดล้อม</li>
+          <li>ออกแบบและนำเสนอแนวปฏิบัติเพื่อลดปัจจัยที่ส่งผลต่อการเปลี่ยนแปลงภูมิอากาศโลกและแนวทางการรับมือกับผลกระทบที่อาจเกิดขึ้น</li>
         </ol>
       </aside>
-    </div>
-  </section>
+    </section>
 
-  <!-- Main Workspace -->
-  <div class="page-container">
-    <!-- Main Content Column -->
-    <main class="content-column">
-
-      <!-- Pre-Check Knowledge -->
-      <section class="lesson-module" id="precheck">
-        <div class="module-header">
-          <span class="module-tag">เตรียมความพร้อมก่อนเรียน</span>
-          <h2 class="module-title">บทนำและตรวจสอบความรู้พื้นฐาน</h2>
+    <!-- Intro Case Study & Earth vs Moon -->
+    <section class="lesson-section" aria-labelledby="intro-case-title">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">บทนำสู่บทเรียน</span>
+          <h2 id="intro-case-title">เหตุใดบรรยากาศจึงสำคัญต่ออุณหภูมิของโลก?</h2>
         </div>
-        <p>
-          เมื่อรังสีดวงอาทิตย์ผ่านชั้นบรรยากาศมายังพื้นผิวโลก พบว่าความเข้มรังสีดวงอาทิตย์เฉลี่ยในรอบวันบนพื้นผิวโลกแต่ละบริเวณไม่เท่ากัน (เช่น ในรอบปีบริเวณขั้วโลกมีความเข้มรังสีดวงอาทิตย์โดยเฉลี่ยต่ำกว่าบริเวณแถบศูนย์สูตร ส่งผลให้ขั้วโลกมีอากาศหนาวและหิมะปกคลุม แถบศูนย์สูตรเป็นป่าทึบ และแถบละติจูดประมาณ $30^\circ$ มีทะเลทราย)
-        </p>
+      </div>
 
-        <div class="callout callout-info">
-          <div class="callout-title">💡 คำถามสำคัญประจำหน่วยการเรียนรู้</div>
-          <ul>
-            <li>การหมุนเวียนของอากาศและการหมุนเวียนน้ำผิวหน้ามหาสมุทรเกิดขึ้นได้อย่างไร และส่งผลต่อลมฟ้าอากาศและภูมิอากาศอย่างไร</li>
-            <li>เมื่อการหมุนเวียนของอากาศและน้ำในมหาสมุทรเกิดความแปรปรวน จะส่งผลกระทบต่อสภาพอากาศ สิ่งมีชีวิต และสิ่งแวดล้อมอย่างไร</li>
-          </ul>
-        </div>
-
-        <div class="callout callout-check">
-          <div class="callout-title">✅ ทบทวนความเข้าใจพื้นฐาน (สำคัญต่อการเรียนบทที่ 8)</div>
-          <ul>
-            <li><strong>ความหนาแน่นกับอุณหภูมิ:</strong> อากาศที่มีอุณหภูมิต่ำจะมีความหนาแน่น<strong>มากกว่า</strong>อากาศที่มีอุณหภูมิสูง จึงจมตัวลงและสร้างบริเวณความกดอากาศสูง ($H$)</li>
-            <li><strong>ทิศทางลมพื้นฐาน:</strong> ลมพัดจากบริเวณที่มีความกดอากาศ<strong>สูงกว่า ($H$)</strong> ไปยังบริเวณที่มีความกดอากาศ<strong>ต่ำกว่า ($L$)</strong> โดยอัตราเร็วลมแปรผันตามความแตกต่างของความกดอากาศต่อระยะทาง</li>
-            <li><strong>ความหมายของภูมิอากาศ:</strong> ภูมิอากาศ คือ ค่าเฉลี่ยของลมฟ้าอากาศในพื้นที่ใดพื้นที่หนึ่งในช่วงเวลานานประมาณ $30$ ปีขึ้นไป</li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- ================================================================
-           MODULE 1: 8.1 Solar Radiation Reception
-           ================================================================ -->
-      <section class="lesson-module" id="module-1">
-        <div class="module-header">
-          <span class="module-tag">บทเรียนที่ 8.1</span>
-          <h2 class="module-title">8.1 ปัจจัยสำคัญที่ส่งผลต่อการรับรังสีดวงอาทิตย์ของพื้นผิวโลก</h2>
-        </div>
-
-        <div class="callout callout-vocab">
-          <div class="callout-title">📖 ศัพท์น่ารู้: ความเข้มรังสีดวงอาทิตย์ (Solar Radiation Intensity)</div>
-          <p style="margin-bottom:0;">
-            <strong>ความเข้มรังสีดวงอาทิตย์ ($I$)</strong> คือ พลังงานจากรังสีดวงอาทิตย์ในหนึ่งหน่วยเวลาต่อหนึ่งหน่วยพื้นที่ มีหน่วยเป็นจูลต่อวินาทีต่อตารางเมตร ($\text{J}\cdot\text{s}^{-1}\cdot\text{m}^{-2}$) หรือวัตต์ต่อตารางเมตร ($\text{W/m}^2$)
-          </p>
-        </div>
-
-        <p>
-          ความเข้มรังสีดวงอาทิตย์ที่พื้นผิวโลกแต่ละบริเวณได้รับแตกต่างกันเนื่องจากปัจจัยสำคัญ 3 ประการ ได้แก่ <strong>1) สัณฐานโลกและการเอียงของแกนโลก</strong> <strong>2) เมฆและละอองลอย</strong> และ <strong>3) ลักษณะของพื้นผิวโลก</strong>
-        </p>
-
-        <!-- 8.1.1 -->
-        <h3 class="subsection-title" id="sec-8-1-1">8.1.1 สัณฐานโลกและการเอียงของแกนโลก</h3>
-        <p>
-          เนื่องจากโลกมีสัณฐานคล้ายทรงกลม จึงทำให้ลำแสงขนานจากดวงอาทิตย์ตกกระทบพื้นผิวโลก ณ บริเวณละติจูดต่าง ๆ ด้วยมุมตกกระทบ ($\theta$) ที่แตกต่างกัน บริเวณที่รังสีดวงอาทิตย์ตกกระทบใน<strong>แนวตั้งฉาก ($\theta = 90^\circ$)</strong> พลังงานรังสีจะรวมตัวอยู่บนพื้นที่หน้าตัดแคบที่สุด จึงมีความเข้มรังสีต่อหน่วยพื้นที่สูงที่สุด ในขณะที่บริเวณละติจูดสูง รังสีตกกระทบใน<strong>แนวเฉียง ($\theta &lt; 90^\circ$)</strong> ทำให้พลังงานเท่าเดิมต้องกระจายตัวออกไปยังพื้นที่ผิวโลกที่กว้างขึ้น ความเข้มรังสีต่อหน่วยพื้นที่จึงลดลง
-        </p>
-
-        <div class="formula-card">
-          <div class="formula-header">สมการความเข้มรังสีดวงอาทิตย์ตามมุมตกกระทบ</div>
-          <div class="formula-display">
-            $$I = \frac{P_{\text{rad}}}{A} = I_0 \sin\theta, \qquad A = \frac{A_0}{\sin\theta}$$
-          </div>
-          <div class="table-responsive">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th>สัญลักษณ์</th>
-                  <th>ความหมายทางฟิสิกส์</th>
-                  <th>หน่วยในระบบ SI</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>$I$</td>
-                  <td>ความเข้มรังสีดวงอาทิตย์ที่ตกกระทบบนพื้นผิวโลก ณ ตำแหน่งที่พิจารณา</td>
-                  <td>วัตต์ต่อตารางเมตร ($\text{W/m}^2$)</td>
-                </tr>
-                <tr>
-                  <td>$I_0$</td>
-                  <td>ความเข้มรังสีดวงอาทิตย์สูงสุดเมื่อรังสีตกกระทบตั้งฉากกับพื้นผิว ($\theta = 90^\circ$)</td>
-                  <td>วัตต์ต่อตารางเมตร ($\text{W/m}^2$)</td>
-                </tr>
-                <tr>
-                  <td>$P_{\text{rad}}$</td>
-                  <td>กำลังรังสีดวงอาทิตย์ (พลังงานรังสีต่อหนึ่งหน่วยเวลา)</td>
-                  <td>วัตต์ ($\text{W}$ หรือ $\text{J/s}$)</td>
-                </tr>
-                <tr>
-                  <td>$A_0, A$</td>
-                  <td>พื้นที่หน้าตัดของลำรังสีตั้งฉาก และพื้นที่รับรังสีบนพื้นผิวโลกเมื่อตกเฉียง</td>
-                  <td>ตารางเมตร ($\text{m}^2$)</td>
-                </tr>
-                <tr>
-                  <td>$\theta$</td>
-                  <td>มุมเงยของรังสีดวงอาทิตย์ที่ทำกับเส้นสัมผัสพื้นผิวโลก ($0^\circ \le \theta \le 90^\circ$)</td>
-                  <td>องศา ($^\circ$) หรือ เรเดียน ($\text{rad}$)</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <p>
-          นอกจากความโค้งของโลกแล้ว <strong>แกนหมุนโลกยังเอียงประมาณ $23.5^\circ$ กับแนวตั้งฉากของระนาบการโคจรของโลกรอบดวงอาทิตย์</strong> เมื่อโลกโคจรรอบดวงอาทิตย์ครบ 1 รอบ (1 ปี) ตำแหน่งบนผิวโลกที่รังสีดวงอาทิตย์ตกกระทบในแนวตั้งฉากจึงเลื่อนเปลี่ยนไปตาม 4 ตำแหน่งสำคัญ (รูป 8.3) ดังนี้:
-        </p>
-        <ul>
-          <li><strong>ตำแหน่งที่ 1 (ประมาณวันที่ 21 มิถุนายน):</strong> ขั้วโลกเหนือหันเข้าหาดวงอาทิตย์ รังสีดวงอาทิตย์ตกตั้งฉากที่ละติจูด $23.5^\circ\text{N}$ (ซีกโลกเหนือเป็นฤดูร้อน)</li>
-          <li><strong>ตำแหน่งที่ 2 (ประมาณวันที่ 22 กันยายน):</strong> รังสีดวงอาทิตย์ตกตั้งฉากที่เส้นศูนย์สูตร ($0^\circ$)</li>
-          <li><strong>ตำแหน่งที่ 3 (ประมาณวันที่ 21 ธันวาคม):</strong> ขั้วโลกใต้หันเข้าหาดวงอาทิตย์ รังสีดวงอาทิตย์ตกตั้งฉากที่ละติจูด $23.5^\circ\text{S}$ (ซีกโลกเหนือเป็นฤดูหนาว)</li>
-          <li><strong>ตำแหน่งที่ 4 (ประมาณวันที่ 21 มีนาคม):</strong> รังสีดวงอาทิตย์ตกตั้งฉากที่เส้นศูนย์สูตร ($0^\circ$) อีกครั้งก่อนครบรอบกลับมาที่ตำแหน่งที่ 1</li>
-        </ul>
-
-        <figure class="diagram-figure">
-          <img src="./assets/images/solar-angle-seasons.svg" alt="แผนภาพแสดงความโค้งของโลก มุมตกกระทบรังสีดวงอาทิตย์ และวงโคจรโลก 4 ตำแหน่ง">
-          <figcaption class="diagram-caption">รูปที่ 8.1 ความสัมพันธ์ระหว่างความโค้งของโลก มุมตกกระทบ $\theta$ และตำแหน่งที่รังสีดวงอาทิตย์ตกตั้งฉากในรอบ 1 ปี (อ้างอิงรูป 8.2–8.3 สสวท.)</figcaption>
-        </figure>
-
-        <div class="callout callout-check">
-          <div class="callout-title">❓ ตรวจสอบความเข้าใจ 8.1.1</div>
-          <p style="margin-bottom:0.4rem;"><strong>คำถาม:</strong> ในรอบ 1 ปี รังสีดวงอาทิตย์จะตกกระทบพื้นผิวโลกในแนวตั้งฉาก ณ บริเวณเดิมหรือไม่ เพราะเหตุใด</p>
-          <details class="answer-toggle">
-            <summary>ดูแนวคำตอบ</summary>
-            <p style="margin-bottom:0;">ไม่ตกตั้งฉาก ณ บริเวณเดิมตลอดทั้งปี แต่จะเปลี่ยนแปลงไปมาระหว่างละติจูด $23.5^\circ\text{N}$ ถึง $23.5^\circ\text{S}$ เพราะแกนหมุนโลกเอียง $23.5^\circ$ กับแนวตั้งฉากของระนาบการโคจร และโลกมีการโคจรรอบดวงอาทิตย์</p>
-          </details>
-        </div>
-
-        <!-- 8.1.2 -->
-        <h3 class="subsection-title" id="sec-8-1-2">8.1.2 เมฆและละอองลอย (Clouds and Aerosols)</h3>
-        <p>
-          เมื่อรังสีดวงอาทิตย์ผ่านเข้ามาในชั้นบรรยากาศของโลก โดยเฉพาะใน<strong>ชั้นโทรโพสเฟียร์ (Troposphere)</strong> จะไม่สามารถทะลุลงสู่พื้นผิวโลกได้ทั้งหมด เนื่องจาก<strong>เมฆ</strong>และ<strong>ละอองลอย (Aerosols)</strong> เช่น ฝุ่นละออง เกลือทะเล เขม่าจากการเผาไหม้ และละอองประเภทซัลเฟต ทำให้รังสีดวงอาทิตย์เกิดกระบวนการสำคัญ 3 ประการ ได้แก่:
-        </p>
-        <ul>
-          <li><strong>การดูดกลืน (Absorption):</strong> อนุภาคและไอน้ำ/แก๊สบางชนิดดูดกลืนพลังงานรังสีไว้ในชั้นบรรยากาศ</li>
-          <li><strong>การสะท้อน (Reflection):</strong> ยอดเมฆสีขาวและละอองลอยบางชนิดสะท้อนรังสีดวงอาทิตย์กลับสู่อวกาศ</li>
-          <li><strong>การกระเจิง (Scattering):</strong> แสงเดินทางกระทบอนุภาคหรือละอองน้ำในอากาศแล้วเปลี่ยนทิศทางกระจัดกระจายไปหลายทิศทาง ขึ้นอยู่กับขนาดของอนุภาค (เป็นสาเหตุที่ทำให้ท้องฟ้ามีสีแตกต่างกันในแต่ละช่วงเวลา)</li>
-        </ul>
-        <p>
-          ดังนั้น ในวันที่มีเมฆมากหรือมีละอองลอย (เช่น ฝุ่นควันจากแหล่งอุตสาหกรรม) หนาแน่น รังสีดวงอาทิตย์ที่ทะลุลงมาถึงพื้นผิวโลกจะมีความเข้ม<strong>น้อยลง</strong>เมื่อเทียบกับวันที่ท้องฟ้าปลอดโปร่ง
-        </p>
-
-        <div class="callout callout-check">
-          <div class="callout-title">❓ ตรวจสอบความเข้าใจ 8.1.2</div>
-          <p style="margin-bottom:0.4rem;"><strong>คำถาม:</strong> ถ้าเปรียบเทียบพื้นผิวโลก ณ บริเวณหนึ่งในช่วงเวลาก่อนและหลังฝนตก นักเรียนคิดว่าความเข้มรังสีดวงอาทิตย์บนพื้นผิวโลกจะเหมือนหรือแตกต่างกันอย่างไร เพราะเหตุใด</p>
-          <details class="answer-toggle">
-            <summary>ดูแนวคำตอบ</summary>
-            <p style="margin-bottom:0;">แตกต่างกัน โดย<strong>หลังฝนตก</strong>ความเข้มรังสีดวงอาทิตย์บนพื้นผิวโลกจะ<strong>มากกว่าก่อนฝนตก</strong> เนื่องจากก่อนฝนตกมีเมฆหนาทึบและละอองลอยแขวนลอยอยู่มากจึงดูดกลืน สะท้อน และกระเจิงรังสีไว้มาก หลังฝนตกเมฆสลายตัวและน้ำฝนช่วยชะล้างละอองลอยออกไปทำให้ท้องฟ้าปลอดโปร่งขึ้น</p>
-          </details>
-        </div>
-
-        <!-- 8.1.3 -->
-        <h3 class="subsection-title" id="sec-8-1-3">8.1.3 ลักษณะของพื้นผิวโลก อัตราส่วนรังสีสะท้อน (Albedo) และความจุความร้อนจำเพาะ</h3>
-        <p>
-          พื้นผิวโลกแต่ละบริเวณมีสี สิ่งปกคลุม ชนิด และความเรียบต่างกัน (เช่น พื้นหญ้ากับพื้นคอนกรีต) ส่งผลให้สะท้อนและดูดกลืนรังสีดวงอาทิตย์ได้ไม่เท่ากัน ความสามารถในการสะท้อนรังสีวัดได้จาก <strong>อัตราส่วนรังสีสะท้อน (Albedo, $\alpha$)</strong> ซึ่งไม่มีหน่วย (ค่าอยู่ระหว่าง $0$ ถึง $1$)
-        </p>
-
-        <div class="formula-card">
-          <div class="formula-header">สมการอัตราส่วนรังสีสะท้อน (Albedo) และรังสีที่พื้นผิวดูดกลืน</div>
-          <div class="formula-display">
-            $$\alpha = \frac{I_{\text{reflected}}}{I_{\text{incident}}}, \qquad I_{\text{absorbed}} = \left(1 - \alpha\right) I_{\text{incident}}$$
-          </div>
-          <div class="table-responsive">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th>สัญลักษณ์</th>
-                  <th>ความหมายทางฟิสิกส์</th>
-                  <th>หน่วยในระบบ SI</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>$\alpha$</td>
-                  <td>อัตราส่วนรังสีสะท้อน (Albedo) ของพื้นผิว ($0 \le \alpha \le 1$)</td>
-                  <td>ไม่มีหน่วย (อัตราส่วนไร้มิติ)</td>
-                </tr>
-                <tr>
-                  <td>$I_{\text{reflected}}$</td>
-                  <td>ความเข้มรังสีที่สะท้อนออกจากพื้นผิววัตถุ</td>
-                  <td>วัตต์ต่อตารางเมตร ($\text{W/m}^2$)</td>
-                </tr>
-                <tr>
-                  <td>$I_{\text{incident}}$</td>
-                  <td>ความเข้มรังสีทั้งหมดที่ตกกระทบบนพื้นผิววัตถุ</td>
-                  <td>วัตต์ต่อตารางเมตร ($\text{W/m}^2$)</td>
-                </tr>
-                <tr>
-                  <td>$I_{\text{absorbed}}$</td>
-                  <td>ความเข้มรังสีสุทธิที่พื้นผิวดูดกลืนไว้เพื่อเปลี่ยนเป็นพลังงานความร้อน</td>
-                  <td>วัตต์ต่อตารางเมตร ($\text{W/m}^2$)</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <p>
-          นอกจากค่า Albedo แล้ว เมื่อพื้นผิวดูดกลืนพลังงานความร้อน ($Q$) ในปริมาณเท่ากัน พื้นผิวแต่ละชนิดยังมีอุณหภูมิเปลี่ยนแปลง ($\Delta T$) ต่างกันขึ้นอยู่กับ<strong>ความจุความร้อนจำเพาะ ($c$)</strong> เช่น น้ำมีค่าความจุความร้อนจำเพาะสูงกว่าดินและทรายมาก ($c_{\text{water}} \approx 4{,}184\ \text{J/(kg}\cdot\text{K)}$ ขณะที่ $c_{\text{sand}} \approx 830\ \text{J/(kg}\cdot\text{K)}$) น้ำจึงร้อนขึ้นช้ากว่าและเย็นตัวช้ากว่าพื้นทวีป
-        </p>
-
-        <div class="formula-card">
-          <div class="formula-header">สมการพลังงานความร้อนและการเปลี่ยนแปลงอุณหภูมิของพื้นผิว</div>
-          <div class="formula-display">
-            $$Q = m c \Delta T \implies \Delta T = \frac{Q}{m c}$$
-          </div>
-          <div class="table-responsive">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th>สัญลักษณ์</th>
-                  <th>ความหมายทางฟิสิกส์</th>
-                  <th>หน่วยในระบบ SI</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>$Q$</td>
-                  <td>พลังงานความร้อนที่มวลสารของพื้นผิวดูดกลืนหรือคายออก</td>
-                  <td>จูล ($\text{J}$)</td>
-                </tr>
-                <tr>
-                  <td>$m$</td>
-                  <td>มวลของสสารบริเวณพื้นผิวที่รับความร้อน</td>
-                  <td>กิโลกรัม ($\text{kg}$)</td>
-                </tr>
-                <tr>
-                  <td>$c$</td>
-                  <td>ความจุความร้อนจำเพาะของชนิดพื้นผิว (เช่น น้ำ หิน ทราย หิมะ)</td>
-                  <td>จูลต่อกิโลกรัม-เคลวิน ($\text{J}\cdot\text{kg}^{-1}\cdot\text{K}^{-1}$)</td>
-                </tr>
-                <tr>
-                  <td>$\Delta T$</td>
-                  <td>อุณหภูมิที่เปลี่ยนแปลงไปของพื้นผิวหลังได้รับพลังงานความร้อน</td>
-                  <td>เคลวิน ($\text{K}$) หรือ องศาเซลเซียส ($^\circ\text{C}$)</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <figure class="diagram-figure">
-          <img src="./assets/images/albedo-surfaces.svg" alt="แผนภาพเมฆ ละอองลอย และอัตราส่วนรังสีสะท้อน Albedo ของพื้นผิวต่าง ๆ">
-          <figcaption class="diagram-caption">รูปที่ 8.2 การดูดกลืน สะท้อน กระเจิงของเมฆและละอองลอย และค่า Albedo ของพื้นผิว 6 ชนิด (อ้างอิงรูป 8.4 และ 8.6 สสวท.)</figcaption>
-        </figure>
-
-        <div class="callout callout-check">
-          <div class="callout-title">❓ ตรวจสอบความเข้าใจ 8.1.3</div>
-          <p style="margin-bottom:0.4rem;"><strong>คำถาม:</strong> ถ้าหิมะปกคลุมบริเวณขั้วโลกหลอมเหลวไปจนเหลือแต่พื้นดิน อัตราส่วนรังสีสะท้อนจะเปลี่ยนแปลงไปหรือไม่ อย่างไร</p>
-          <details class="answer-toggle">
-            <summary>ดูแนวคำตอบ</summary>
-            <p style="margin-bottom:0;"><strong>เปลี่ยนแปลงไป โดยมีค่าลดลงอย่างมาก</strong> เพราะหิมะมีค่า Albedo สูงมาก ($\alpha \approx 0.75 - 0.90$) เมื่อละลายจนเหลือพื้นดิน ($\alpha \approx 0.05 - 0.15$) พื้นผิวจะสะท้อนรังสีได้น้อยลง แต่ดูดกลืนพลังงานความร้อนเพิ่มขึ้นมาก ส่งผลให้อุณหภูมิอากาศบริเวณขั้วโลกยิ่งสูงขึ้น</p>
-          </details>
-        </div>
-
-        <!-- SIMULATOR 1: Solar Angle & Albedo Simulator -->
-        <div class="simulator-box" id="sim-solar">
-          <div class="simulator-header">
-            <div>
-              <span class="simulator-badge">🔬 Interactive Simulator 1 (HTML5 Canvas)</span>
-              <h3 class="simulator-title">แบบจำลองมุมตกกระทบรังสีดวงอาทิตย์ ฤดูกาล และอัตราส่วนรังสีสะท้อน (Albedo)</h3>
-            </div>
-          </div>
-
-          <div class="simulator-grid">
-            <div class="canvas-wrapper">
-              <canvas id="solarCanvas" class="sim-canvas" width="660" height="430" aria-label="แบบจำลองการรับรังสีดวงอาทิตย์และ Albedo"></canvas>
-            </div>
-
-            <div class="sim-controls-panel">
-              <div class="control-group">
-                <label class="control-label" for="simLatitude">
-                  <span>ละติจูดของผู้สังเกต ($\phi$)</span>
-                  <span class="control-value-pill" id="valLatitude">13.7°N</span>
-                </label>
-                <input type="range" id="simLatitude" min="-90" max="90" step="0.5" value="13.7">
-              </div>
-
-              <div class="control-group">
-                <label class="control-label" for="simSeason">ตำแหน่งโลกในวงโคจร (รูป 8.3)</label>
-                <select id="simSeason" class="sim-select">
-                  <option value="jun21">ตำแหน่ง 1: 21 มิถุนายน (ตั้งฉาก 23.5°N)</option>
-                  <option value="sep22">ตำแหน่ง 2: 22 กันยายน (ตั้งฉาก 0°)</option>
-                  <option value="dec21">ตำแหน่ง 3: 21 ธันวาคม (ตั้งฉาก 23.5°S)</option>
-                  <option value="mar21" selected>ตำแหน่ง 4: 21 มีนาคม (ตั้งฉาก 0°)</option>
-                </select>
-              </div>
-
-              <div class="control-group">
-                <label class="control-label" for="simSurface">ลักษณะของพื้นผิวโลก (Albedo &amp; $c$)</label>
-                <select id="simSurface" class="sim-select">
-                  <option value="snow">หิมะ / น้ำแข็งขั้วโลก (α = 0.82)</option>
-                  <option value="concrete">พื้นคอนกรีตแห้ง (α = 0.55)</option>
-                  <option value="sand">ทะเลทราย / ทรายแห้ง (α = 0.35)</option>
-                  <option value="grass" selected>ป่าไม้ / สนามหญ้า (α = 0.20)</option>
-                  <option value="water">พื้นน้ำมหาสมุทร (α = 0.10)</option>
-                  <option value="darksoil">พื้นดินดำ (α = 0.08)</option>
-                </select>
-              </div>
-
-              <div class="control-group">
-                <label class="control-label" for="simCloud">
-                  <span>ปริมาณเมฆและละอองลอย (%)</span>
-                  <span class="control-value-pill" id="valCloud">15%</span>
-                </label>
-                <input type="range" id="simCloud" min="0" max="85" step="5" value="15">
-              </div>
-
-              <div class="readout-grid">
-                <div class="readout-item">
-                  <div class="readout-label">มุมตกกระทบ ($\theta$)</div>
-                  <div class="readout-val" id="outIncidenceAngle">76.3°</div>
-                </div>
-                <div class="readout-item">
-                  <div class="readout-label">พื้นที่รับแสงสัมพัทธ์ ($A/A_0$)</div>
-                  <div class="readout-val" id="outBeamArea">1.03x</div>
-                </div>
-                <div class="readout-item">
-                  <div class="readout-label">ค่า Albedo ($\alpha$)</div>
-                  <div class="readout-val" id="outAlbedo">0.20</div>
-                </div>
-                <div class="readout-item">
-                  <div class="readout-label">รังสีดูดกลืน ($I_{\text{absorbed}}$)</div>
-                  <div class="readout-val" id="outAbsorbedFlux">707 W/m²</div>
-                </div>
-                <div class="readout-item">
-                  <div class="readout-label">ความจุความร้อนจำเพาะ ($c$)</div>
-                  <div class="readout-val" id="outSpecificHeat">1,500 J/kg·K</div>
-                </div>
-                <div class="readout-item">
-                  <div class="readout-label">แนวโน้มการเพิ่มอุณหภูมิ</div>
-                  <div class="readout-val" id="outTempRate">ปานกลาง</div>
-                </div>
-              </div>
-
-              <div class="sim-summary-note" id="outSolarDesc">
-                ปรับแถบเลื่อนละติจูดหรือเปลี่ยนชนิดพื้นผิวเพื่อสังเกตความเข้มรังสีสุทธิที่พื้นผิวดูดกลืน
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================================================================
-           MODULE 2: 8.2 Atmospheric Circulation
-           ================================================================ -->
-      <section class="lesson-module" id="module-2">
-        <div class="module-header">
-          <span class="module-tag">บทเรียนที่ 8.2</span>
-          <h2 class="module-title">8.2 การหมุนเวียนของอากาศ (Atmospheric Circulation)</h2>
-        </div>
-
-        <p>
-          เมื่อพื้นผิวโลกแต่ละบริเวณได้รับรังสีดวงอาทิตย์ไม่เท่ากัน ทำให้อุณหภูมิอากาศแต่ละบริเวณแตกต่างกัน จึงเกิดการเคลื่อนที่ของอากาศเพื่อถ่ายโอนความร้อนภายใต้แรงสำคัญ 2 ชนิด ได้แก่ <strong>แรงที่เกิดจากความแตกต่างของความกดอากาศ</strong> และ<strong>แรงคอริออลิส</strong>
-        </p>
-
-        <!-- 8.2.1 -->
-        <h3 class="subsection-title" id="sec-8-2-1">8.2.1 ความแตกต่างของความกดอากาศกับการหมุนเวียนของอากาศ</h3>
-        <p>
-          <strong>ความกดอากาศ (Atmospheric Pressure, $P$)</strong> คือ แรงที่อากาศกระทำตั้งฉากต่อหนึ่งหน่วยพื้นที่ หรือน้ำหนักของอากาศที่กดลงบนพื้นโลกต่อหนึ่งหน่วยพื้นที่
-        </p>
-        <ul>
-          <li><strong>บริเวณความกดอากาศสูง (High Pressure Area, $H$):</strong> อากาศมีอุณหภูมิต่ำ ความหนาแน่นสูง อากาศจึง<strong>จมตัวลง</strong>ในแนวดิ่ง กดทับลงสู่พื้นผิว ส่งผลให้มีเมฆน้อย ท้องฟ้าค่อนข้างปลอดโปร่ง</li>
-          <li><strong>หย่อมความกดอากาศต่ำ (Low Pressure Cell, $L$):</strong> อากาศมีอุณหภูมิสูง ความหนาแน่นต่ำ อากาศจึง<strong>ยกตัวขึ้น</strong>ในแนวดิ่ง ไอน้ำควบแน่นเป็นเมฆมากและมีโอกาสเกิดฝนตก</li>
-          <li><strong>การเคลื่อนที่ในแนวราบ:</strong> เมื่อสองบริเวณมีความกดอากาศต่างกัน จะเกิด<strong>แรงเกรเดียนต์ความกดอากาศ ($\overset{\rightharpoonup}{F}_P$)</strong> ทำให้อากาศเคลื่อนที่จากบริเวณที่มีความกดอากาศสูง ($H$) ไปยังบริเวณที่มีความกดอากาศต่ำ ($L$) เกิดเป็นลมและหมุนเวียนต่อเนื่อง</li>
-        </ul>
-
-        <div class="formula-card">
-          <div class="formula-header">สมการความกดอากาศและแรงที่เกิดจากความแตกต่างของความกดอากาศ</div>
-          <div class="formula-display">
-            $$P = \frac{F_{\perp}}{A}, \qquad \overset{\rightharpoonup}{F}_P = -\frac{1}{\rho} \overset{\rightharpoonup}{\nabla} P$$
-          </div>
-          <div class="table-responsive">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th>สัญลักษณ์</th>
-                  <th>ความหมายทางฟิสิกส์</th>
-                  <th>หน่วยในระบบ SI</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>$P$</td>
-                  <td>ความกดอากาศ (ในแผนที่อากาศนิยมใช้หน่วยเฮกโตปาสกาล โดย $1\ \text{hPa} = 100\ \text{Pa}$)</td>
-                  <td>ปาสกาล ($\text{Pa}$ หรือ $\text{N/m}^2$)</td>
-                </tr>
-                <tr>
-                  <td>$F_{\perp}$</td>
-                  <td>ขนาดของแรงที่อากาศกระทำตั้งฉากบนพื้นผิว</td>
-                  <td>นิวตัน ($\text{N}$)</td>
-                </tr>
-                <tr>
-                  <td>$\overset{\rightharpoonup}{F}_P$</td>
-                  <td>เวกเตอร์แรงเกรเดียนต์ความกดอากาศต่อหนึ่งหน่วยมวล (ชี้จาก $H \to L$ ตั้งฉากกับเส้นความกดอากาศเท่า)</td>
-                  <td>นิวตันต่อกิโลกรัม ($\text{N/kg}$) หรือ $\text{m/s}^2$</td>
-                </tr>
-                <tr>
-                  <td>$\rho$</td>
-                  <td>ความหนาแน่นของอากาศ</td>
-                  <td>กิโลกรัมต่อลูกบาศก์เมตร ($\text{kg/m}^3$)</td>
-                </tr>
-                <tr>
-                  <td>$\overset{\rightharpoonup}{\nabla} P$</td>
-                  <td>เวกเตอร์ความชัน (เกรเดียนต์) ของความกดอากาศตามระยะทาง</td>
-                  <td>ปาสกาลต่อเมตร ($\text{Pa/m}$)</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="callout callout-activity">
-          <div class="callout-title">🧪 กิจกรรม 8.1 แบบจำลองการหมุนเวียนของอากาศ (ขวดน้ำเย็น vs น้ำอุ่น)</div>
+      <div class="grid-2">
+        <article class="info-card highlight-blue">
+          <h4>กรณีศึกษา: ธารน้ำแข็งมัวร์ (Muir Glacier) รัฐอะแลสกา</h4>
           <p>
-            เชื่อมขวดพลาสติกใส 2 ใบด้วยท่อพลาสติก 2 ท่อ (ท่อบนและท่อล่าง) ใบที่ 1 ใส่น้ำเย็น ใบที่ 2 ใส่น้ำอุ่น แล้วจี้ปลายธูปที่กึ่งกลางท่อล่าง:
+            จากการเปรียบเทียบภาพถ่ายขนาดของ<strong>ธารน้ำแข็งมัวร์ (Muir glacier)</strong> ในรัฐอะแลสกา ระหว่างวันที่ 13 สิงหาคม พ.ศ. 2484 และวันที่ 31 สิงหาคม พ.ศ. 2547 ซึ่งบันทึกห่างกันเป็นระยะเวลาประมาณ 60 ปี พบว่าธารน้ำแข็งมัวร์มีขนาดเล็กลงเป็นอย่างมากและถอยร่นออกไป ส่งผลโดยตรงต่อการเปลี่ยนแปลงสภาพแวดล้อมและระบบนิเวศในบริเวณดังกล่าว
           </p>
+        </article>
+
+        <article class="info-card highlight-amber">
+          <h4>บทบาทของชั้นบรรยากาศในการควบคุมอุณหภูมิ</h4>
+          <p>
+            บรรยากาศที่ห่อหุ้มโลกมีองค์ประกอบหลักเป็นแก๊สไนโตรเจน ($\text{N}_2$) และแก๊สออกซิเจน ($\text{O}_2$) ส่วนองค์ประกอบที่เหลือมีสัดส่วนน้อยมาก เช่น แก๊สเรือนกระจกและละอองลอย แต่บรรยากาศมีความสำคัญอย่างยิ่งต่อการควบคุมอุณหภูมิเฉลี่ยของอากาศในเวลากลางวันและกลางคืนไม่ให้แตกต่างกันมากจนเกินไปและเหมาะสมกับการดำรงชีวิต
+          </p>
+          <div class="stat-row">
+            <span><strong>โลก (บรรยากาศหนาแน่น):</strong> อุณหภูมิเฉลี่ยของอากาศ</span>
+            <strong>$\approx 15^\circ\text{C}$</strong>
+          </div>
+          <div class="stat-row">
+            <span><strong>ดวงจันทร์ (บรรยากาศเบาบางมาก):</strong> อุณหภูมิเฉลี่ย</span>
+            <strong>$\approx -23^\circ\text{C}$</strong>
+          </div>
+          <div class="stat-row">
+            <span>ช่วงกลางวัน / ช่วงกลางคืนบนดวงจันทร์</span>
+            <strong>$+115^\circ\text{C}$ / $-178^\circ\text{C}$</strong>
+          </div>
+        </article>
+      </div>
+
+      <div class="callout-box glossary">
+        <div class="callout-title">ศัพท์น่ารู้: การเปลี่ยนแปลงภูมิอากาศ (Climate Change)</div>
+        <p style="margin:0;">
+          <strong>การเปลี่ยนแปลงภูมิอากาศ (climate change)</strong> หมายถึง การเปลี่ยนแปลงของค่าเฉลี่ยลมฟ้าอากาศ เช่น อุณหภูมิของอากาศ ความกดอากาศ ความชื้น ปริมาณหยาดน้ำฟ้า ในภูมิภาคหนึ่งอย่างต่อเนื่องเป็นเวลานานหลายทศวรรษหรือนานกว่านั้น
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 9.1 -->
+    <section id="sec-9-1" class="lesson-section">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">หัวข้อ 9.1</span>
+          <h2>กระบวนการที่ทำให้เกิดสมดุลพลังงานของโลก</h2>
+        </div>
+      </div>
+
+      <p>
+        ดวงอาทิตย์ซึ่งเป็นแหล่งพลังงานหลักของโลก แผ่รังสีในรูปของคลื่นแม่เหล็กไฟฟ้าซึ่งส่วนใหญ่เป็น<strong>รังสีคลื่นสั้น (Shortwave Radiation)</strong> เมื่อพลังงานจากดวงอาทิตย์ ($100\%$) เข้ามาสู่บรรยากาศของโลก จะเกิดกระบวนการรับ ดูดกลืน สะท้อน และปลดปล่อยพลังงานกลับสู่อวกาศในรูป<strong>รังสีคลื่นยาว (Longwave Radiation / รังสีอินฟราเรด)</strong> ดังแผนภาพต่อไปนี้
+      </p>
+
+      <figure class="figure-card">
+        <img src="./assets/images/energy-balance.svg" alt="แผนภาพกระบวนการสมดุลพลังงานของโลกแสดงรังสีคลื่นสั้น 100% และการปลดปล่อยรังสีคลื่นยาว 71%" />
+        <figcaption class="figure-caption">
+          <strong>รูป 9.1 – 9.3</strong> แผนภาพกระบวนการสมดุลพลังงานของโลก: การรับรังสีคลื่นสั้นจากดวงอาทิตย์ ($100\%$) การสะท้อน ($29\%$) การดูดกลืน ($23\% + 48\% = 71\%$) และการแผ่รังสีคลื่นยาวกลับสู่อวกาศ ($12\% + 59\% = 71\%$)
+        </figcaption>
+      </figure>
+
+      <div class="grid-2 subsection">
+        <div class="info-card highlight-amber">
+          <h4>1. กระบวนการรับและสะท้อนรังสีคลื่นสั้น ($100\%$)</h4>
           <ul>
-            <li><strong>กรณีอุณหภูมิต่างกัน:</strong> อากาศเหนือขวดน้ำเย็นมีอุณหภูมิต่ำ ความหนาแน่นสูง ความกดอากาศสูงกว่า ($H$) อากาศจึงจมตัวลงและพัดผ่าน<strong>ท่อล่าง</strong>ไปยังขวดน้ำอุ่น ($L$) เพื่อยกตัวขึ้นแล้วไหลกลับทาง<strong>ท่อบน</strong> สังเกตเห็นควันธูปเคลื่อนที่เข้าสู่ขวดน้ำอุ่นอย่างชัดเจน</li>
-            <li><strong>กรณีอุณหภูมิเท่ากัน:</strong> ความกดอากาศในขวดทั้งสองใบเท่ากัน ไม่มีแรง $\overset{\rightharpoonup}{F}_P$ ควันธูปจึงลอยขึ้นตรง ๆ ไม่เคลื่อนที่หมุนเวียนระหว่างขวด</li>
+            <li><strong>สะท้อนกลับสู่อวกาศทันที $\approx 29\%$</strong>: โดยเมฆและองค์ประกอบต่าง ๆ ในบรรยากาศ รวมถึงพื้นผิวโลกสะท้อนรังสีคลื่นสั้นกลับสู่อวกาศ</li>
+            <li><strong>ดูดกลืนโดยบรรยากาศและเมฆ $\approx 23\%$</strong>: พลังงานส่วนหนึ่งถูกดูดกลืนไว้ในชั้นบรรยากาศ</li>
+            <li><strong>ดูดกลืนโดยพื้นผิวโลก $\approx 48\%$</strong>: พลังงานเกือบครึ่งหนึ่งผ่านลงมาถึงและถูกดูดกลืนโดยพื้นดินและมหาสมุทร</li>
+            <li>รวมพลังงานที่ระบบโลกดูดกลืนไว้ทั้งหมด $= 23\% + 48\% = 71\%$</li>
           </ul>
         </div>
 
-        <h4 class="subsubsection-title">ผลของการหมุนเวียนอากาศแนวราบต่อฤดูมรสุมในประเทศไทย</h4>
-        <div class="cards-grid-2">
-          <div class="info-card">
-            <h4>❄️ มรสุมตะวันออกเฉียงเหนือ (พ.ย. – ก.พ.)</h4>
-            <p style="margin-bottom:0;">
-              อากาศเคลื่อนที่ในแนวราบจากบริเวณความกดอากาศสูง ($H$) เหนือประเทศจีนมายังประเทศไทยที่มีความกดอากาศต่ำกว่า ($L$) นำมวลอากาศอุณหภูมิต่ำและความชื้นต่ำเข้าปกคลุมไทย ทำให้ภาคเหนือและภาคตะวันออกเฉียงเหนือหนาวเย็น ท้องฟ้าแจ่มใส ยกเว้น<strong>ภาคใต้ฝั่งตะวันออก</strong>ที่มีฝนเพิ่มขึ้นเพราะลมพัดผ่านอ่าวไทยจึงรับความชื้นเข้ามา
-            </p>
-          </div>
-          <div class="info-card">
-            <h4>🌧️ มรสุมตะวันตกเฉียงใต้ (พ.ค. – ต.ค.)</h4>
-            <p style="margin-bottom:0;">
-              อากาศเคลื่อนที่ในแนวราบจากบริเวณความกดอากาศสูง ($H$) ในมหาสมุทรอินเดียมายังประเทศไทยที่มีความกดอากาศต่ำกว่า นำอากาศที่มีความชื้นสูงเข้ามาปกคลุม ประกอบกับอากาศเหนือแผ่นดินไทยมีอุณหภูมิสูงจึงยกตัวได้ดี ก่อให้เกิดเมฆมากและฝนตกชุกทั่วประเทศ
-            </p>
-          </div>
+        <div class="info-card highlight-rose">
+          <h4>2. กระบวนการปลดปล่อยรังสีคลื่นยาว ($71\%$)</h4>
+          <ul>
+            <li><strong>แผ่รังสีอินฟราเรดออกสู่อวกาศโดยตรง $\approx 12\%$</strong>: พลังงานความร้อนส่วนหนึ่งจากพื้นผิวโลกแผ่ผ่านหน้าต่างบรรยากาศออกสู่อวกาศได้โดยตรง</li>
+            <li><strong>ถ่ายโอนพลังงานสู่บรรยากาศ</strong>: พลังงานความร้อนส่วนที่เหลือจากพื้นผิวถูกดูดกลืนโดย<strong>แก๊สเรือนกระจก (GHG)</strong> และเมฆ รวมถึงใช้ในการ<strong>พาความร้อน</strong>ทำให้อากาศยกตัว และ<strong>การเปลี่ยนสถานะของน้ำ</strong>เพื่อเกิดเมฆ</li>
+            <li><strong>การแผ่รังสีกลับ (Back Radiation)</strong>: บรรยากาศแผ่รังสีอินฟราเรดส่วนหนึ่งกลับมายังพื้นผิวโลก ทำให้เวลากลางคืนอุณหภูมิไม่ลดต่ำจนเกินไป</li>
+            <li><strong>บรรยากาศปลดปล่อยกลับสู่อวกาศ $\approx 59\%$</strong>: รวมปริมาณพลังงานความร้อนที่โลกปลดปล่อยกลับสู่อวกาศ $= 12\% + 59\% = 71\%$</li>
+          </ul>
         </div>
+      </div>
 
-        <p>
-          <strong>แบบจำลองการหมุนเวียนอากาศแบบเซลล์เดียว (Single-cell Model):</strong> ในปี พ.ศ. 2278 <em>จอร์จ แฮดลีย์ (George Hadley)</em> เสนอแนวคิดว่าบริเวณศูนย์สูตรร้อนกว่าขั้วโลก อากาศบริเวณขั้วโลกจึงไหลตรงเข้าหาศูนย์สูตรที่ผิวพื้น ส่วนอากาศร้อนที่ศูนย์สูตรยกตัวแล้วไหลกลับไปยังขั้วโลก อย่างไรก็ตาม แบบจำลองนี้ตั้งสมมติฐานว่าโลกไม่หมุนรอบตัวเอง จึงไม่สามารถอธิบายภูมิอากาศแถบละติจูดกลางและเหตุผลที่ลมค้าพัดเบนไปทางทิศตะวันตกได้
-        </p>
-
-        <!-- 8.2.2 -->
-        <h3 class="subsection-title" id="sec-8-2-2">8.2.2 การหมุนรอบตัวเองของโลกและแรงคอริออลิส (Coriolis Effect)</h3>
-        <p>
-          ในความเป็นจริง โลกหมุนรอบตัวเองจากทิศตะวันตกไปทิศตะวันออก (เมื่อมองเหนือขั้วโลกเหนือจะเห็นโลกหมุน<strong>ทวนเข็มนาฬิกา</strong> และเมื่อมองเหนือขั้วโลกใต้จะเห็นโลกหมุน<strong>ตามเข็มนาฬิกา</strong>) ส่งผลให้วัตถุหรือมวลอากาศที่เคลื่อนที่บนผิวโลกเกิด<strong>แรงคอริออลิส ($\overset{\rightharpoonup}{F}_C$)</strong> ซึ่งเป็นแรงเสมือนที่ทำให้เส้นทางการเคลื่อนที่ของลมและกระแสน้ำเบี่ยงเบนไปจากแนวตรงเดิม:
-        </p>
-        <ul>
-          <li><strong>บนซีกโลกเหนือ:</strong> เมื่อมองตามทิศทางการเคลื่อนที่ ($\overset{\rightharpoonup}{v}$) อากาศจะเบนไปทาง<strong>ขวา</strong>ของทิศทางเดิม</li>
-          <li><strong>บนซีกโลกใต้:</strong> เมื่อมองตามทิศทางการเคลื่อนที่ ($\overset{\rightharpoonup}{v}$) อากาศจะเบนไปทาง<strong>ซ้าย</strong>ของทิศทางเดิม</li>
-        </ul>
+      <!-- Equations for 9.1 -->
+      <div class="subsection">
+        <h3>สมการฟิสิกส์ที่เกี่ยวข้องกับสมดุลพลังงานของโลก</h3>
 
         <div class="formula-card">
-          <div class="formula-header">สมการแรงคอริออลิสต่อหนึ่งหน่วยมวล (Coriolis Force per Unit Mass)</div>
+          <div class="formula-title">สมการที่ 1: ฟลักซ์การแผ่รังสีที่ตกกระทบพื้นผิวโลก (Radiant Energy Flux)</div>
           <div class="formula-display">
-            $$\overset{\rightharpoonup}{F}_C = -2 \left(\overset{\rightharpoonup}{\Omega} \times \overset{\rightharpoonup}{v}\right), \qquad F_C = 2 \Omega v \sin\phi$$
+            $$\Phi_E = \overset{\rightharpoonup}{F} \cdot \overset{\rightharpoonup}{A} = |\overset{\rightharpoonup}{F}||\overset{\rightharpoonup}{A}|\cos\theta$$
           </div>
-          <div class="table-responsive">
-            <table class="data-table">
+          <div class="table-wrap">
+            <table>
               <thead>
-                <tr>
-                  <th>สัญลักษณ์</th>
-                  <th>ความหมายทางฟิสิกส์</th>
-                  <th>หน่วยในระบบ SI</th>
-                </tr>
+                <tr><th>สัญลักษณ์ / ตัวแปร</th><th>ความหมายทางกายภาพ</th><th>หน่วย SI</th></tr>
               </thead>
               <tbody>
-                <tr>
-                  <td>$\overset{\rightharpoonup}{F}_C$</td>
-                  <td>เวกเตอร์แรงคอริออลิสต่อหนึ่งหน่วยมวล (ตั้งฉากกับ $\overset{\rightharpoonup}{v}$ เสมอ: เบนขวาในซีกโลกเหนือ เบนซ้ายในซีกโลกใต้)</td>
-                  <td>นิวตันต่อกิโลกรัม ($\text{N/kg}$) หรือ $\text{m/s}^2$</td>
-                </tr>
-                <tr>
-                  <td>$\overset{\rightharpoonup}{\Omega}$</td>
-                  <td>เวกเตอร์อัตราเร็วเชิงมุมของการหมุนรอบตัวเองของโลก ($\Omega \approx 7.292 \times 10^{-5}\ \text{rad/s}$)</td>
-                  <td>เรเดียนต่อวินาที ($\text{rad/s}$)</td>
-                </tr>
-                <tr>
-                  <td>$\overset{\rightharpoonup}{v}$</td>
-                  <td>เวกเตอร์ความเร็วการเคลื่อนที่ของมวลอากาศหรือกระแสน้ำเทียบกับพื้นผิวโลก</td>
-                  <td>เมตรต่อวินาที ($\text{m/s}$)</td>
-                </tr>
-                <tr>
-                  <td>$\phi$</td>
-                  <td>ละติจูดของตำแหน่งที่พิจารณา (ที่เส้นศูนย์สูตร $\phi = 0^\circ \implies F_C = 0$; สูงสุดที่ขั้วโลก)</td>
-                  <td>องศา ($^\circ$) หรือ เรเดียน ($\text{rad}$)</td>
-                </tr>
+                <tr><td>$\Phi_E$</td><td>ฟลักซ์พลังงานการแผ่รังสีสุทธิที่ผ่านพื้นผิวที่พิจารณา</td><td>วัตต์ ($\text{W}$) หรือ $\text{J}\cdot\text{s}^{-1}$</td></tr>
+                <tr><td>$\overset{\rightharpoonup}{F}$</td><td>เวกเตอร์ความหนาแน่นฟลักซ์การแผ่รังสีจากดวงอาทิตย์หรือพื้นผิว</td><td>$\text{W}\cdot\text{m}^{-2}$</td></tr>
+                <tr><td>$\overset{\rightharpoonup}{A}$</td><td>เวกเตอร์พื้นที่ผิวที่มีทิศทางตั้งฉากกับพื้นผิวโลก</td><td>$\text{m}^2$</td></tr>
+                <tr><td>$\theta$</td><td>มุมระหว่างทิศทางของเวกเตอร์รังสี $\overset{\rightharpoonup}{F}$ กับเวกเตอร์พื้นที่ $\overset{\rightharpoonup}{A}$</td><td>เรเดียน ($\text{rad}$) หรือ องศา (${}^\circ$)</td></tr>
               </tbody>
             </table>
           </div>
         </div>
 
-        <div class="callout callout-activity">
-          <div class="callout-title">🧪 กิจกรรม 8.2 การเคลื่อนที่ของวัตถุบนพื้นที่กำลังหมุน</div>
-          <p style="margin-bottom:0;">
-            เมื่อปล่อยลูกดินน้ำมันชุบสีจากขั้วโลกไปศูนย์สูตร (หรือจากศูนย์สูตรไปขั้วโลก) ขณะที่แผ่นจำลอง<strong>หยุดนิ่ง</strong> สีจะลากเป็น<strong>เส้นตรง</strong>ตามเส้นลองจิจูด แต่เมื่อ<strong>หมุนแผ่นจำลอง</strong>ซีกโลกเหนือทวนเข็มนาฬิกา เส้นทางสีจะโค้งเบนไปทาง<strong>ขวา</strong>ของทิศเดิมเสมอ และเมื่อหมุนแผ่นจำลองซีกโลกใต้ตามเข็มนาฬิกา เส้นทางสีจะโค้งเบนไปทาง<strong>ซ้าย</strong>ของทิศเดิมเสมอ
-          </p>
+        <div class="formula-card">
+          <div class="formula-title">สมการที่ 2: อัตราส่วนรังสีสะท้อน (Albedo) และสมดุลพลังงานตามกฎของสเตฟาน-โบลต์ซมันน์</div>
+          <div class="formula-display">
+            $$\alpha = \frac{|\overset{\rightharpoonup}{F}_{\text{ref}}|}{|\overset{\rightharpoonup}{F}_{\text{in}}|}, \qquad F_{\text{abs}} = \frac{S_0(1 - \alpha)}{4} = \sigma T_e^4$$
+            $$E_{\text{in}} (100\%) = E_{\text{ref}} (29\%) + E_{\text{LW,direct}} (12\%) + E_{\text{LW,atm}} (59\%) = 100\%$$
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>สัญลักษณ์ / ตัวแปร</th><th>ความหมายทางกายภาพ</th><th>หน่วย SI</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>$\alpha$</td><td>อัตราส่วนรังสีสะท้อนของระบบโลก (Planetary Albedo) ค่าเฉลี่ยโลก $\approx 0.29$ ($29\%$)</td><td>ไม่มีหน่วย (อัตราส่วนไร้มิติ)</td></tr>
+                <tr><td>$\overset{\rightharpoonup}{F}_{\text{ref}}, \overset{\rightharpoonup}{F}_{\text{in}}$</td><td>เวกเตอร์ความหนาแน่นฟลักซ์รังสีคลื่นสั้นที่สะท้อนออกและรังสีขาเข้า</td><td>$\text{W}\cdot\text{m}^{-2}$</td></tr>
+                <tr><td>$F_{\text{abs}}$</td><td>ความหนาแน่นฟลักซ์พลังงานแสงอาทิตย์เฉลี่ยที่โลกดูดกลืนไว้ทั่วผิวทรงกลม</td><td>$\text{W}\cdot\text{m}^{-2}$</td></tr>
+                <tr><td>$S_0$</td><td>ค่าคงที่ดวงอาทิตย์ (Solar Constant) บริเวณขอบบรรยากาศโลก มีค่าประมาณ $1{,}361$</td><td>$\text{W}\cdot\text{m}^{-2}$</td></tr>
+                <tr><td>$\sigma$</td><td>ค่าคงที่สเตฟาน-โบลต์ซมันน์ ($\approx 5.67 \times 10^{-8}$)</td><td>$\text{W}\cdot\text{m}^{-2}\cdot\text{K}^{-4}$</td></tr>
+                <tr><td>$T_e$</td><td>อุณหภูมิแผ่รังสียังผลของโลกที่สมดุล (เมื่อไม่มีผลเรือนกระจก $T_e \approx 255\text{ K}$ หรือ $-18^\circ\text{C}$ แต่เมื่อรวมปรากฏการณ์เรือนกระจกตามธรรมชาติ ผิวโลกมีอุณหภูมิ $\approx 288\text{ K}$ หรือ $15^\circ\text{C}$)</td><td>เคลวิน ($\text{K}$)</td></tr>
+                <tr><td>$E_{\text{in}}, E_{\text{ref}}, E_{\text{LW,direct}}, E_{\text{LW,atm}}$</td><td>สัดส่วนพลังงานขาเข้า, พลังงานสะท้อน, รังสีคลื่นยาวออกโดยตรง และรังสีคลื่นยาวจากบรรยากาศ</td><td>ร้อยละ ($\%$) หรือ $\text{W}\cdot\text{m}^{-2}$</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <p>
+        จาก<strong>รูป 9.4 อุณหภูมิเฉลี่ยของอากาศระหว่างปี พ.ศ. 1543–2543</strong> ในหนังสือเรียน พบว่าโดยธรรมชาติแล้วอุณหภูมิเฉลี่ยของอากาศมีการเปลี่ยนแปลงขึ้นลงเพียงเล็กน้อยจนเกือบคงที่ (ประมาณ $13.6^\circ\text{C}$–$13.8^\circ\text{C}$ ก่อนยุคอุตสาหกรรม) แต่ตั้งแต่ยุคปฏิวัติอุตสาหกรรม (พ.ศ. 2303–2393) เป็นต้นมา อุณหภูมิเฉลี่ยของอากาศมีแนวโน้มเพิ่มสูงขึ้นในอัตราที่รวดเร็วอย่างต่อเนื่อง บ่งชี้ว่ากิจกรรมของมนุษย์ส่งผลให้สมดุลพลังงานของโลกเปลี่ยนแปลงไป
+      </p>
+
+      <div class="callout-box check">
+        <div class="callout-title">ตรวจสอบความเข้าใจ (9.1)</div>
+        <p style="margin-bottom:0.4rem;"><strong>คำถาม:</strong> ถ้าโลกไม่มีกระบวนการปล่อยพลังงานกลับสู่อวกาศ จะส่งผลต่ออุณหภูมิเฉลี่ยของโลกหรือไม่ อย่างไร?</p>
+        <button type="button" class="answer-toggle-btn" data-target="ans-9-1">ดูแนวคำตอบ</button>
+        <div class="answer-reveal" id="ans-9-1">
+          <strong>แนวคำตอบ:</strong> ส่งผลโดยตรง ทำให้อุณหภูมิเฉลี่ยของโลก<strong>เพิ่มสูงขึ้นอย่างต่อเนื่อง</strong> เนื่องจากโลกยังคงได้รับพลังงานจากดวงอาทิตย์เข้ามาสะสมทุกวันแต่ไม่สามารถปลดปล่อยพลังงานส่วนเกินกลับสู่อวกาศได้ ทำให้เกิดการสะสมพลังงานความร้อนภายในระบบโลกจนไม่เกิดสมดุลพลังงานและไม่เหมาะสมต่อการดำรงชีวิต
+        </div>
+      </div>
+
+      <!-- Simulator 1: Earth's Energy Budget & Greenhouse Simulator -->
+      <div id="sim-energy" class="simulator-box">
+        <div class="sim-header">
+          <div>
+            <span class="sim-badge">Interactive Canvas Simulator 1</span>
+            <h4>แบบจำลองสมดุลพลังงานของโลกและปรากฏการณ์เรือนกระจก</h4>
+          </div>
+          <div class="sim-presets" role="group" aria-label="เลือกสถานการณ์จำลองสมดุลพลังงาน">
+            <button type="button" class="preset-btn active" data-eb-preset="natural">สมดุลธรรมชาติ (280 ppm)</button>
+            <button type="button" class="preset-btn" data-eb-preset="modern">ยุคปัจจุบัน (~420 ppm)</button>
+            <button type="button" class="preset-btn" data-eb-preset="pinatubo">ภูเขาไฟพินาตูโบ (พ.ศ. 2534)</button>
+            <button type="button" class="preset-btn" data-eb-preset="extreme">เรือนกระจกรุนแรง (750 ppm)</button>
+          </div>
         </div>
 
-        <figure class="diagram-figure">
-          <img src="./assets/images/pressure-coriolis-isobars.svg" alt="แผนภาพความกดอากาศ H และ L มรสุมในไทย และแรงคอริออลิสบนเส้นความกดอากาศเท่า">
-          <figcaption class="diagram-caption">รูปที่ 8.3 การหมุนเวียนระหว่างหย่อม $H$ และ $L$ ลมมรสุมในไทย และการวิเคราะห์ทิศทางลมตัดเส้นความกดอากาศเท่า (Isobars) ในซีกโลกเหนือและซีกโลกใต้</figcaption>
-        </figure>
+        <div class="sim-layout">
+          <div class="canvas-frame">
+            <canvas id="energyCanvas" width="760" height="440"></canvas>
+          </div>
 
-        <!-- 8.2.3 -->
-        <h3 class="subsection-title" id="sec-8-2-3">8.2.3 การหมุนเวียนของอากาศบนโลก (แบบจำลอง 3 วงจร)</h3>
+          <div class="sim-controls">
+            <div class="control-group">
+              <label for="sliderCO2">
+                <span>ความเข้มข้น $\text{CO}_2$ (แก๊สเรือนกระจก)</span>
+                <span class="control-val" id="valCO2">280 ppm</span>
+              </label>
+              <input type="range" id="sliderCO2" min="250" max="850" step="10" value="280" />
+              <div class="control-hint">ยิ่งความเข้มข้นสูง การดูดกลืนและการแผ่รังสีอินฟราเรดกลับสู่พื้นผิวยิ่งมากขึ้น</div>
+            </div>
+
+            <div class="control-group">
+              <label for="sliderAlbedo">
+                <span>อัตราส่วนรังสีสะท้อนพื้นผิวและเมฆ ($\alpha$)</span>
+                <span class="control-val" id="valAlbedo">29 %</span>
+              </label>
+              <input type="range" id="sliderAlbedo" min="15" max="45" step="1" value="29" />
+              <div class="control-hint">ค่ามาตรฐานสมดุลโลกตามหนังสือเรียนคือ 29% (พืดน้ำแข็งลดลงทำให้ค่านี้ลดลง)</div>
+            </div>
+
+            <div class="control-group">
+              <label for="sliderAerosol">
+                <span>ละอองลอยซัลเฟตในสแตรโตสเฟียร์ (ภูเขาไฟ)</span>
+                <span class="control-val" id="valAerosol">0 %</span>
+              </label>
+              <input type="range" id="sliderAerosol" min="0" max="100" step="5" value="0" />
+              <div class="control-hint">ละอองลอยจากภูเขาไฟระเบิดช่วยสะท้อนและกระเจิงรังสีดวงอาทิตย์ ทำให้อุณหภูมิลดลงชั่วคราว</div>
+            </div>
+
+            <div class="sim-metrics">
+              <div class="metric-tile">
+                <span class="metric-label">อุณหภูมิเฉลี่ยผิวโลกจำลอง</span>
+                <span class="metric-value" id="metricTemp">15.0 °C</span>
+              </div>
+              <div class="metric-tile">
+                <span class="metric-label">ผลต่างสมดุลพลังงานสุทธิ ($\Delta F$)</span>
+                <span class="metric-value" id="metricImbalance">0.00 W/m²</span>
+              </div>
+              <div class="metric-tile">
+                <span class="metric-label">รังสีคลื่นสั้นสะท้อนออก</span>
+                <span class="metric-value cool" id="metricReflected">29.0 %</span>
+              </div>
+              <div class="metric-tile">
+                <span class="metric-label">รังสีอินฟราเรดแผ่กลับผิวโลก</span>
+                <span class="metric-value warn" id="metricBackRad">ปานกลาง (สมดุล)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9.2 -->
+    <section id="sec-9-2" class="lesson-section">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">หัวข้อ 9.2</span>
+          <h2>ปัจจัยที่ส่งผลต่อการเปลี่ยนแปลงภูมิอากาศ</h2>
+        </div>
+      </div>
+
+      <!-- Activity 9.1 Analysis -->
+      <details class="activity-details" open>
+        <summary>กิจกรรม 9.1: วิเคราะห์ความสัมพันธ์ของปริมาณ $\text{CO}_2$ และการเกิดภูเขาไฟระเบิดกับอุณหภูมิเฉลี่ย</summary>
+        <div class="grid-2">
+          <div class="info-card">
+            <h4>รูปที่ 1: ปริมาณแก๊ส $\text{CO}_2$ กับอุณหภูมิ (พ.ศ. 2507–2551)</h4>
+            <p>
+              เมื่อเทียบกับค่าอ้างอิง (ค่าเฉลี่ยปี พ.ศ. 2494–2523) พบว่าปริมาณ $\text{CO}_2$ เพิ่มขึ้นอย่างต่อเนื่องจากประมาณ $320\text{ ppm}$ สู่ระดับสูงกว่า $385\text{ ppm}$ และผลต่างของอุณหภูมิเฉลี่ยอากาศก็มีแนวโน้ม<strong>เพิ่มขึ้นในทิศทางเดียวกัน</strong> แสดงความสัมพันธ์เชิงบวกระหว่าง $\text{CO}_2$ กับอุณหภูมิโลก
+            </p>
+          </div>
+          <div class="info-card">
+            <h4>รูปที่ 2: การเกิดภูเขาไฟระเบิดกับอุณหภูมิ (พ.ศ. 2413–2543)</h4>
+            <p>
+              ในการระเบิดครั้งรุนแรงของภูเขาไฟ เช่น <strong>ซานตามาเรีย, อากุง, เอล ชิชอน และพินาตูโบ</strong> อุณหภูมิเฉลี่ยของอากาศ<strong>ไม่ได้ลดลงในทันที</strong> แต่จะค่อย ๆ ลดลงหลังจากเกิดการระเบิดและคงอยู่นานประมาณ 1–3 ปี เนื่องจากแก๊ส $\text{SO}_2$ ต้องลอยขึ้นสู่ชั้นสแตรโตสเฟียร์และเปลี่ยนเป็นละอองลอยซัลเฟตปกคลุมท้องฟ้าเป็นบริเวณกว้าง
+            </p>
+          </div>
+        </div>
+      </details>
+
+      <!-- 1) Greenhouse Gases -->
+      <div class="subsection">
+        <h3>1) แก๊สเรือนกระจก (Greenhouse Gases: GHG)</h3>
         <p>
-          ความแตกต่างของความกดอากาศร่วมกับแรงคอริออลิสทำให้การหมุนเวียนอากาศในแต่ละซีกโลกแบ่งออกเป็น <strong>3 วงจรหลักตามเขตละติจูด</strong> ได้แก่ แฮดลีย์เซลล์ เฟอร์เรลเซลล์ และโพลาร์เซลล์ ดังรายละเอียดต่อไปนี้:
+          แก๊สเรือนกระจกในบรรยากาศ เช่น ไอน้ำ ($\text{H}_2\text{O}$), แก๊สคาร์บอนไดออกไซด์ ($\text{CO}_2$), แก๊สมีเทน ($\text{CH}_4$), แก๊สไนตรัสออกไซด์ ($\text{N}_2\text{O}$), แก๊สโอโซน ($\text{O}_3$) และสารกลุ่มคลอโรฟลูออโรคาร์บอน ($\text{CFCs}$) มีสัดส่วนน้อยมากเมื่อเทียบกับ $\text{N}_2$ และ $\text{O}_2$ แต่มีสมบัติสำคัญในการดูดกลืนรังสีอินฟราเรดจากพื้นผิวโลกแล้วแผ่รังสีนั้นกลับสู่พื้นผิวโลกอีกครั้ง
         </p>
 
-        <div class="cards-grid-3">
-          <div class="info-card">
-            <h4>1. แฮดลีย์เซลล์ (Hadley Cell: $0^\circ–30^\circ$)</h4>
-            <p style="font-size:0.9rem; margin-bottom:0;">
-              บริเวณศูนย์สูตรมีรังสีเข้มข้น อากาศร้อนชื้นยกตัวขึ้นที่<strong>แนวความกดอากาศต่ำบริเวณศูนย์สูตร (ITCZ)</strong> ก่อให้เกิดเมฆคิวมูลัสและคิวมูโลนิมบัส ฝนตกชุกตลอดปี (ภูมิอากาศร้อนชื้น อุณหภูมิเฉลี่ยตลอดปีไม่ต่ำกว่า $18^\circ\text{C}$) จากนั้นอากาศกระจายตัวที่ชั้นโทรโพพอสแล้วจมตัวลงที่ละติจูด $30^\circ$ เกิด<strong>แนวความกดอากาศสูงกึ่งเขตร้อน</strong> (ภูมิอากาศแห้งแล้งจนถึงทะเลทราย) อากาศที่ผิวพื้นไหลกลับเข้าหาศูนย์สูตรและเบนไปทางตะวันตกเป็น<strong>ลมค้า (Trade Winds)</strong>
-            </p>
-          </div>
-          <div class="info-card">
-            <h4>2. เฟอร์เรลเซลล์ (Ferrel Cell: $30^\circ–60^\circ$)</h4>
-            <p style="font-size:0.9rem; margin-bottom:0;">
-              ไม่ได้ขับเคลื่อนจากความแตกต่างความกดอากาศโดยตรง แต่เกิดจากการเหนี่ยวนำระหว่างแฮดลีย์เซลล์และโพลาร์เซลล์ อากาศที่จมตัวบริเวณ $30^\circ$ บางส่วนเคลื่อนที่ไปทางละติจูด $60^\circ$ แล้วถูกแรงคอริออลิสเบี่ยงเบนเป็น<strong>ลมตะวันตก (Westerlies)</strong> เมื่อมาปะทะอากาศเย็นที่ $60^\circ$ จะยกตัวขึ้น เกิดเมฆและฝนมาก ส่งผลให้เขตนี้มีภูมิอากาศตั้งแต่แบบแห้งแล้งจนถึงแบบอบอุ่น
-            </p>
-          </div>
-          <div class="info-card">
-            <h4>3. โพลาร์เซลล์ (Polar Cell: $60^\circ–90^\circ$)</h4>
-            <p style="font-size:0.9rem; margin-bottom:0;">
-              บริเวณขั้วโลกหนาวจัด อากาศจมตัวลงเกิด<strong>แนวความกดอากาศสูงขั้วโลก</strong> อากาศผิวพื้นไหลออกจากขั้วโลกสู่ละติจูด $60^\circ$ และเบี่ยงเบนไปทางตะวันตกเป็น<strong>ลมตะวันออก (Polar Easterlies)</strong> เมื่อปะทะอากาศอุ่นกว่าที่ $60^\circ$ จะยกตัวขึ้นเกิด<strong>แนวความกดอากาศต่ำกึ่งขั้วโลก</strong> (อบอุ่นและชื้นตลอดปี) แล้วไหลกลับไปจมตัวที่ขั้วโลกที่มีพืดน้ำแข็งปกคลุม
-            </p>
-          </div>
-        </div>
-
-        <figure class="diagram-figure">
-          <img src="./assets/images/three-cell-circulation.svg" alt="แบบจำลองการหมุนเวียนอากาศ 3 วงจรตามเขตละติจูด Hadley Ferrel Polar Cell">
-          <figcaption class="diagram-caption">รูปที่ 8.4 แบบจำลองการหมุนเวียนอากาศตามเขตละติจูดทั้งบนทรงกลมโลกและภาคตัดขวาง (อ้างอิงรูป 8.12–8.17 สสวท.)</figcaption>
+        <figure class="figure-card">
+          <img src="./assets/images/greenhouse-comparison.svg" alt="แผนภาพเปรียบเทียบแก๊สเรือนกระจกปริมาณปกติกับมากกว่าปกติ และตารางค่า GWP" />
+          <figcaption class="figure-caption">
+            <strong>รูป 9.5</strong> กระบวนการแผ่รังสีความร้อนกลับสู่พื้นผิวโลกโดยแก๊สเรือนกระจก: (ก) สภาวะปกติ และ (ข) สภาวะที่แก๊สเรือนกระจกมากกว่าปกติ พร้อมเปรียบเทียบค่า GWP ในตาราง 9.1
+          </figcaption>
         </figure>
 
-        <!-- SIMULATOR 2: Coriolis & Global Wind Belts -->
-        <div class="simulator-box" id="sim-coriolis">
-          <div class="simulator-header">
-            <div>
-              <span class="simulator-badge">🔬 Interactive Simulator 2 (HTML5 Canvas)</span>
-              <h3 class="simulator-title">แบบจำลองแรงคอริออลิส (กิจกรรม 8.2) และวงจรการหมุนเวียนอากาศโลก 3 เซลล์</h3>
-            </div>
-            <div class="sim-btn-row">
-              <button type="button" class="sim-tab-btn active" data-coriolis-mode="disk">1. จำลองแรงคอริออลิส (ซีกโลกเหนือ/ใต้)</button>
-              <button type="button" class="sim-tab-btn" data-coriolis-mode="belts">2. วงจรลมโลก 3 เซลล์</button>
-            </div>
-          </div>
-
-          <div class="simulator-grid">
-            <div class="canvas-wrapper">
-              <canvas id="coriolisCanvas" class="sim-canvas" width="660" height="440" aria-label="แบบจำลองแรงคอริออลิสและวงจรลมโลก"></canvas>
-            </div>
-
-            <div class="sim-controls-panel">
-              <!-- Controls for Disk mode -->
-              <div id="coriolisDiskControls" style="display:flex; flex-direction:column; gap:0.85rem;">
-                <div class="control-group">
-                  <label class="control-label" for="simHemisphere">เลือกซีกโลก (มุมมองเหนือขั้วโลก)</label>
-                  <select id="simHemisphere" class="sim-select">
-                    <option value="north">ซีกโลกเหนือ (หมุนทวนเข็มนาฬิกา → เบนขวา)</option>
-                    <option value="south">ซีกโลกใต้ (หมุนตามเข็มนาฬิกา → เบนซ้าย)</option>
-                  </select>
-                </div>
-
-                <div class="control-group">
-                  <label class="control-label" for="simDirection">ทิศทางการปล่อยมวลอากาศ / ดินน้ำมัน</label>
-                  <select id="simDirection" class="sim-select">
-                    <option value="poleToEq">จากขั้วโลก → เส้นศูนย์สูตร</option>
-                    <option value="eqToPole">จากเส้นศูนย์สูตร → ขั้วโลก</option>
-                  </select>
-                </div>
-
-                <div class="control-group">
-                  <label class="control-label" style="cursor:pointer;">
-                    <span>การหมุนรอบตัวเองของโลก ($\overset{\rightharpoonup}{\Omega}$)</span>
-                    <input type="checkbox" id="simEarthSpin" checked style="width:18px; height:18px; accent-color:#0284c7;">
-                  </label>
-                </div>
-
-                <div class="sim-btn-row">
-                  <button type="button" class="btn btn-primary" id="btnLaunchParcel" style="flex:1;">▶ ปล่อยมวลอากาศ</button>
-                  <button type="button" class="btn btn-secondary" id="btnResetCoriolis">รีเซ็ต</button>
-                </div>
-              </div>
-
-              <!-- Controls for Belts mode -->
-              <div id="coriolisBeltsControls" style="display:none; flex-direction:column; gap:0.85rem;">
-                <div class="control-group">
-                  <label class="control-label" for="simHighlightCell">เลือกเน้นศึกษาเฉพาะวงจร</label>
-                  <select id="simHighlightCell" class="sim-select">
-                    <option value="all">แสดงครบทั้ง 3 วงจร (0° – 90°)</option>
-                    <option value="hadley">แฮดลีย์เซลล์ (0° – 30°): ลมค้า &amp; ITCZ</option>
-                    <option value="ferrel">เฟอร์เรลเซลล์ (30° – 60°): ลมตะวันตก</option>
-                    <option value="polar">โพลาร์เซลล์ (60° – 90°): ลมตะวันออก</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="readout-grid">
-                <div class="readout-item">
-                  <div class="readout-label">การเบี่ยงเบนเทียบทิศเดิม</div>
-                  <div class="readout-val" id="outCoriolisDeflect">เบนไปทางขวา</div>
-                </div>
-                <div class="readout-item">
-                  <div class="readout-label">ทิศการหมุนเมื่อมองจากขั้ว</div>
-                  <div class="readout-val" id="outCoriolisSpin">ทวนเข็มนาฬิกา</div>
-                </div>
-              </div>
-
-              <div class="sim-summary-note" id="outCoriolisDesc">
-                กดปุ่ม "ปล่อยมวลอากาศ" เพื่อเปรียบเทียบเส้นทางสีเหลือง (โลกไม่หมุน) กับเส้นทางสีแดง (โลกหมุน)
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================================================================
-           MODULE 3: 8.3 Surface Ocean Circulation
-           ================================================================ -->
-      <section class="lesson-module" id="module-3">
-        <div class="module-header">
-          <span class="module-tag">บทเรียนที่ 8.3</span>
-          <h2 class="module-title">8.3 การหมุนเวียนของน้ำบนผิวหน้ามหาสมุทร</h2>
-        </div>
-
-        <p>
-          กระแสน้ำผิวหน้ามหาสมุทร (Surface Current Circulation) เกิดขึ้นจากปัจจัยหลัก 3 ประการทำงานร่วมกัน ได้แก่ <strong>1) ลมประจำเขตละติจูด</strong> (เช่น ลมค้า และลมตะวันตก) <strong>2) แรงคอริออลิส</strong> และ <strong>3) แนวขอบทวีป</strong>ที่ขวางกั้นการไหล
-        </p>
-
-        <h3 class="subsection-title">กลไกการเกิดวงจรกระแสน้ำวน (Ocean Gyres)</h3>
-        <ol>
-          <li><strong>แถบศูนย์สูตร ($0^\circ–30^\circ$):</strong> ลมค้าในแฮดลีย์เซลล์พัดผ่านผิวน้ำ ประกอบกับแรงคอริออลิส (เบนขวาของลมในซีกโลกเหนือ และเบนซ้ายของลมในซีกโลกใต้) ทำให้กระแสน้ำผิวหน้าแถบศูนย์สูตรไหลไปทาง<strong>ทิศตะวันตก</strong></li>
-          <li><strong>เมื่อปะทะขอบทวีปด้านตะวันตกของมหาสมุทร:</strong> น้ำบางส่วนไหลย้อนกลับเป็น<em>กระแสน้ำไหลย้อนที่เส้นศูนย์สูตร</em> แต่ส่วนใหญ่ไหลเลียบขอบทวีปมุ่งสู่ละติจูดที่สูงขึ้น เป็น<strong>กระแสน้ำอุ่น (Warm Current)</strong></li>
-          <li><strong>แถบละติจูดกลาง ($30^\circ–60^\circ$):</strong> ลมตะวันตกในเฟอร์เรลเซลล์และแรงคอริออลิสพัดพาให้กระแสน้ำไหลไปทาง<strong>ทิศตะวันออก</strong> เมื่อชนขอบทวีปด้านตะวันออกของมหาสมุทร น้ำส่วนหนึ่งจะไหลกลับลงสู่ศูนย์สูตรเป็น<strong>กระแสน้ำเย็น (Cold Current)</strong> ครบวงจรเรียกว่า <strong>วงจรกระแสน้ำวน (Gyre)</strong></li>
-          <li><strong>ทิศทางการหมุนเวียน:</strong> ใน<strong>ซีกโลกเหนือ</strong>วงจรกระแสน้ำวนหมุน<strong>ตามเข็มนาฬิกา</strong> ส่วนใน<strong>ซีกโลกใต้</strong>หมุน<strong>ทวนเข็มนาฬิกา</strong></li>
-        </ol>
-
-        <div class="table-responsive">
-          <table class="data-table">
+        <h4>ตาราง 9.1 แสดงค่าศักยภาพของแก๊สเรือนกระจกในการทำให้เกิดภาวะโลกร้อน (Global Warming Potential: GWP)</h4>
+        <div class="table-wrap">
+          <table>
             <thead>
               <tr>
-                <th>ประเภทกระแสน้ำ</th>
-                <th>ทิศทางการไหลตามละติจูด</th>
-                <th>ตัวอย่างกระแสน้ำสำคัญ</th>
-                <th>อิทธิพลต่อภูมิอากาศชายฝั่ง</th>
+                <th>ตัวอย่างแก๊สเรือนกระจก</th>
+                <th>ระยะเวลาคงอยู่ในบรรยากาศ (ปี)</th>
+                <th>ความสามารถในการดูดกลืนความร้อน ($\text{W}\cdot\text{m}^{-2}\cdot\text{ppb}^{-1}$)</th>
+                <th>GWP (จำนวนเท่าของ $\text{CO}_2$ ในระยะเวลา 100 ปี)</th>
+                <th>ความเข้มข้นปี พ.ศ. 2554 (IPCC AR5)</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>กระแสน้ำอุ่น</strong><br>(Warm Current)</td>
-                <td>จากละติจูดต่ำ $\to$ ละติจูดสูง<br>(อุณหภูมิน้ำสูงกว่าน้ำโดยรอบ)</td>
-                <td>กระแสน้ำอุ่นกุโรชิโอ, กัลฟ์สตรีม, ออสเตรเลียตะวันออก, บราซิล, อะกะลัส</td>
-                <td>ถ่ายโอนความร้อนจากน้ำสู่อากาศ อากาศอุ่นขึ้น น้ำระเหยมาก ฝนตกชุก ชายฝั่งชุ่มชื้นเป็นป่าไม้</td>
+                <td><strong>คาร์บอนไดออกไซด์ ($\text{CO}_2$)</strong></td>
+                <td>$5$–$200$</td>
+                <td>$0.014$</td>
+                <td>$1$</td>
+                <td>$\approx 390\text{ ppm}$</td>
               </tr>
               <tr>
-                <td><strong>กระแสน้ำเย็น</strong><br>(Cold Current)</td>
-                <td>จากละติจูดสูง $\to$ ละติจูดต่ำ<br>(อุณหภูมิน้ำต่ำกว่าน้ำโดยรอบ)</td>
-                <td>กระแสน้ำเย็นเปรู, แคลิฟอร์เนีย, โอยาชิโอ, ลาบราดอร์, คะแนรี, เบงเกวลา, ออสเตรเลียตะวันตก</td>
-                <td>ถ่ายโอนความร้อนจากอากาศสู่น้ำ อากาศเย็นตัวลง น้ำระเหยได้น้อย ปริมาณฝนน้อย ชายฝั่งแห้งแล้งเป็นทะเลทราย</td>
+                <td><strong>มีเทน ($\text{CH}_4$)</strong></td>
+                <td>$12.4$</td>
+                <td>$0.360$</td>
+                <td>$28$</td>
+                <td>$\approx 1.8\text{ ppm}$</td>
+              </tr>
+              <tr>
+                <td><strong>ไนตรัสออกไซด์ ($\text{N}_2\text{O}$)</strong></td>
+                <td>$121$</td>
+                <td>$3.000$</td>
+                <td>$265$</td>
+                <td>$\approx 0.30\text{ ppm}$</td>
               </tr>
             </tbody>
           </table>
         </div>
-
-        <figure class="diagram-figure">
-          <img src="./assets/images/ocean-gyres-currents.svg" alt="แผนที่การหมุนเวียนของน้ำผิวหน้ามหาสมุทร กระแสน้ำอุ่น กระแสน้ำเย็น และกรณีศึกษาแอฟริกาใต้">
-          <figcaption class="diagram-caption">รูปที่ 8.5 รูปแบบการหมุนเวียนของน้ำผิวหน้ามหาสมุทรทั่วโลก และกรณีศึกษาชายฝั่งทวีปแอฟริกาตอนใต้ที่ $30^\circ\text{S}$ (อ้างอิงรูป 8.20–8.21 สสวท.)</figcaption>
-        </figure>
-
-        <div class="callout callout-activity">
-          <div class="callout-title">🧪 กิจกรรม 8.3 กรณีศึกษาชายฝั่งแอฟริกาใต้ ($30^\circ\text{S}$) และแหล่งประมงคูริลแบงค์</div>
-          <ul>
-            <li><strong>เมืองพอร์ตโนลลอท (Port Nolloth, ชายฝั่งตะวันตก):</strong> ได้รับอิทธิพลจาก<strong>กระแสน้ำเย็นเบงเกวลา</strong> อุณหภูมิอากาศต่ำ ($9–22^\circ\text{C}$) ปริมาณฝนต่ำมากตลอดปี พื้นที่ชายฝั่งมีสภาพเป็น<strong>ทะเลทราย</strong></li>
-            <li><strong>เมืองมทุนซินี (Mtunzini, ชายฝั่งตะวันออก):</strong> อยู่ละติจูดเดียวกันแต่ได้รับอิทธิพลจาก<strong>กระแสน้ำอุ่นอะกะลัส</strong> อุณหภูมิอากาศสูงกว่า ($11–32^\circ\text{C}$) ปริมาณฝนชุกตลอดปี พื้นที่ชายฝั่งมีสภาพเป็น<strong>ป่าไม้</strong></li>
-            <li><strong>บริเวณคูริลแบงค์ (Kuril Bank, นอกชายฝั่งญี่ปุ่น):</strong> เป็นจุดที่<strong>กระแสน้ำอุ่นกุโรชิโอ</strong>และ<strong>กระแสน้ำเย็นโอยาชิโอ</strong>ไหลมาบรรจบกัน กระแสน้ำเย็นนำสารอาหารมามากจึงเหมาะต่อการเติบโตของแพลงก์ตอนพืชและแพลงก์ตอนสัตว์ ทำให้<strong>สัตว์น้ำชุกชุมเป็นแหล่งประมงสำคัญของโลก</strong> แต่เกิด<strong>หมอกหนาทึบ</strong>ทัศนวิสัยต่ำเป็นอันตรายต่อการเดินเรือ</li>
-          </ul>
-        </div>
-
-        <div class="callout callout-check">
-          <div class="callout-title">❓ ตรวจสอบความเข้าใจ 8.3</div>
-          <p style="margin-bottom:0.4rem;"><strong>คำถาม:</strong> พื้นที่ชายฝั่งที่มีกระแสน้ำอุ่นไหลผ่านและพื้นที่ชายฝั่งที่มีกระแสน้ำเย็นไหลผ่าน จะมีสภาพลมฟ้าอากาศแตกต่างกันอย่างไร</p>
-          <details class="answer-toggle">
-            <summary>ดูแนวคำตอบ</summary>
-            <p style="margin-bottom:0;">ชายฝั่งที่มี<strong>กระแสน้ำอุ่น</strong>ไหลผ่านจะมีอุณหภูมิอากาศสูงกว่า ความชื้นสูง น้ำระเหยมาก และมีปริมาณฝนมากกว่า ส่วนชายฝั่งที่มี<strong>กระแสน้ำเย็น</strong>ไหลผ่านจะมีอุณหภูมิอากาศต่ำกว่า น้ำระเหยได้น้อย ความชื้นต่ำ และมีปริมาณฝนน้อยกว่า</p>
-          </details>
-        </div>
-      </section>
-
-      <!-- ================================================================
-           MODULE 4: 8.4 El Nino and La Nina (ENSO)
-           ================================================================ -->
-      <section class="lesson-module" id="module-4">
-        <div class="module-header">
-          <span class="module-tag">บทเรียนที่ 8.4</span>
-          <h2 class="module-title">8.4 ปรากฏการณ์เอลนีโญและลานีญา (El Niño and La Niña / ENSO)</h2>
-        </div>
-
         <p>
-          ระบบบรรยากาศและมหาสมุทรในแถบศูนย์สูตรของมหาสมุทรแปซิฟิกมีปฏิสัมพันธ์กันอย่างใกล้ชิด ความแปรปรวนของกำลังลมค้าส่งผลโดยตรงต่อการเคลื่อนที่ของน้ำอุ่นผิวหน้า การยกตัวของน้ำชั้นล่าง (Upwelling) อุณหภูมิน้ำทะเล และรูปแบบฝนทั่วโลก
+          <em>ที่มาของข้อมูล:</em> IPCC Fifth Assessment Report: Climate Change 2010 — แม้ $\text{CH}_4$ จะมีค่า $\text{GWP} = 28$ และ $\text{N}_2\text{O}$ มีค่า $\text{GWP} = 265$ แต่เนื่องจาก $\text{CO}_2$ มีปริมาณความเข้มข้นในบรรยากาศสูงกว่าแก๊สอื่นมากและคงอยู่ในบรรยากาศได้ยาวนาน การพิจารณาภาวะโลกร้อนจึงนิยมเปรียบเทียบกับปริมาณ $\text{CO}_2$ เป็นหลัก
         </p>
 
-        <div class="cards-grid-3">
-          <div class="info-card" style="border-top: 4px solid #0284c7;">
-            <h4>1. สภาวะปกติ (Normal Conditions)</h4>
-            <p style="font-size:0.9rem; margin-bottom:0;">
-              ลมค้าพัดจากตะวันออกไปตะวันตกอย่างสม่ำเสมอ พัดพาน้ำผิวหน้าอุณหภูมิสูงไปสะสมทาง<strong>แปซิฟิกตะวันตก</strong> (อินโดนีเซีย ไทย ออสเตรเลีย) อากาศเหนือบริเวณนี้ร้อนชื้นเกิดเมฆและฝนฟ้าคะนองตามฤดูกาล ส่วนทาง<strong>แปซิฟิกตะวันออก</strong> (เปรู เอกวาดอร์) น้ำชั้นล่างเย็นและอุดมด้วยสารอาหารยกตัวขึ้นมาแทนที่ (<strong>น้ำผุด / Upwelling</strong>) ทำให้มีสัตว์น้ำชุกชุม เป็นแหล่งประมงสำคัญ
-            </p>
+        <div class="formula-card">
+          <div class="formula-title">สมการที่ 3: ศักยภาพในการทำให้เกิดภาวะโลกร้อน ($\text{GWP}$) และการบังคับเชิงรังสี ($\Delta F$)</div>
+          <div class="formula-display">
+            $$\text{GWP}_x(H) = \frac{\int_0^H a_x \cdot [x(t)]\,\mathrm{d}t}{\int_0^H a_{\text{CO}_2} \cdot [\text{CO}_2(t)]\,\mathrm{d}t}, \qquad \Delta F_{\text{net}} = F_{\text{in,abs}} - F_{\text{out,LW}} + \Delta F_{\text{GHG}} + \Delta F_{\text{aerosol}}$$
           </div>
-          <div class="info-card" style="border-top: 4px solid #dc2626;">
-            <h4>2. สภาวะเอลนีโญ (El Niño)</h4>
-            <p style="font-size:0.9rem; margin-bottom:0;">
-              <strong>ลมค้าอ่อนกำลังกว่าปกติ</strong> น้ำอุ่นไหลไปสะสมทางแปซิฟิกตะวันตกได้น้อยลง ทำให้อุณหภูมิน้ำผิวหน้าฝั่งตะวันตก<strong>ต่ำกว่าปกติ</strong> เกิดฝนน้อยและ<strong>แห้งแล้ง</strong>ในอินโดนีเซีย ออสเตรเลีย ปาปัวนิวกินี และไทย ส่วนตอนกลางและฝั่งตะวันออกของแปซิฟิกน้ำชั้นล่างยกตัวน้อยลง น้ำผิวหน้า<strong>อุณหภูมิสูงกว่าปกติ</strong> เกิดเมฆฝนหนัก <strong>น้ำท่วมและดินถล่ม</strong>ในเปรูและเอกวาดอร์ และชาวประมงจับปลาได้น้อยลง
-            </p>
-          </div>
-          <div class="info-card" style="border-top: 4px solid #2563eb;">
-            <h4>3. สภาวะลานีญา (La Niña)</h4>
-            <p style="font-size:0.9rem; margin-bottom:0;">
-              <strong>ลมค้ามีกำลังแรงกว่าปกติ</strong> พัดน้ำอุ่นไปสะสมทางแปซิฟิกตะวันตกมากขึ้น อุณหภูมิน้ำผิวหน้าฝั่งตะวันตก<strong>สูงกว่าปกติ</strong> ทำให้เกิดเมฆมากและ<strong>ฝนตกหนัก น้ำท่วม และแผ่นดินถล่ม</strong>ในอินโดนีเซีย ออสเตรเลีย และไทย ส่วนทางฝั่งตะวันออกเกิด<strong>น้ำผุดมากขึ้น</strong> น้ำผิวหน้า<strong>อุณหภูมิต่ำกว่าปกติ</strong> เกิดภัยแล้งในเปรูและเอกวาดอร์ แต่ทรัพยากรประมงอุดมสมบูรณ์มาก
-            </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>สัญลักษณ์ / ตัวแปร</th><th>ความหมายทางกายภาพ</th><th>หน่วย SI</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>$\text{GWP}_x(H)$</td><td>ศักยภาพในการทำให้เกิดภาวะโลกร้อนของแก๊สชนิด $x$ เทียบกับ $\text{CO}_2$ ปริมาณ $1\text{ kg}$ (หรือ $1$ ตัน) ในช่วงเวลา $H$</td><td>ไม่มีหน่วย (เท่าของ $\text{CO}_2$)</td></tr>
+                <tr><td>$a_x, a_{\text{CO}_2}$</td><td>ประสิทธิภาพการดูดกลืนความร้อนเชิงรังสี (Radiative Efficiency) ของแก๊ส $x$ และ $\text{CO}_2$</td><td>$\text{W}\cdot\text{m}^{-2}\cdot\text{kg}^{-1}$ (หรือ $\text{W}\cdot\text{m}^{-2}\cdot\text{ppb}^{-1}$)</td></tr>
+                <tr><td>$[x(t)], [\text{CO}_2(t)]$</td><td>มวลหรือความเข้มข้นของแก๊ส $x$ และ $\text{CO}_2$ ที่คงเหลือในบรรยากาศ ณ เวลา $t$</td><td>$\text{kg}$ (หรือ $\text{ppb}$)</td></tr>
+                <tr><td>$H$</td><td>กรอบระยะเวลาในการคำนวณ (มาตรฐานสากลใช้ $100$ ปี)</td><td>วินาที ($\text{s}$) หรือ ปี</td></tr>
+                <tr><td>$\Delta F_{\text{net}}$</td><td>ความไม่สมดุลของฟลักซ์พลังงานสุทธิที่ขอบบนบรรยากาศ</td><td>$\text{W}\cdot\text{m}^{-2}$</td></tr>
+                <tr><td>$\Delta F_{\text{GHG}}, \Delta F_{\text{aerosol}}$</td><td>การบังคับเชิงรังสีจากแก๊สเรือนกระจก (ค่าบวก ทำให้อุ่นขึ้น) และละอองลอย (ค่าลบ ทำให้เย็นลง)</td><td>$\text{W}\cdot\text{m}^{-2}$</td></tr>
+              </tbody>
+            </table>
           </div>
         </div>
 
-        <figure class="diagram-figure">
-          <img src="./assets/images/enso-comparison.svg" alt="แผนภาพเปรียบเทียบปรากฏการณ์เอลนีโญ ลานีญา และสภาวะปกติในมหาสมุทรแปซิฟิก">
-          <figcaption class="diagram-caption">รูปที่ 8.6 เปรียบเทียบทิศทางลมค้า อุณหภูมิน้ำผิวหน้ามหาสมุทรแปซิฟิก น้ำผุด (Upwelling) และสภาพอากาศในสภาวะปกติ เอลนีโญ และลานีญา (อ้างอิงรูป 8.22–8.24 สสวท.)</figcaption>
+        <div class="callout-box extra">
+          <div class="callout-title">ความรู้เพิ่มเติม: บทบาทของไอน้ำ ($\text{H}_2\text{O}$) และโอโซน ($\text{O}_3$)</div>
+          <p style="margin:0;">
+            <strong>ไอน้ำ ($\text{H}_2\text{O}$)</strong> เป็นแก๊สเรือนกระจกที่มีปริมาณและความหนาแน่นมากที่สุด แต่ไม่ถูกจัดเป็นตัวขับเคลื่อนหลักของการเปลี่ยนแปลงภูมิอากาศระยะยาว เนื่องจากไอน้ำเป็นส่วนหนึ่งของวัฏจักรน้ำ จึงเปลี่ยนแปลงความหนาแน่นได้รวดเร็วและมีระยะเวลาคงอยู่ในบรรยากาศเพียงไม่กี่วัน ส่วน<strong>โอโซน ($\text{O}_3$)</strong> พบทั้งในชั้นโทรโพสเฟียร์และสแตรโตสเฟียร์ แต่มีความแปรปรวนตามหลายปัจจัย จึงตรวจวัดผลกระทบระยะยาวได้ยาก
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="info-card">
+            <h4>แหล่งกำเนิดจากกิจกรรมของมนุษย์ (Anthropogenic)</h4>
+            <ul>
+              <li>การเผาไหม้เชื้อเพลิงฟอสซิลในอุตสาหกรรมและการผลิตกระแสไฟฟ้า</li>
+              <li>การคมนาคมขนส่ง</li>
+              <li>ภาคเกษตรกรรมและปศุสัตว์ (ปล่อย $\text{CH}_4$ และ $\text{N}_2\text{O}$)</li>
+              <li>การเปลี่ยนแปลงการใช้ประโยชน์ที่ดินและการตัดไม้ทำลายป่า</li>
+            </ul>
+          </div>
+          <div class="info-card">
+            <h4>แหล่งกำเนิดตามธรรมชาติ (Natural)</h4>
+            <ul>
+              <li>การปลดปล่อยแก๊สจากมหาสมุทร</li>
+              <li>การย่อยสลายอินทรียสาร</li>
+              <li>การระเบิดของภูเขาไฟ</li>
+              <li>การหายใจของสิ่งมีชีวิต</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2) Aerosols -->
+      <div class="subsection">
+        <h3>2) ละอองลอย (Aerosols)</h3>
+        <p>
+          ละอองลอยในบรรยากาศทำให้เกิด<strong>การสะท้อนและการกระเจิงของแสง</strong> จึงทำให้รังสีจากดวงอาทิตย์ผ่านลงมาสู่พื้นผิวโลกได้น้อยลง โดยเฉพาะเมื่อภูเขาไฟระเบิดอย่างรุนแรงจะปลดปล่อยแก๊สซัลเฟอร์ไดออกไซด์ ($\text{SO}_2$) จำนวนมากขึ้นไปรวมตัวกับไอน้ำในบรรยากาศ<strong>ชั้นสแตรโตสเฟียร์</strong> เกิดเป็น<strong>ละอองลอยซัลเฟต</strong>ปกคลุมท้องฟ้าเป็นบริเวณกว้างและคงอยู่นานเป็นปี
+        </p>
+        <div class="info-card highlight-blue">
+          <strong>กรณีศึกษา: ภูเขาไฟพินาตูโบ ประเทศฟิลิปปินส์ (พ.ศ. 2534)</strong> — ปลดปล่อยเถ้าและละอองลอยซัลเฟตจำนวนมหาศาลขึ้นสู่ชั้นสแตรโตสเฟียร์ ส่งผลให้อุณหภูมิเฉลี่ยของอากาศทั่วโลกลดลงจากค่าอ้างอิงประมาณ <strong>$0.2^\circ\text{C}$–$0.5^\circ\text{C}$</strong> ในระยะเวลา 3 ปีหลังการระเบิด (รูป 9.6 และรูป 9.7)
+        </div>
+      </div>
+
+      <!-- 3) Albedo -->
+      <div class="subsection">
+        <h3>3) ค่าอัตราส่วนรังสีสะท้อนของพื้นผิวโลก (Surface Albedo)</h3>
+        <p>
+          พื้นผิวโลกแต่ละชนิดสะท้อนรังสีดวงอาทิตย์ได้แตกต่างกัน เช่น ธารน้ำแข็ง/พืดน้ำแข็ง พื้นน้ำ พื้นดิน ป่าไม้ เมือง และทะเลทราย
+        </p>
+        <ul>
+          <li>หาก<strong>ค่า Albedo ลดลง</strong> (เช่น พืดน้ำแข็งละลายกลายเป็นมหาสมุทรสีเข้ม หรือป่าไม้ถูกเปลี่ยนเป็นชุมชนเมือง/ถนนคอนกรีต) พื้นผิวจะสะท้อนรังสีกลับสู่อวกาศได้น้อยลงและดูดกลืนความร้อนมากขึ้น ทำให้อุณหภูมิสูงขึ้น</li>
+          <li>หาก<strong>ค่า Albedo เพิ่มขึ้น</strong> พื้นผิวจะสะท้อนรังสีกลับสู่อวกาศได้มากขึ้น ทำให้พลังงานความร้อนหมุนเวียนภายในโลกลดลง</li>
+        </ul>
+
+        <div class="callout-box check">
+          <div class="callout-title">ตรวจสอบความเข้าใจ (9.2)</div>
+          <p style="margin-bottom:0.4rem;"><strong>คำถาม:</strong> ถ้าพื้นที่ป่าเปลี่ยนเป็นชุมชนจะส่งผลต่อค่าอัตราส่วนรังสีสะท้อนของพื้นผิวโลกบริเวณนั้นอย่างไร?</p>
+          <button type="button" class="answer-toggle-btn" data-target="ans-9-2">ดูแนวคำตอบ</button>
+          <div class="answer-reveal" id="ans-9-2">
+            <strong>แนวคำตอบ:</strong> การเปลี่ยนแปลงพื้นที่ป่าไม้เป็นชุมชนเมืองส่งผลให้ลักษณะพื้นผิวและค่าอัตราส่วนรังสีสะท้อน (Albedo) เปลี่ยนแปลงไป โดยพื้นผิวอาคาร คอนกรีต และถนนยางมะตอยมักดูดกลืนความร้อนและกักเก็บความร้อนไว้ในเขตเมือง (ปรากฏการณ์เกาะความร้อนเมือง) อีกทั้งการสูญเสียพื้นที่ป่าลดการดูดซับ $\text{CO}_2$ และลดการคายระเหยของพืช ทำให้พลังงานความร้อนสะสมในบริเวณนั้นสูงขึ้น
+          </div>
+        </div>
+      </div>
+
+      <!-- 4) Milankovitch Cycles -->
+      <div class="subsection">
+        <h3>4) วัฏจักรมิลานโควิช (Milankovitch Cycles)</h3>
+        <p>
+          โดยธรรมชาติแล้ว ภูมิอากาศโลกตั้งแต่อดีตจนถึงปัจจุบันมีการเปลี่ยนแปลงเป็นวัฏจักรตามลักษณะการโคจรของโลกรอบดวงอาทิตย์ ใช้เวลายาวนานตั้งแต่หลายหมื่นปีจนถึงแสนปี เรียกว่า <strong>วัฏจักรมิลานโควิช</strong> ประกอบด้วย 3 กลไกหลัก ดังนี้
+        </p>
+
+        <figure class="figure-card">
+          <img src="./assets/images/milankovitch-cycles.svg" alt="แผนภาพวัฏจักรมิลานโควิช 3 องค์ประกอบ" />
+          <figcaption class="figure-caption">
+            <strong>วัฏจักรมิลานโควิช</strong>: ความรีของวงโคจรโลก (Eccentricity), มุมเอียงของแกนหมุนโลก (Obliquity) และการหมุนควงของแกนหมุนโลก (Precession)
+          </figcaption>
         </figure>
 
-        <div class="callout callout-info">
-          <div class="callout-title">🇹🇭 ผลกระทบของเอลนีโญและลานีญาต่อประเทศไทยและผลเชิงบวกบางประการ (กิจกรรม 8.4)</div>
-          <ul>
-            <li><strong>เอลนีโญในประเทศไทย:</strong> ปริมาณฝนต่ำกว่าปกติและอุณหภูมิอากาศสูงกว่าปกติ เช่น <strong>เหตุการณ์เอลนีโญรุนแรง พ.ศ. 2540–2541</strong> ทำให้เกิดอุณหภูมิสูงกว่าปกติและภัยแล้งทั่วประเทศ</li>
-            <li><strong>ลานีญาในประเทศไทย:</strong> มีฝนตกชุกมากกว่าปกติและอุณหภูมิอากาศต่ำกว่าปกติ เช่น <strong>เหตุการณ์ลานีญารุนแรง พ.ศ. 2542–2543</strong> ทำให้เกิดน้ำท่วม แผ่นดินถล่มหลายพื้นที่ และอุณหภูมิอากาศในฤดูหนาวลดลงทำลายสถิติต่ำสุดในหลายจังหวัด</li>
-            <li><strong>ผลเชิงบวกในบางภูมิภาค:</strong> เอลนีโญช่วยลดจำนวนพายุหมุนเขตร้อนในมหาสมุทรแอตแลนติกและเพิ่มผลผลิตทางการเกษตรในบางพื้นที่ของอเมริกาเหนือ-ใต้ ส่วนลานีญาทำให้แถบตะวันตกของอเมริกาใต้มีผลผลิตทางการประมงเพิ่มขึ้นมากกว่าปกติ</li>
-          </ul>
+        <div class="grid-3">
+          <div class="info-card">
+            <h4>1. ความรีวงโคจร (Eccentricity)</h4>
+            <p>วงโคจรของโลกรอบดวงอาทิตย์เปลี่ยนจากเกือบเป็นวงกลมไปเป็นวงรีมากขึ้นและกลับมาเป็นวงกลมอีกครั้งในคาบเวลาประมาณ <strong>$100{,}000$ ปี</strong> ส่งผลต่อความแตกต่างของพลังงานแสงอาทิตย์ที่ได้รับในตำแหน่งใกล้และไกลดวงอาทิตย์ที่สุด</p>
+          </div>
+          <div class="info-card">
+            <h4>2. มุมเอียงแกนหมุนโลก (Obliquity)</h4>
+            <p>มุมเอียงของแกนหมุนโลกเปลี่ยนแปลงระหว่าง <strong>$22.1^\circ$–$24.5^\circ$</strong> (ปัจจุบัน $\approx 23.5^\circ$) ในคาบประมาณ <strong>$41{,}000$ ปี</strong> เมื่อมุมเอียงลดลง ฤดูหนาวจะอบอุ่นขึ้นและฤดูร้อนจะเย็นลงในละติจูดกลางถึงขั้วโลก</p>
+          </div>
+          <div class="info-card">
+            <h4>3. การหมุนควงของแกน (Precession)</h4>
+            <p>แกนหมุนโลกส่ายคล้ายลูกข่างในคาบเวลาประมาณ <strong>$26{,}000$ ปี</strong> ทำให้ช่วงฤดูกาลที่โลกอยู่ใกล้ดวงอาทิตย์ที่สุด (Perihelion) และไกลดวงอาทิตย์ที่สุด (Aphelion) สลับตำแหน่งกัน</p>
+          </div>
         </div>
 
-        <!-- SIMULATOR 3: ENSO Interactive Switcher -->
-        <div class="simulator-box" id="sim-enso">
-          <div class="simulator-header">
+        <div class="formula-card">
+          <div class="formula-title">สมการที่ 4: พลศาสตร์วงโคจรและการหมุนควงของแกนหมุนโลกในวัฏจักรมิลานโควิช</div>
+          <div class="formula-display">
+            $$e = \sqrt{1 - \frac{b^2}{a^2}}, \qquad |\overset{\rightharpoonup}{v}| = \sqrt{GM_\odot \left(\frac{2}{|\overset{\rightharpoonup}{r}|} - \frac{1}{a}\right)}$$
+            $$\overset{\rightharpoonup}{\tau} = \overset{\rightharpoonup}{\Omega}_p \times \overset{\rightharpoonup}{L}, \qquad \overset{\rightharpoonup}{L} = I\overset{\rightharpoonup}{\omega}$$
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>สัญลักษณ์ / ตัวแปร</th><th>ความหมายทางกายภาพ</th><th>หน่วย SI</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>$e$</td><td>ความเยื้องศูนย์กลางหรือความรีของวงโคจร (Eccentricity) ของโลก อยู่ระหว่าง $0.003$–$0.058$</td><td>ไม่มีหน่วย</td></tr>
+                <tr><td>$a, b$</td><td>ความยาวกึ่งแกนเอกและกึ่งแกนโทของวงโคจรรูปวงรี</td><td>เมตร ($\text{m}$)</td></tr>
+                <tr><td>$\overset{\rightharpoonup}{v}$</td><td>เวกเตอร์ความเร็วในการโคจรของโลกรอบดวงอาทิตย์</td><td>$\text{m}\cdot\text{s}^{-1}$</td></tr>
+                <tr><td>$\overset{\rightharpoonup}{r}$</td><td>เวกเตอร์ตำแหน่งของโลกวัดจากจุดศูนย์กลางของดวงอาทิตย์</td><td>เมตร ($\text{m}$)</td></tr>
+                <tr><td>$G, M_\odot$</td><td>ค่าคงที่ความโน้มถ่วงสากล ($6.674 \times 10^{-11}$) และมวลของดวงอาทิตย์ ($1.989 \times 10^{30}$)</td><td>$\text{N}\cdot\text{m}^2\cdot\text{kg}^{-2}$, $\text{kg}$</td></tr>
+                <tr><td>$\overset{\rightharpoonup}{\tau}$</td><td>เวกเตอร์ทอร์กจากแรงโน้มถ่วงของดวงอาทิตย์และดวงจันทร์ที่กระทำต่อส่วนโป่งบริเวณเส้นศูนย์สูตรโลก</td><td>$\text{N}\cdot\text{m}$</td></tr>
+                <tr><td>$\overset{\rightharpoonup}{\Omega}_p$</td><td>เวกเตอร์ความเร็วเชิงมุมของการหมุนควงของแกนหมุนโลก</td><td>$\text{rad}\cdot\text{s}^{-1}$</td></tr>
+                <tr><td>$\overset{\rightharpoonup}{L}, I, \overset{\rightharpoonup}{\omega}$</td><td>เวกเตอร์โมเมนตัมเชิงมุม, โมเมนต์ความเฉื่อย และเวกเตอร์ความเร็วเชิงมุมการหมุนรอบตัวเองของโลก</td><td>$\text{kg}\cdot\text{m}^2\cdot\text{s}^{-1}$, $\text{kg}\cdot\text{m}^2$, $\text{rad}\cdot\text{s}^{-1}$</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Simulator 2: Milankovitch Cycles Visualizer -->
+        <div id="sim-milankovitch" class="simulator-box">
+          <div class="sim-header">
             <div>
-              <span class="simulator-badge">🔬 Interactive Simulator 3 (HTML5 Canvas)</span>
-              <h3 class="simulator-title">แบบจำลองปรากฏการณ์เอลนีโญและลานีญา (ENSO Interactive Switcher)</h3>
+              <span class="sim-badge">Interactive Canvas Simulator 2</span>
+              <h4>แบบจำลองวัฏจักรมิลานโควิช (Milankovitch Cycles Visualizer)</h4>
             </div>
-            <div class="sim-btn-row">
-              <button type="button" class="sim-tab-btn active" data-enso="normal">สภาวะปกติ (Normal)</button>
-              <button type="button" class="sim-tab-btn" data-enso="elnino">เอลนีโญ (El Niño)</button>
-              <button type="button" class="sim-tab-btn" data-enso="lanina">ลานีญา (La Niña)</button>
-            </div>
-          </div>
-
-          <div class="canvas-wrapper">
-            <canvas id="ensoCanvas" class="sim-canvas" width="900" height="390" aria-label="แบบจำลองมหาสมุทรแปซิฟิกในสภาวะปกติ เอลนีโญ และลานีญา"></canvas>
-          </div>
-
-          <div class="enso-metrics-grid">
-            <div class="enso-metric-card">
-              <h5>💨 ลมค้าและกระแสน้ำอุ่น</h5>
-              <p id="outEnsoTradeWind">ลมค้าพัดจากตะวันออกไปตะวันตกอย่างสม่ำเสมอ พัดน้ำอุ่นสะสมฝั่งตะวันตก</p>
-            </div>
-            <div class="enso-metric-card">
-              <h5>🌊 เทอร์โมไคลน์และน้ำผุด (Upwelling)</h5>
-              <p id="outEnsoThermocline">เทอร์โมไคลน์เอียงสูงทางตะวันออก น้ำเย็นมีสารอาหารผุดขึ้นดี นอกชายฝั่งเปรู</p>
-            </div>
-            <div class="enso-metric-card">
-              <h5>🇹🇭 ผลกระทบต่อไทยและแปซิฟิกตะวันตก</h5>
-              <p id="outEnsoThaiImpact">ปริมาณฝนและอุณหภูมิอยู่ในเกณฑ์ปกติตามฤดูกาล</p>
+            <div class="sim-presets" role="group" aria-label="ตั้งค่าลักษณะวงโคจร">
+              <button type="button" class="preset-btn active" data-mc-preset="present">ยุคปัจจุบัน ($e=0.017, \varepsilon=23.5^\circ$)</button>
+              <button type="button" class="preset-btn" data-mc-preset="iceage">เอื้อต่อยุคน้ำแข็ง (ฤดูร้อนซีกเหนือเย็น)</button>
+              <button type="button" class="preset-btn" data-mc-preset="interglacial">ยุคอุ่นระหว่างยุคน้ำแข็ง</button>
             </div>
           </div>
-          <div class="cards-grid-2" style="margin-top:0.85rem; margin-bottom:0;">
-            <div class="enso-metric-card">
-              <h5>🌴 ฝั่งแปซิฟิกตะวันตก (อินโดนีเซีย / ออสเตรเลีย / ไทย)</h5>
-              <p id="outEnsoWestImpact">น้ำผิวหน้าอุ่น เมฆคิวมูโลนิมบัสยกตัวดี ฝนตกปกติ</p>
+
+          <div class="sim-layout">
+            <div class="canvas-frame">
+              <canvas id="milankovitchCanvas" width="760" height="420"></canvas>
             </div>
-            <div class="enso-metric-card">
-              <h5>🐟 ฝั่งแปซิฟิกตะวันออก (เปรู / เอกวาดอร์)</h5>
-              <p id="outEnsoEastImpact">น้ำผิวหน้าเย็น อากาศแห้ง ประมงอุดมสมบูรณ์</p>
-            </div>
-          </div>
-        </div>
-      </section>
 
-      <!-- ================================================================
-           MODULE 5: Chapter Summary & Complete Textbook Exercise Solutions
-           ================================================================ -->
-      <section class="lesson-module" id="module-5">
-        <div class="module-header">
-          <span class="module-tag">สรุปบทเรียนและเฉลยแบบฝึกหัด</span>
-          <h2 class="module-title">สรุปเนื้อหาบทที่ 8 และเฉลยแบบฝึกหัดท้ายบท (ข้อ 1–11)</h2>
-        </div>
+            <div class="sim-controls">
+              <div class="control-group">
+                <label for="sliderEcc">
+                  <span>ความรีวงโคจร (Eccentricity, $e$)</span>
+                  <span class="control-val" id="valEcc">0.017</span>
+                </label>
+                <input type="range" id="sliderEcc" min="0.003" max="0.058" step="0.001" value="0.017" />
+                <div class="control-hint">เปลี่ยนจากเกือบกลม ($0.003$) ถึงรีสูงสุด ($0.058$) ภาพขยายความรีเพื่อให้สังเกตได้ชัด</div>
+              </div>
 
-        <div class="callout callout-info">
-          <div class="callout-title">📌 สรุปใจความสำคัญประจำบทเรียน (สสวท.)</div>
-          <ol style="margin-bottom:0;">
-            <li>พื้นผิวโลกแต่ละบริเวณได้รับพลังงานจากดวงอาทิตย์แตกต่างกัน เนื่องจาก<strong>สัณฐานโลกและการเอียงของแกนโลก</strong> ($23.5^\circ$), <strong>เมฆและละอองลอย</strong>, และ<strong>ลักษณะของพื้นผิวโลก</strong> ($\alpha, c$) ทำให้อุณหภูมิอากาศแต่ละบริเวณต่างกัน</li>
-            <li>การหมุนเวียนของอากาศเกิดจากความกดอากาศที่ต่างกัน โดยอากาศเคลื่อนที่จากความกดอากาศสูง ($H$) ไปยังความกดอากาศต่ำ ($L$) เหนือความกดอากาศต่ำอากาศยกตัวเกิดเมฆมาก เหนือความกดอากาศสูงอากาศจมตัวท้องฟ้าแจ่มใส</li>
-            <li>การหมุนรอบตัวเองของโลกก่อให้เกิด<strong>แรงคอริออลิส ($\overset{\rightharpoonup}{F}_C$)</strong> ทำให้ลมและกระแสน้ำในซีกโลกเหนือ<strong>เบนไปทางขวา</strong> และในซีกโลกใต้<strong>เบนไปทางซ้าย</strong>ของทิศทางการเคลื่อนที่เมื่อโลกไม่หมุน</li>
-            <li>ความกดอากาศร่วมกับแรงคอริออลิสทำให้เกิดการหมุนเวียนอากาศ 3 วงจร ได้แก่ <strong>แฮดลีย์เซลล์</strong> ($0^\circ–30^\circ$), <strong>เฟอร์เรลเซลล์</strong> ($30^\circ–60^\circ$) และ<strong>โพลาร์เซลล์</strong> ($60^\circ–90^\circ$) ก่อให้เกิดเขตภูมิอากาศและรอยต่อสำคัญ</li>
-            <li><strong>ลม แรงคอริออลิส และขอบทวีป</strong> ทำให้เกิดการหมุนเวียนน้ำผิวหน้ามหาสมุทรเป็นวงจรกระแสน้ำวน มีทั้ง<strong>กระแสน้ำอุ่น</strong>และ<strong>กระแสน้ำเย็น</strong>ที่ส่งผลต่ออุณหภูมิ ปริมาณฝน และความอุดมสมบูรณ์ทางทะเล</li>
-            <li>เมื่อการหมุนเวียนอากาศและน้ำในมหาสมุทรแปซิฟิกแปรปรวน เกิดเป็นปรากฏการณ์<strong>เอลนีโญ</strong> (ลมค้าอ่อนกำลัง ไทยแล้ง เปรูฝนท่วม) และ<strong>ลานีญา</strong> (ลมค้าแรงขึ้น ไทยฝนชุกหนาวเย็น เปรูแล้งแต่ปลาชุกชุม)</li>
-          </ol>
-        </div>
+              <div class="control-group">
+                <label for="sliderObl">
+                  <span>มุมเอียงแกนหมุนโลก (Obliquity, $\varepsilon$)</span>
+                  <span class="control-val" id="valObl">23.5°</span>
+                </label>
+                <input type="range" id="sliderObl" min="22.1" max="24.5" step="0.1" value="23.5" />
+                <div class="control-hint">แกนเอียงน้อยทำให้ความแตกต่างของฤดูร้อน–หนาวในละติจูดสูงลดลง</div>
+              </div>
 
-        <h3 class="subsection-title">เฉลยแบบฝึกหัดท้ายบทเรียน (ครบทั้ง 11 ข้อ)</h3>
+              <div class="control-group">
+                <label for="sliderPrec">
+                  <span>มุมการหมุนควงแกนโลก (Precession, $\phi_p$)</span>
+                  <span class="control-val" id="valPrec">0°</span>
+                </label>
+                <input type="range" id="sliderPrec" min="0" max="360" step="5" value="0" />
+                <div class="control-hint">กำหนดทิศทางการชี้ของขั้วโลกเหนือ ($\overset{\rightharpoonup}{\omega}$) เทียบกับจุดใกล้ดวงอาทิตย์ที่สุด</div>
+              </div>
 
-        <details class="answer-toggle" open>
-          <summary>ข้อ 1–3: ปัจจัยการรับรังสีดวงอาทิตย์และ Albedo</summary>
-          <ul>
-            <li><strong>ข้อ 1:</strong> ปัจจัยหลักที่ทำให้ไทยมีอุณหภูมิเฉลี่ยสูงกว่าขั้วโลก คือ <strong>สัณฐานโลกและการเอียงของแกนโลก</strong> ประเทศไทยอยู่ใกล้เส้นศูนย์สูตร จึงรับรังสีดวงอาทิตย์ในมุมตกกระทบใกล้แนวตั้งฉาก พื้นที่รับแสงแคบ ความเข้มรังสีต่อหน่วยพื้นที่สูงกว่าขั้วโลกที่รับรังสีในแนวเฉียง</li>
-            <li><strong>ข้อ 2:</strong> บริเวณ<strong>แหล่งโรงงานอุตสาหกรรม</strong>ได้รับพลังงานน้อยกว่าบริเวณป่าไม้ เนื่องจากมีฝุ่นควันและละอองลอยจำนวนมากที่ช่วยดูดกลืน สะท้อน และกระเจิงรังสีดวงอาทิตย์ออกไปก่อนถึงพื้นผิวโลก</li>
-            <li><strong>ข้อ 3:</strong> <strong>บริเวณขั้วโลก</strong>มีอัตราส่วนรังสีสะท้อน (Albedo) มากกว่าป่าดิบชื้น เพราะหิมะและน้ำแข็งสีขาวมีค่า $\alpha \approx 0.75–0.90$ สะท้อนรังสีได้มากและดูดกลืนความร้อนได้น้อย ส่งผลให้อุณหภูมิอากาศบริเวณขั้วโลกต่ำมาก</li>
-          </ul>
-        </details>
-
-        <details class="answer-toggle">
-          <summary>ข้อ 4: การพิจารณาทิศทางการเคลื่อนที่ของอากาศบนเส้นความกดอากาศเท่า (Isobars)</summary>
-          <p style="margin-bottom:0.4rem;">หลักการ: ลมพัดจากความกดอากาศสูงไปต่ำ ($\text{hPa}$ มาก $\to$ น้อย) จากนั้นเบน<strong>ขวา</strong>ในซีกโลกเหนือ และเบน<strong>ซ้าย</strong>ในซีกโลกใต้:</p>
-          <ul>
-            <li><strong>4.1 (ซีกโลกเหนือ ก $1020\text{ hPa} \to$ ข $1008\text{ hPa}$ โค้งไปทางซ้ายของภาพ): ถูกต้อง</strong> เพราะลมจาก ก ไป ข (ทิศลงใต้) เมื่อหันหน้าตามลม ขวามือคือฝั่งซ้ายของภาพ ดังนั้นการเบนขวาจึงโค้งไปทางซ้ายของภาพ</li>
-            <li><strong>4.2 (ซีกโลกใต้ ค $1006\text{ hPa} \to$ ง $1010\text{ hPa}$): ผิด</strong> เพราะลมพัดจากความกดอากาศสูงไปต่ำ (ต้องพัดจาก ง $1010\text{ hPa}$ ไป ค $1006\text{ hPa}$) ไม่ใช่จาก ค ไป ง</li>
-            <li><strong>4.3 (ซีกโลกเหนือ ก $1020\text{ hPa} \to$ ข $1008\text{ hPa}$ โค้งไปทางขวาของภาพ): ผิด</strong> เพราะในซีกโลกเหนือเมื่อลมลงจาก ก ไป ข ต้องเบนไปทางขวาของทิศเคลื่อนที่ (ฝั่งซ้ายของภาพ) ภาพนี้เบนไปทางซ้ายของทิศเคลื่อนที่</li>
-            <li><strong>4.4 (ซีกโลกใต้ ง $1010\text{ hPa} \to$ ค $1006\text{ hPa}$ โค้งไปทางขวาของภาพ): ผิด</strong> เพราะในซีกโลกใต้เมื่อลมเคลื่อนขึ้นจาก ง ไป ค ต้องเบนไปทางซ้ายของทิศเคลื่อนที่ (ฝั่งซ้ายของภาพ) ภาพนี้เบนไปทางขวาของทิศเคลื่อนที่</li>
-          </ul>
-        </details>
-
-        <details class="answer-toggle">
-          <summary>ข้อ 5–7: แบบจำลองการหมุนเวียนอากาศ 3 วงจรและรอยต่อเขตละติจูด</summary>
-          <ul>
-            <li><strong>ข้อ 5.1:</strong> ที่<strong>ศูนย์สูตร</strong>อากาศยกตัวเพราะความเข้มรังสีสูง อากาศร้อนความหนาแน่นต่ำ จึงลอยตัวขึ้น ส่วนที่<strong>ละติจูด $60^\circ$</strong> อากาศยกตัวเพราะอากาศอุ่นจากละติจูด $30^\circ$ มาปะทะกับอากาศเย็นจากขั้วโลก ทำให้อากาศอุ่นถูกดันยกตัวขึ้น</li>
-            <li><strong>ข้อ 5.2:</strong> ที่<strong>ละติจูด $30^\circ$</strong> อากาศที่ยกตัวจากศูนย์สูตรแผ่ไปเย็นตัวลงที่โทรโพพอสจนหนาแน่นมากขึ้นจึงจมตัวลง ส่วนที่<strong>ขั้วโลก</strong>ความเข้มรังสีน้อยมาก อากาศเย็นจัดและหนาแน่นสูงจึงจมตัวลง</li>
-            <li><strong>ข้อ 5.3:</strong> ในละติจูด $0^\circ–30^\circ\text{N}$ ลมพัดจากทิศตะวันออกเฉียงเหนือเข้าสู่ศูนย์สูตร (เบนขวา) ส่วนในละติจูด $0^\circ–30^\circ\text{S}$ ลมพัดจากทิศตะวันออกเฉียงใต้เข้าสู่ศูนย์สูตร (เบนซ้าย) แต่ทั้งสองซีกโลกเบนไปทาง<strong>ทิศตะวันตก</strong>เรียกว่าลมค้า</li>
-            <li><strong>ข้อ 6 (จับคู่):</strong> เขตร้อน = ก. ลมตะวันออก (ลมค้า), ง. ร้อนชื้นจนถึงแห้งแล้ง | เขตขั้วโลก = ก. ลมตะวันออก, จ. อบอุ่นจนถึงหนาว | เขตละติจูดกลาง = ข. ลมตะวันตก, ค. แห้งแล้งจนถึงอบอุ่น</li>
-            <li><strong>ข้อ 7 (รอยต่อ):</strong> เส้นศูนย์สูตร = ร้อนชื้นฝนชุกตลอดปี (ITCZ ลมค้าพัดเข้าหากันแล้วอากาศยกตัว) | ละติจูด $30^\circ\text{N/S}$ = แห้งแล้งจนถึงทะเลทราย (อากาศจมตัว เมฆน้อย) | ละติจูด $60^\circ\text{N/S}$ = อบอุ่นและชื้นตลอดปี (อากาศอุ่นปะทะอากาศเย็นแล้วยกตัวเกิดฝนมาก)</li>
-          </ul>
-        </details>
-
-        <details class="answer-toggle">
-          <summary>ข้อ 8–11: กระแสน้ำผิวหน้ามหาสมุทรและปรากฏการณ์เอลนีโญ-ลานีญา</summary>
-          <ul>
-            <li><strong>ข้อ 8:</strong> ปัจจัยหลัก ได้แก่ <strong>ลมประจำเขตละติจูด แรงคอริออลิส และแนวขอบทวีป</strong></li>
-            <li><strong>ข้อ 9:</strong> ชายฝั่งที่มีกระแสน้ำอุ่นไหลผ่านจะมีอุณหภูมิอากาศสูง น้ำระเหยมาก และมีปริมาณฝนมาก เกิดความชุ่มชื้น</li>
-            <li><strong>ข้อ 10:</strong> หมายเลข 1 (ละติจูด $60^\circ\text{S}$ รอบทวีปแอนตาร์กติกา) ไหลไปทาง<strong>ทิศตะวันออก</strong>ตามอิทธิพลของลมตะวันตกและแรงคอริออลิส | กระแสน้ำ A (กัลฟ์สตรีม) เป็น<strong>กระแสน้ำอุ่น</strong>เพราะไหลจากละติจูดต่ำไปสูง | กระแสน้ำ B (เปรู) เป็น<strong>กระแสน้ำเย็น</strong>เพราะไหลจากละติจูดสูงไปต่ำ</li>
-            <li><strong>ข้อ 11 (ตัวเลือก ENSO):</strong> 11.1 <strong>ค. ไหลไปทางตะวันตกน้อยลง</strong> | 11.2 <strong>ก. ไหลไปทางตะวันตกมากขึ้น</strong> | 11.3 <strong>ก. สูงขึ้น</strong> | 11.4 <strong>ค. ลดลง</strong> | 11.5 <strong>ค. ฝนแล้ง</strong> | 11.6 <strong>ก. ฝนตกหนัก</strong></li>
-          </ul>
-        </details>
-      </section>
-
-      <!-- ================================================================
-           MODULE 6: Interactive Quiz Engine (2 Sets x 10 Questions = 20)
-           ================================================================ -->
-      <section class="lesson-module" id="module-6">
-        <div class="module-header">
-          <span class="module-tag">วัดความรู้ท้ายบทเรียน</span>
-          <h2 class="module-title">แบบทดสอบวัดความรู้บทที่ 8 (2 ชุด รวม 20 ข้อ)</h2>
-        </div>
-
-        <p>
-          เลือกทำแบบทดสอบด้านล่าง ระบบจะแสดงคำถามครั้งละ <strong>1 ข้อ</strong> พร้อมตรวจคำตอบและแสดงคำอธิบายอย่างละเอียดเป็นขั้นตอนทันทีหลังส่งคำตอบ เมื่อทำครบทั้ง 10 ข้อในแต่ละชุด จะแสดงสรุปคะแนนและรายการทบทวนข้อที่ตอบถูก/ผิด
-        </p>
-
-        <div class="quiz-set-selector" role="tablist" aria-label="เลือกชุดแบบทดสอบ">
-          <button type="button" class="quiz-set-btn active" data-set="1">
-            <strong>📘 ชุดที่ 1: รังสีดวงอาทิตย์และการหมุนเวียนอากาศ (10 ข้อ)</strong>
-            <span>ครอบคลุมมุมตกกระทบ แกนโลก เมฆ/ละอองลอย Albedo ความกดอากาศ แรงคอริออลิส และวงจรลม 3 เซลล์</span>
-          </button>
-          <button type="button" class="quiz-set-btn" data-set="2">
-            <strong>🌊 ชุดที่ 2: กระแสน้ำมหาสมุทรและเอลนีโญ-ลานีญา (10 ข้อ)</strong>
-            <span>ครอบคลุม Ocean Gyres กระแสน้ำอุ่น-เย็น กรณีศึกษาแอฟริกาใต้ คูริลแบงค์ และปรากฏการณ์ ENSO</span>
-          </button>
-        </div>
-
-        <div class="quiz-shell" id="quizApp">
-          <div id="quizActiveView">
-            <div class="quiz-topbar">
-              <strong id="quizSetTitle" style="color: var(--brand-dark);">แบบทดสอบชุดที่ 1</strong>
-              <div style="display:flex; gap:1rem; align-items:center; font-size:0.9rem;">
-                <span id="quizProgressText">ข้อที่ 1 / 10</span>
-                <span id="quizScoreLive" class="control-value-pill">คะแนน: 0</span>
+              <div class="sim-metrics">
+                <div class="metric-tile">
+                  <span class="metric-label">ความเข้มรังสีฤดูร้อน ($65^\circ\text{N}$)</span>
+                  <span class="metric-value" id="metricInsolation">485 W/m²</span>
+                </div>
+                <div class="metric-tile">
+                  <span class="metric-label">ความต่างความเข้มแสงในวงโคจร</span>
+                  <span class="metric-value cool" id="metricOrbitDiff">6.8 %</span>
+                </div>
+                <div class="metric-tile">
+                  <span class="metric-label">ความต่างระหว่างฤดูกาล</span>
+                  <span class="metric-value" id="metricSeason">ปานกลาง</span>
+                </div>
+                <div class="metric-tile">
+                  <span class="metric-label">แนวโน้มการสะสมพืดน้ำแข็ง</span>
+                  <span class="metric-value good" id="metricIceTrend">สมดุล</span>
+                </div>
               </div>
             </div>
-            <div class="quiz-progress-track">
-              <div class="quiz-progress-fill" id="quizProgressBar"></div>
-            </div>
-
-            <span class="quiz-topic-tag" id="quizQTopic">หัวข้อ</span>
-            <div class="quiz-question-text" id="quizQText">กำลังโหลดคำถาม...</div>
-
-            <div class="quiz-options-list" id="quizOptions"></div>
-
-            <div class="quiz-controls-row">
-              <button type="button" class="btn btn-primary" id="btnSubmitAnswer" disabled>ตรวจคำตอบ</button>
-              <button type="button" class="btn btn-secondary" id="btnNextQuestion" style="display:none;">ข้อถัดไป →</button>
-            </div>
-
-            <div class="quiz-feedback-box" id="quizFeedback" aria-live="polite">
-              <div class="quiz-feedback-status" id="quizFeedbackBadge"></div>
-              <div id="quizFeedbackExplanation"></div>
-            </div>
-          </div>
-
-          <div class="quiz-summary-panel" id="quizSummary">
-            <div class="summary-score-circle">
-              <div class="summary-score-big" id="summaryScore">0/10</div>
-              <div style="font-size:0.85rem;" id="summaryPercent">0%</div>
-            </div>
-            <h3 id="summaryGrade" style="margin-bottom:0.35rem;">สรุปผลการทำแบบทดสอบ</h3>
-            <p id="summarySubtitle" style="margin-bottom:1.25rem;"></p>
-
-            <div class="sim-btn-row" style="justify-content:center; margin-bottom:1.25rem;">
-              <button type="button" class="btn btn-primary" id="btnRetryQuiz">ทำแบบทดสอบชุดนี้อีกครั้ง</button>
-              <button type="button" class="btn btn-secondary" id="btnSwitchSet">สลับไปทำอีกชุด</button>
-            </div>
-
-            <div class="summary-review-list" id="summaryReviewList"></div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-    </main>
-  </div>
+    <!-- Section 9.3 -->
+    <section id="sec-9-3" class="lesson-section">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">หัวข้อ 9.3</span>
+          <h2>ผลกระทบจากการเปลี่ยนแปลงภูมิอากาศและแนวทางการรับมือ</h2>
+        </div>
+      </div>
 
-  <!-- Footer -->
+      <p>
+        ข้อมูลการตรวจวัดในปัจจุบันแสดงให้เห็นว่า แม้<strong>อุณหภูมิเฉลี่ยของอากาศโลกจะเพิ่มขึ้นยังไม่ถึง $1^\circ\text{C}$</strong> แต่ได้ส่งผลกระทบต่อระบบโลก สิ่งมีชีวิต และสิ่งแวดล้อมอย่างกว้างขวาง ทั้งการเกิดสภาพอากาศสุดขั้ว (Extreme Weather) การเปลี่ยนแปลงฤดูกาล ความหลากหลายทางชีวภาพ การเกษตร ทรัพยากรน้ำ และสุขภาพของมนุษย์
+      </p>
+
+      <figure class="figure-card">
+        <img src="./assets/images/climate-impacts-adaptation.svg" alt="สรุปหลักฐานน้ำแข็งอาร์กติก ระดับน้ำทะเล ข้อตกลงปารีส และแผนแม่บทของประเทศไทย" />
+        <figcaption class="figure-caption">
+          <strong>รูป 9.8 – 9.10</strong> ข้อมูลพื้นที่น้ำแข็งอาร์กติก (NSIDC &amp; NASA), การเพิ่มขึ้นของระดับน้ำทะเลเฉลี่ย $3.4\text{ mm/yr}$, ข้อตกลงปารีส และแผนแม่บทรองรับการเปลี่ยนแปลงสภาพภูมิอากาศของไทย พ.ศ. 2558–2593
+        </figcaption>
+      </figure>
+
+      <div class="grid-2">
+        <div class="info-card highlight-blue">
+          <h4>ผลกระทบทางกายภาพที่ตรวจวัดได้ชัดเจน</h4>
+          <ul>
+            <li><strong>การลดลงของน้ำแข็งปกคลุมมหาสมุทรอาร์กติก (รูป 9.8)</strong>: ข้อมูลเดือนกันยายนจาก NSIDC และ NASA พบว่าลดลงจาก<strong>มากกว่า $7$ ล้าน $\text{km}^2$</strong> (14 ก.ย. พ.ศ. 2527) เหลือเพียง <strong>$3.41$ ล้าน $\text{km}^2$</strong> (13 ก.ย. พ.ศ. 2555)</li>
+            <li><strong>ระดับน้ำทะเลสูงขึ้น (รูป 9.9)</strong>: เมื่อพืดน้ำแข็งและธารน้ำแข็งหลอมเหลวลงสู่มหาสมุทร ประกอบกับการขยายตัวเชิงความร้อนของน้ำทะเล ทำให้น้ำทะเลสูงขึ้นในอัตราเฉลี่ย <strong>$3.4$ มิลลิเมตรต่อปี</strong> (ข้อมูลปี พ.ศ. 2557–2560)</li>
+            <li><strong>ผลกระทบต่อหมู่เกาะและพื้นที่ชายฝั่ง</strong>: ประเทศหมู่เกาะที่เป็นที่ราบระดับน้ำทะเล เช่น <strong>หมู่เกาะมัลดีฟส์</strong> ประสบปัญหาน้ำทะเลท่วมและกัดเซาะชายฝั่งจนต้องอพยพเข้าสู่พื้นที่ตอนกลางเกาะ</li>
+          </ul>
+        </div>
+
+        <div class="info-card highlight-emerald">
+          <h4>ผลกระทบต่อ 6 ด้านหลัก (กิจกรรม 9.2)</h4>
+          <ul>
+            <li><strong>ด้านการเกษตรและความมั่นคงทางอาหาร</strong>: ภัยแล้ง น้ำท่วม และความแปรปรวนของฤดูกาลกระทบต่อผลผลิต</li>
+            <li><strong>ด้านความหลากหลายทางชีวภาพและระบบนิเวศ</strong>: สิ่งมีชีวิตปรับตัวไม่ทัน อาจเสี่ยงต่อการสูญพันธุ์หรือเกิดการฟอกขาวของปะการัง</li>
+            <li><strong>ด้านทรัพยากรน้ำและพื้นที่ชายฝั่ง</strong>: ขาดแคลนน้ำอุปโภคบริโภค น้ำทะเลหนุนสูง</li>
+            <li><strong>ด้านพลังงานและระบบคมนาคม</strong>: ความต้องการไฟฟ้าเพิ่มขึ้น โครงสร้างพื้นฐานเสียหายจากภัยพิบัติ</li>
+            <li><strong>ด้านสุขภาพของมนุษย์</strong>: โรคลมแดด และการแพร่กระจายของโรคติดเชื้อนำโดยแมลง</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="formula-card">
+        <div class="formula-title">สมการที่ 5: อัตราการเปลี่ยนแปลงระดับน้ำทะเลเฉลี่ยของโลก ($\mathrm{d}h/\mathrm{d}t$)</div>
+        <div class="formula-display">
+          $$\frac{\mathrm{d}h}{\mathrm{d}t} = \frac{\Delta h_{\text{ice}}}{\Delta t} + \beta h_0 \frac{\Delta T_{\text{ocean}}}{\Delta t}$$
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>สัญลักษณ์ / ตัวแปร</th><th>ความหมายทางกายภาพ</th><th>หน่วย SI</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>$\frac{\mathrm{d}h}{\mathrm{d}t}$</td><td>อัตราการเพิ่มขึ้นของระดับน้ำทะเลเฉลี่ยทั่วโลก (ช่วง พ.ศ. 2557–2560 มีค่า $3.4\text{ mm}\cdot\text{yr}^{-1}$)</td><td>$\text{m}\cdot\text{s}^{-1}$ (นิยมแสดงในหน่วย $\text{mm}\cdot\text{yr}^{-1}$)</td></tr>
+              <tr><td>$\Delta h_{\text{ice}}$</td><td>ระดับน้ำทะเลที่เพิ่มขึ้นจากการหลอมเหลวของธารน้ำแข็งและพืดน้ำแข็งบนแผ่นดิน</td><td>เมตร ($\text{m}$)</td></tr>
+              <tr><td>$\beta$</td><td>สัมประสิทธิ์การขยายตัวเชิงปริมาตรเนื่องจากความร้อนของน้ำทะเล</td><td>$\text{K}^{-1}$</td></tr>
+              <tr><td>$h_0$</td><td>ความหนาของชั้นน้ำมหาสมุทรที่ได้รับความร้อนและขยายตัว</td><td>เมตร ($\text{m}$)</td></tr>
+              <tr><td>$\Delta T_{\text{ocean}}$</td><td>อุณหภูมิเฉลี่ยของน้ำทะเลที่เปลี่ยนแปลงเพิ่มขึ้น</td><td>เคลวิน ($\text{K}$) หรือ ${}^\circ\text{C}$</td></tr>
+              <tr><td>$\Delta t$</td><td>ช่วงระยะเวลาที่ตรวจวัด</td><td>วินาที ($\text{s}$) หรือ ปี ($\text{yr}$)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Simulator 3: Sea Level Rise & Ice Melt Simulator -->
+      <div id="sim-sealevel" class="simulator-box">
+        <div class="sim-header">
+          <div>
+            <span class="sim-badge">Interactive Canvas Simulator 3</span>
+            <h4>แบบจำลองผลกระทบของการเพิ่มอุณหภูมิโลก ($\Delta T$) ต่อการหลอมเหลวน้ำแข็งและระดับน้ำทะเล</h4>
+          </div>
+          <div class="sim-presets" role="group" aria-label="ตั้งค่าอุณหภูมิที่เพิ่มขึ้น">
+            <button type="button" class="preset-btn active" data-sl-preset="baseline">ปี พ.ศ. 2527 ($\Delta T = +0.3^\circ\text{C}$)</button>
+            <button type="button" class="preset-btn" data-sl-preset="current">ปัจจุบัน ($\Delta T = +1.1^\circ\text{C}$)</button>
+            <button type="button" class="preset-btn" data-sl-preset="paris">เพดานปารีส ($\Delta T = +2.0^\circ\text{C}$)</button>
+            <button type="button" class="preset-btn" data-sl-preset="high">วิกฤต ($\Delta T = +3.5^\circ\text{C}$)</button>
+          </div>
+        </div>
+
+        <div class="sim-layout">
+          <div class="canvas-frame">
+            <canvas id="seaLevelCanvas" width="760" height="410"></canvas>
+          </div>
+
+          <div class="sim-controls">
+            <div class="control-group">
+              <label for="sliderDeltaT">
+                <span>อุณหภูมิเฉลี่ยโลกที่เพิ่มขึ้น ($\Delta T$)</span>
+                <span class="control-val" id="valDeltaT">+0.3 °C</span>
+              </label>
+              <input type="range" id="sliderDeltaT" min="0.0" max="4.0" step="0.1" value="0.3" />
+              <div class="control-hint">เทียบกับยุคก่อนปฏิวัติอุตสาหกรรม (ข้อตกลงปารีสกำหนดไม่ให้เกิน $+2.0^\circ\text{C}$)</div>
+            </div>
+
+            <div class="sim-metrics">
+              <div class="metric-tile">
+                <span class="metric-label">พื้นที่น้ำแข็งอาร์กติกเดือน ก.ย.</span>
+                <span class="metric-value cool" id="metricArcticIce">7.00 ล้าน km²</span>
+              </div>
+              <div class="metric-tile">
+                <span class="metric-label">ระดับน้ำทะเลคาดการณ์ระยะยาว</span>
+                <span class="metric-value warn" id="metricSeaRise">+0.08 m</span>
+              </div>
+              <div class="metric-tile">
+                <span class="metric-label">อัตราส่วนสะท้อนขั้วโลก (Albedo)</span>
+                <span class="metric-value" id="metricPolarAlbedo">60 %</span>
+              </div>
+              <div class="metric-tile">
+                <span class="metric-label">ผลกระทบต่อหมู่เกาะ/ชายฝั่ง</span>
+                <span class="metric-value" id="metricCoastRisk">ระดับเฝ้าระวัง</span>
+              </div>
+            </div>
+
+            <div class="info-card" style="padding:0.85rem;font-size:0.88rem;">
+              <strong>วงจรป้อนกลับแบบเสริม (Ice-Albedo Feedback):</strong> เมื่อ $\Delta T$ เพิ่มขึ้น น้ำแข็งสีขาวสะท้อนแสงละลาย เผยให้เห็นผิวน้ำทะเลสีเข้มที่ดูดกลืนความร้อนมากขึ้น ทำให้อุณหภูมิยิ่งสูงขึ้นและน้ำแข็งละลายเร็วขึ้นอีก
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Global & National Responses -->
+      <div class="subsection">
+        <h3>แนวทางรับมือระดับนานาชาติและประเทศไทย</h3>
+        <div class="grid-2">
+          <div class="info-card highlight-blue">
+            <h4>1. ข้อตกลงปารีส (Paris Agreement)</h4>
+            <p>
+              รับรองเมื่อวันที่ 12 ธันวาคม พ.ศ. 2558 ภายใต้กรอบอนุสัญญาสหประชาชาติว่าด้วยการเปลี่ยนแปลงภูมิอากาศ (<strong>UNFCCC</strong>) ต่อจากพิธีสารเกียวโตและข้อแก้ไขโดฮา มีเป้าหมายสำคัญเพื่อจำกัดการเพิ่มขึ้นของอุณหภูมิเฉลี่ยของโลก<strong>ไม่ให้เกิน $2^\circ\text{C}$</strong> จากยุคปฏิวัติอุตสาหกรรม
+            </p>
+          </div>
+          <div class="info-card highlight-emerald">
+            <h4>2. แผนแม่บทรองรับการเปลี่ยนแปลงสภาพภูมิอากาศ พ.ศ. 2558–2593</h4>
+            <p>
+              ประเทศไทยตั้งเป้าหมาย<strong>ลดการปล่อยแก๊สเรือนกระจก (Mitigation) ร้อยละ $20$–$25$ ภายใน พ.ศ. 2573</strong> ครอบคลุม 8 ด้าน ได้แก่ การผลิตไฟฟ้า, คมนาคมขนส่ง, การใช้พลังงานภายในอาคาร, ภาคอุตสาหกรรม, ภาคของเสีย, ภาคการเกษตร, ภาคป่าไม้ และการจัดการเมือง
+            </p>
+          </div>
+        </div>
+
+        <h4>การปรับตัวต่อผลกระทบจากการเปลี่ยนแปลงสภาพภูมิอากาศ (Adaptation) 6 ด้าน (รูป 9.10)</h4>
+        <div class="grid-3">
+          <div class="info-card"><strong>1. การจัดการน้ำ อุทกภัย และภัยแล้ง</strong><br />จัดการน้ำอย่างบูรณาการ ลดความเสี่ยงและความเสียหายจากภัยธรรมชาติ</div>
+          <div class="info-card"><strong>2. การท่องเที่ยว</strong><br />พัฒนาและส่งเสริมการท่องเที่ยวเชิงนิเวศและการท่องเที่ยวที่ยั่งยืน</div>
+          <div class="info-card"><strong>3. การเกษตรและความมั่นคงทางอาหาร</strong><br />สร้างความพร้อมในการปรับตัวและรักษาความมั่นคงทางอาหาร</div>
+          <div class="info-card"><strong>4. การตั้งถิ่นฐานและความมั่นคงของมนุษย์</strong><br />ลดความเสี่ยงจากภัยธรรมชาติ เพิ่มขีดความสามารถในการปรับตัวของชุมชน</div>
+          <div class="info-card"><strong>5. สาธารณสุข</strong><br />เฝ้าระวังป้องกันโรคจากภูมิอากาศและส่งเสริมบริการสาธารณสุข</div>
+          <div class="info-card"><strong>6. การจัดการทรัพยากรธรรมชาติ</strong><br />สงวนฟื้นฟูระบบนิเวศให้สมบูรณ์และควบคุมการใช้ประโยชน์อย่างยั่งยืน</div>
+        </div>
+      </div>
+
+      <!-- End of Chapter Textbook Exercises with Solutions -->
+      <div class="subsection">
+        <h3>เฉลยแบบฝึกหัดท้ายบทเรียน (อ้างอิงหนังสือเรียน สสวท. หน้า 243–246)</h3>
+
+        <details class="activity-details">
+          <summary>ข้อ 1 (1.1 – 1.10) พิจารณาข้อความถูก ($\checkmark$) หรือผิด ($\times$)</summary>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>ข้อ</th><th>ข้อความ</th><th>คำตอบ &amp; เหตุผล</th></tr></thead>
+              <tbody>
+                <tr><td>1.1</td><td>เมื่อดวงอาทิตย์แผ่รังสีมาสู่โลก จะมีเพียงชั้นบรรยากาศที่สะท้อนรังสีกลับออกสู่อวกาศ</td><td><strong>ผิด ($\times$)</strong> — ทั้งบรรยากาศ เมฆ และพื้นผิวโลกร่วมกันสะท้อนรังสีกลับ ($29\%$)</td></tr>
+                <tr><td>1.2</td><td>ในเวลากลางวัน บรรยากาศ เมฆ และพื้นผิวโลกจะสะท้อนรังสีดวงอาทิตย์บางส่วนกลับสู่อวกาศ</td><td><strong>ถูก ($\checkmark$)</strong> — สะท้อนรังสีคลื่นสั้นกลับสู่อวกาศประมาณ $29\%$</td></tr>
+                <tr><td>1.3</td><td>ปริมาณพลังงานความร้อนที่พื้นผิวโลกดูดกลืนไว้จะถูกปลดปล่อยเข้าสู่บรรยากาศทั้งหมด</td><td><strong>ผิด ($\times$)</strong> — พลังงานความร้อนส่วนหนึ่งประมาณ $12\%$ ถูกแผ่รังสีออกสู่อวกาศโดยตรง</td></tr>
+                <tr><td>1.4</td><td>พลังงานความร้อนส่วนหนึ่งที่พื้นผิวโลกดูดกลืนไว้ทำให้น้ำระเหยกลายเป็นไอไปอยู่ในบรรยากาศและทำให้อากาศเกิดการยกตัว</td><td><strong>ถูก ($\checkmark$)</strong> — ผ่านกระบวนการเปลี่ยนสถานะของน้ำและการพาความร้อน</td></tr>
+                <tr><td>1.5</td><td>การที่บรรยากาศแผ่รังสีส่วนหนึ่งที่ดูดกลืนไว้กลับมายังพื้นผิวโลก ทำให้อุณหภูมิเฉลี่ยของอากาศในเวลากลางคืนไม่ลดต่ำมากจนเกินไป</td><td><strong>ถูก ($\checkmark$)</strong> — เป็นบทบาทของปรากฏการณ์เรือนกระจกตามธรรมชาติ</td></tr>
+                <tr><td>1.6</td><td>พลังงานที่บรรยากาศ เมฆ และพื้นผิวโลกดูดกลืนไว้ ท้ายที่สุดจะถูกปลดปล่อยออกสู่อวกาศในปริมาณที่เท่ากัน</td><td><strong>ถูก ($\checkmark$)</strong> — ดูดกลืนรวม $71\%$ และปลดปล่อยออกเป็นรังสีคลื่นยาวรวม $12\% + 59\% = 71\%$</td></tr>
+                <tr><td>1.7</td><td>พลังงานเฉลี่ยที่โลกได้รับจากดวงอาทิตย์เท่ากับพลังงานเฉลี่ยที่โลกปล่อยกลับสู่อวกาศ</td><td><strong>ถูก ($\checkmark$)</strong> — เกิดสมดุลพลังงาน ($100\% = 29\% + 71\%$)</td></tr>
+                <tr><td>1.8</td><td>ปัจจัยที่เกี่ยวข้องกับกระบวนการสมดุลพลังงานของโลก ได้แก่ เมฆ และพื้นผิวโลก</td><td><strong>ถูก ($\checkmark$)</strong> — เมฆ องค์ประกอบบรรยากาศ และพื้นผิวโลกมีบทบาททั้งการสะท้อนและดูดกลืน</td></tr>
+                <tr><td>1.9</td><td>กระบวนการที่เกี่ยวข้องกับการปลดปล่อยพลังงานของโลก ได้แก่ การสะท้อน การแผ่รังสี การพาความร้อน และการเปลี่ยนสถานะของน้ำ</td><td><strong>ถูก ($\checkmark$)</strong> — กระบวนการทั้งหมดร่วมกันถ่ายโอนและปลดปล่อยพลังงานออกจากระบบโลก</td></tr>
+                <tr><td>1.10</td><td>การที่โลกปลดปล่อยพลังงานกลับสู่อวกาศเท่ากับพลังงานที่โลกได้รับจากดวงอาทิตย์ ทำให้อุณหภูมิเฉลี่ยของโลกค่อนข้างคงที่เป็นระยะเวลานาน</td><td><strong>ถูก ($\checkmark$)</strong> — เป็นนิยามและผลของสมดุลพลังงาน</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+
+        <details class="activity-details">
+          <summary>ข้อ 2–5: ปัจจัยที่มีผลต่ออุณหภูมิ, ทวีปพันเจีย และตารางจับคู่ผลกระทบ</summary>
+          <ul>
+            <li><strong>ข้อ 2:</strong> (1) <em>แก๊สเรือนกระจกเพิ่มขึ้น</em> $\rightarrow$ อุณหภูมิ<strong>เพิ่มขึ้น</strong> (ดูดกลืนรังสีอินฟราเรดและแผ่กลับสู่ผิวโลกมากขึ้น), (2) <em>อัตราส่วนการสะท้อนสูงขึ้น</em> $\rightarrow$ อุณหภูมิ<strong>ลดลง</strong> (สะท้อนรังสีดวงอาทิตย์กลับอวกาศมากขึ้น โลกดูดกลืนน้อยลง), (3) <em>ละอองลอยเพิ่มขึ้น</em> $\rightarrow$ อุณหภูมิ<strong>ลดลง</strong> (สะท้อนและกระเจิงแสงอาทิตย์ก่อนถึงผิวโลก)</li>
+            <li><strong>ข้อ 3:</strong> แก๊สเรือนกระจก (มนุษย์: เผาไหม้ฟอสซิล/เกษตร; ธรรมชาติ: ภูเขาไฟ/การหายใจ/มหาสมุทร), อัตราส่วนสะท้อน (มนุษย์: ขยายเมือง/ตัดป่า; ธรรมชาติ: พืดน้ำแข็งละลาย), ละอองลอย (มนุษย์: เผาไหม้/อุตสาหกรรม; ธรรมชาติ: ภูเขาไฟระเบิด)</li>
+            <li><strong>ข้อ 4 (มหาทวีปพันเจีย 225 ล้านปีก่อน):</strong> <strong>เปลี่ยนแปลงไป</strong> เพราะการเคลื่อนตัวของแผ่นธรณีภาคทำให้ตำแหน่งละติจูดของทวีปเปลี่ยนไป ส่งผลต่อปริมาณรังสีดวงอาทิตย์ที่ได้รับ การไหลเวียนของกระแสน้ำในมหาสมุทรและกระแสลม รวมถึงอัตราส่วนรังสีสะท้อนของพื้นผิวโลกจึงทำให้ภูมิอากาศเปลี่ยนไป</li>
+            <li><strong>ข้อ 5 (จับคู่ผลกระทบและแนวทางรับมือ):</strong>
+              <ul>
+                <li>อุณหภูมิเฉลี่ยของอากาศและความชื้นสูงขึ้น $\rightarrow$ <strong>โรคระบาด</strong> (รับมือ: เฝ้าระวังโรคและพัฒนาสาธารณสุข)</li>
+                <li>การเปลี่ยนแปลงเขตภูมิอากาศโลก $\rightarrow$ <strong>พืชและสัตว์ในพื้นที่นั้นอาจสูญพันธุ์</strong> (รับมือ: สงวนรักษาและฟื้นฟูระบบนิเวศ)</li>
+                <li>การเพิ่มระดับน้ำทะเล $\rightarrow$ <strong>ชายฝั่งถูกน้ำท่วมและกัดเซาะ</strong> (รับมือ: วางผังการใช้พื้นที่ชายฝั่ง/สร้างเขื่อนป้องกันหรือฟื้นฟูป่าชายเลน)</li>
+                <li>การลดลงของปริมาณน้ำฝน $\rightarrow$ <strong>ขาดน้ำอุปโภคบริโภค</strong> (รับมือ: จัดการน้ำอย่างบูรณาการและกักเก็บน้ำสำรอง)</li>
+              </ul>
+            </li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- Chapter Summary -->
+    <section id="sec-summary" class="lesson-section">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">สรุปบทเรียน</span>
+          <h2>สรุปสาระสำคัญ บทที่ 9 การเปลี่ยนแปลงภูมิอากาศ</h2>
+        </div>
+      </div>
+
+      <div class="summary-grid">
+        <div class="summary-item">
+          <h4>1. สมดุลพลังงานของโลก</h4>
+          <p>โลกมีกระบวนการที่ทำให้เกิดสมดุลพลังงาน (รับรังสีคลื่นสั้น $100\%$ $\rightarrow$ สะท้อนออก $29\%$ + ดูดกลืน $71\%$ แล้วปลดปล่อยออกเป็นรังสีคลื่นยาว $12\% + 59\% = 71\%$) ส่งผลให้อุณหภูมิเฉลี่ยของอากาศค่อนข้างคงที่เป็นระยะเวลานาน ($\approx 15^\circ\text{C}$)</p>
+        </div>
+        <div class="summary-item">
+          <h4>2. ปัจจัยควบคุมสมดุลพลังงาน</h4>
+          <p>เมฆ องค์ประกอบต่าง ๆ ในบรรยากาศ และลักษณะพื้นผิวโลกเป็นปัจจัยสำคัญที่ทำให้เกิดสมดุลพลังงานของโลก โดยมีการถ่ายโอนพลังงานผ่านการแผ่รังสี การพาความร้อน และการเปลี่ยนสถานะของน้ำ</p>
+        </div>
+        <div class="summary-item">
+          <h4>3. สาเหตุการเปลี่ยนแปลงภูมิอากาศ</h4>
+          <p>การเปลี่ยนแปลงปริมาณแก๊สเรือนกระจก ($\text{CO}_2, \text{CH}_4, \text{N}_2\text{O}$), ละอองลอย (เช่น ซัลเฟตจากภูเขาไฟพินาตูโบ), อัตราส่วนรังสีสะท้อนของพื้นผิวโลก (Albedo) และวัฏจักรมิลานโควิช ล้วนส่งผลต่อสมดุลพลังงานของโลก</p>
+        </div>
+        <div class="summary-item">
+          <h4>4. ผลกระทบและการรับมือร่วมกัน</h4>
+          <p>การเปลี่ยนแปลงภูมิอากาศทำให้พืดน้ำแข็งลดลง ระดับน้ำทะเลสูงขึ้น และเกิดสภาพอากาศสุดขั้ว การลดการปล่อยแก๊สเรือนกระจก (Mitigation) และการปรับตัว (Adaptation) จึงเป็นหน้าที่ของทุกคนและทุกองค์กรทั้งระดับชาติ (แผนแม่บทฯ 2558–2593) และระดับโลก (ข้อตกลงปารีส)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Quiz Section -->
+    <section id="sec-quiz" class="lesson-section">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">วัดความรู้ท้ายบทเรียน</span>
+          <h2>แบบทดสอบวัดความรู้ เรื่อง การเปลี่ยนแปลงภูมิอากาศ (20 ข้อ)</h2>
+        </div>
+      </div>
+
+      <div class="quiz-wrapper">
+        <div class="quiz-set-selector" role="tablist" aria-label="เลือกชุดแบบทดสอบ">
+          <button type="button" class="set-card active" id="btnSelectSet1" role="tab" aria-selected="true">
+            <strong>แบบทดสอบชุดที่ 1: สมดุลพลังงานและปัจจัยภูมิอากาศ</strong>
+            <span>10 ข้อ • แสดงทีละ 1 ข้อ พร้อมเฉลยอธิบายละเอียดทีละขั้น</span>
+          </button>
+          <button type="button" class="set-card" id="btnSelectSet2" role="tab" aria-selected="false">
+            <strong>แบบทดสอบชุดที่ 2: การวิเคราะห์ข้อมูล ผลกระทบ และการรับมือ</strong>
+            <span>10 ข้อ • แสดงทีละ 1 ข้อ พร้อมการคำนวณ GWP และสรุปผลคะแนน</span>
+          </button>
+        </div>
+
+        <div id="quizContainer">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
   <footer class="site-footer">
     <div class="footer-inner">
-      <div class="footer-credit">จัดทำโดย ครูสุวรรณษา เดชรักษา</div>
-      <p class="footer-meta">
-        สื่อการเรียนรู้ดิจิทัลรายวิชา วิทยาศาสตร์โลกและอวกาศ ม.4–ม.6 • บทที่ 8 การเกิดลมฟ้าอากาศและภูมิอากาศ
-      </p>
+      <div>
+        <div class="footer-credit">จัดทำโดย ครูสุวรรณษา เดชรักษา</div>
+        <div class="footer-note">สื่อการเรียนรู้รายวิชา วิทยาศาสตร์โลกและอวกาศ ม.4–ม.6 (บทที่ 9 การเปลี่ยนแปลงภูมิอากาศ) • อ้างอิงหลักสูตร สสวท.</div>
+      </div>
+      <div class="footer-note">
+        พัฒนาสำหรับใช้งานบน GitHub Pages • แสดงผลสมการด้วย KaTeX และแบบจำลอง HTML5 Canvas
+      </div>
     </div>
   </footer>
-
-  <script src="./app.js"></script>
 </body>
 </html>
