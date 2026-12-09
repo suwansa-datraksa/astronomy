@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="100%" height="auto" role="img" aria-labelledby="eb-title eb-desc">
+  <title id="eb-title">แผนภาพกระบวนการสมดุลพลังงานของโลก (รูป 9.1 - 9.3)</title>
+  <desc id="eb-desc">แสดงสัดส่วนการรับรังสีคลื่นสั้นจากดวงอาทิตย์ 100% การสะท้อนกลับสู่อวกาศ 29% การดูดกลืนโดยบรรยากาศและเมฆ 23% การดูดกลืนโดยพื้นผิวโลก 48% และการแผ่รังสีคลื่นยาวกลับสู่อวกาศ 71% (โดยตรง 12% และจากบรรยากาศ 59%)</desc>
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1d3a" />
+      <stop offset="28%" stop-color="#1d4d80" />
+      <stop offset="68%" stop-color="#7ec4e8" />
+      <stop offset="100%" stop-color="#cbe9f7" />
+    </linearGradient>
+    <linearGradient id="earthGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1b7a5c" />
+      <stop offset="50%" stop-color="#2e936c" />
+      <stop offset="100%" stop-color="#1c6e8c" />
+    </linearGradient>
+    <radialGradient id="sunGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff7cc" />
+      <stop offset="45%" stop-color="#ffd54f" />
+      <stop offset="100%" stop-color="#ff9800" />
+    </radialGradient>
+    <linearGradient id="shortwaveGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffca28" />
+      <stop offset="100%" stop-color="#ffb300" />
+    </linearGradient>
+    <linearGradient id="longwaveGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#d84315" />
+      <stop offset="100%" stop-color="#ff5722" />
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0a192f" flood-opacity="0.22" />
+    </filter>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#ffca28" />
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#ef5350" />
+    </marker>
+  </defs>
+
+  <!-- Background Space and Atmosphere -->
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="url(#skyGrad)" />
+
+  <!-- Subtle stars in space layer -->
+  <g fill="#ffffff" opacity="0.6">
+    <circle cx="55" cy="36" r="1.5" />
+    <circle cx="135" cy="65" r="1.2" />
+    <circle cx="420" cy="28" r="1.4" />
+    <circle cx="620" cy="42" r="1.6" />
+    <circle cx="845" cy="34" r="1.5" />
+    <circle cx="910" cy="72" r="1.2" />
+  </g>
+
+  <!-- Space vs Atmosphere Boundary (Top of Atmosphere) -->
+  <line x1="20" y1="125" x2="940" y2="125" stroke="#b3e5fc" stroke-width="2" stroke-dasharray="8 6" opacity="0.85" />
+  <rect x="30" y="102" width="188" height="22" rx="11" fill="#0d2b4e" opacity="0.85" />
+  <text x="124" y="117" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#e1f5fe">ขอบบรรยากาศ (อวกาศ)</text>
+
+  <!-- Section Headers -->
+  <rect x="36" y="16" width="380" height="32" rx="8" fill="#ffffff" opacity="0.14" />
+  <text x="226" y="37" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#ffecb3">ส่วนที่ 1: รังสีคลื่นสั้นจากดวงอาทิตย์ (100%)</text>
+
+  <rect x="492" y="16" width="432" height="32" rx="8" fill="#ffffff" opacity="0.14" />
+  <text x="708" y="37" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#ffccbc">ส่วนที่ 2: การแผ่รังสีคลื่นยาวของโลก (รวม 71%)</text>
+
+  <!-- Sun -->
+  <circle cx="115" cy="74" r="36" fill="url(#sunGrad)" filter="url(#softShadow)" />
+  <text x="115" y="70" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#4e2600">ดวงอาทิตย์</text>
+  <text x="115" y="87" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="14" font-weight="800" fill="#4e2600">100%</text>
+
+  <!-- Earth Surface -->
+  <path d="M 0 465 Q 480 420 960 465 L 960 560 L 0 560 Z" fill="url(#earthGrad)" />
+  <path d="M 0 465 Q 480 420 960 465" fill="none" stroke="#a5d6a7" stroke-width="2.5" opacity="0.7" />
+  <text x="480" y="502" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="18" font-weight="700" fill="#ffffff">พื้นผิวโลก (Earth's Surface)</text>
+
+  <!-- Cloud 1 (Reflection & Absorption) -->
+  <g filter="url(#softShadow)">
+    <path d="M 160 250 C 145 250 135 236 142 222 C 138 205 154 192 172 197 C 182 182 210 183 218 200 C 236 196 250 212 246 227 C 258 234 252 250 236 250 Z" fill="#ffffff" opacity="0.96" />
+    <text x="196" y="229" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#1e3a5f">เมฆและบรรยากาศ</text>
+  </g>
+
+  <!-- GHG Cloud / Layer -->
+  <g filter="url(#softShadow)">
+    <rect x="520" y="210" width="215" height="62" rx="31" fill="#1b3a5c" stroke="#81d4fa" stroke-width="2" opacity="0.9" />
+    <text x="627" y="236" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#e1f5fe">แก๊สเรือนกระจก (GHG) และเมฆ</text>
+    <text x="627" y="256" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="12" fill="#b3e5fc">ดูดกลืนรังสีอินฟราเรดและแผ่กลับ</text>
+  </g>
+
+  <!-- SHORTWAVE INCOMING (100%) - Proportional width 36 -->
+  <g>
+    <!-- Main 100% Trunk -->
+    <path d="M 135 110 L 185 182" stroke="#ffd54f" stroke-width="34" stroke-linecap="butt" opacity="0.92" />
+    <!-- Reflected 29% (Atmosphere/Clouds ~23% + Surface ~6% combined into 29% out) -->
+    <!-- Branch: Atmosphere & Cloud Reflection -->
+    <path d="M 192 190 L 245 78" stroke="#ffe082" stroke-width="14" marker-end="url(#arrowGold)" />
+    <!-- Branch: Surface Reflection -->
+    <path d="M 332 442 L 315 80" stroke="#ffe082" stroke-width="7" marker-end="url(#arrowGold)" />
+    <!-- Label box for 29% reflection -->
+    <rect x="215" y="54" width="150" height="44" rx="8" fill="#0d2b4e" stroke="#ffd54f" stroke-width="1.5" />
+    <text x="290" y="73" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#ffd54f">สะท้อนกลับ 29%</text>
+    <text x="290" y="90" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="11" fill="#fff8e1">บรรยากาศ เมฆ และพื้นผิว</text>
+
+    <!-- Branch: Absorbed by Atmosphere & Clouds (23%) -->
+    <path d="M 195 190 Q 250 218 282 222" fill="none" stroke="#ffb300" stroke-width="11" marker-end="url(#arrowGold)" />
+    <rect x="285" y="200" width="136" height="44" rx="8" fill="#ffffff" opacity="0.94" filter="url(#softShadow)" />
+    <text x="353" y="219" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#b26a00">ดูดกลืน 23%</text>
+    <text x="353" y="236" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="11" fill="#455a64">โดยบรรยากาศและเมฆ</text>
+
+    <!-- Branch: Absorbed by Earth's Surface (48%) -->
+    <path d="M 192 195 L 252 435" stroke="#ffb300" stroke-width="20" marker-end="url(#arrowGold)" />
+    <rect x="172" y="328" width="150" height="46" rx="8" fill="#ffffff" opacity="0.95" filter="url(#softShadow)" />
+    <text x="247" y="348" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#b26a00">ดูดกลืน 48%</text>
+    <text x="247" y="366" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="11.5" fill="#263238">โดยพื้นผิวโลก (รวมรับ 71%)</text>
+  </g>
+
+  <!-- LONGWAVE OUTGOING (Total 71% = 59% Atmosphere + 12% Direct) -->
+  <g>
+    <!-- 1. Convection & Latent Heat (Surface -> Atmosphere) -->
+    <path d="M 480 432 C 470 385 495 340 532 285" fill="none" stroke="#ff7043" stroke-width="9" stroke-dasharray="7 4" marker-end="url(#arrowRed)" />
+    <rect x="385" y="315" width="144" height="58" rx="8" fill="#fff3e0" stroke="#ff7043" stroke-width="1.5" filter="url(#softShadow)" />
+    <text x="457" y="334" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#bf360c">การพาความร้อน (อากาศยกตัว)</text>
+    <text x="457" y="351" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#bf360c">และการเปลี่ยนสถานะของน้ำ</text>
+    <text x="457" y="366" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="10.5" fill="#5d4037">(เกิดเมฆและถ่ายโอนความร้อน)</text>
+
+    <!-- 2. Upward Longwave Radiation from Surface absorbed by GHG -->
+    <path d="M 600 434 L 600 284" stroke="#e64a19" stroke-width="18" marker-end="url(#arrowRed)" />
+    <rect x="536" y="352" width="128" height="38" rx="7" fill="#ffffff" opacity="0.95" filter="url(#softShadow)" />
+    <text x="600" y="369" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#c62828">แผ่รังสีอินฟราเรด</text>
+    <text x="600" y="384" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="11" fill="#4e342e">ถูกดูดกลืนโดย GHG</text>
+
+    <!-- 3. Back Radiation (GHG -> Surface) -->
+    <path d="M 695 278 L 695 426" stroke="#ff5252" stroke-width="15" marker-end="url(#arrowRed)" />
+    <rect x="655" y="324" width="142" height="44" rx="8" fill="#ffebee" stroke="#ef5350" stroke-width="1.5" filter="url(#softShadow)" />
+    <text x="726" y="343" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="12.5" font-weight="700" fill="#b71c1c">แผ่รังสีกลับสู่ผิวโลก</text>
+    <text x="726" y="360" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="11" fill="#880e4f">ทำให้อากาศอบอุ่นในกลางคืน</text>
+
+    <!-- 4. Outgoing from Atmosphere & Clouds to Space (59%) -->
+    <path d="M 627 208 L 627 80" stroke="#e53935" stroke-width="24" marker-end="url(#arrowRed)" />
+    <rect x="540" y="54" width="176" height="44" rx="8" fill="#0d2b4e" stroke="#ff8a65" stroke-width="1.5" />
+    <text x="628" y="73" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#ffab91">บรรยากาศแผ่รังสี 59%</text>
+    <text x="628" y="90" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="11" fill="#fbe9e7">ปลดปล่อยจากบรรยากาศและเมฆ</text>
+
+    <!-- 5. Direct Window Radiation from Surface to Space (12%) -->
+    <path d="M 852 440 L 852 80" stroke="#ff7043" stroke-width="8" marker-end="url(#arrowRed)" />
+    <rect x="765" y="54" width="166" height="44" rx="8" fill="#0d2b4e" stroke="#ff8a65" stroke-width="1.5" />
+    <text x="848" y="73" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#ffab91">แผ่รังสีโดยตรง 12%</text>
+    <text x="848" y="90" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="11" fill="#fbe9e7">จากพื้นผิวสู่อวกาศโดยตรง</text>
+  </g>
+
+  <!-- Legend / Summary Equation Bar -->
+  <rect x="24" y="514" width="912" height="36" rx="8" fill="#0b1d3a" opacity="0.9" />
+  <g font-family="Sarabun, Tahoma, sans-serif" font-size="13" fill="#ffffff">
+    <circle cx="54" cy="532" r="7" fill="#ffca28" />
+    <text x="68" y="537" font-weight="700" fill="#ffecb3">รังสีคลื่นสั้น (100%)</text>
+    <circle cx="222" cy="532" r="7" fill="#ef5350" />
+    <text x="236" y="537" font-weight="700" fill="#ffccbc">รังสีคลื่นยาว / อินฟราเรด (59% + 12% = 71%)</text>
+    <text x="916" y="537" text-anchor="end" font-weight="700" fill="#a5d6a7">สมดุลพลังงานสุทธิ: รับเข้า 100% = สะท้อน 29% + แผ่รังสีคลื่นยาว 71%</text>
+  </g>
+</svg>

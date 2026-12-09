@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="100%" height="auto" role="img" aria-labelledby="mc-title mc-desc">
+  <title id="mc-title">วัฏจักรมิลานโควิช (Milankovitch Cycles)</title>
+  <desc id="mc-desc">แสดงองค์ประกอบทั้ง 3 ของวัฏจักรมิลานโควิช ได้แก่ ความรีของวงโคจรโลก (Eccentricity) คาบ ~100,000 ปี มุมเอียงของแกนหมุนโลก (Obliquity) 22.1-24.5 องศา คาบ ~41,000 ปี และการหมุนควงของแกนหมุนโลก (Precession) คาบ ~26,000 ปี</desc>
+  <defs>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="55%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </radialGradient>
+    <radialGradient id="earthSphere" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="65%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </radialGradient>
+    <marker id="blueArrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#0284c7" />
+    </marker>
+    <marker id="purpleArrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#7c3aed" />
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="400" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <text x="480" y="34" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="18" font-weight="700" fill="#0f172a">วัฏจักรมิลานโควิช (Milankovitch Cycles): การเปลี่ยนแปลงลักษณะวงโคจรและแกนหมุนของโลก</text>
+
+  <!-- Card 1: Eccentricity -->
+  <g transform="translate(24, 56)">
+    <rect x="0" y="0" width="290" height="320" rx="12" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.5" />
+    <rect x="0" y="0" width="290" height="44" rx="12" fill="#eff6ff" />
+    <text x="145" y="27" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">1. ความรีของวงโคจร (Eccentricity)</text>
+
+    <!-- Circular Orbit (low e) -->
+    <ellipse cx="145" cy="148" rx="95" ry="90" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 5" />
+    <!-- Elliptical Orbit (high e) -->
+    <ellipse cx="162" cy="148" rx="112" ry="68" fill="none" stroke="#2563eb" stroke-width="2.5" />
+
+    <!-- Sun at Focus -->
+    <circle cx="118" cy="148" r="20" fill="url(#sunGlow)" />
+    <text x="118" y="152" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="10" font-weight="700" fill="#451a03">ดวงอาทิตย์</text>
+
+    <!-- Earth at Aphelion and Perihelion -->
+    <circle cx="274" cy="148" r="10" fill="url(#earthSphere)" />
+    <path d="M 274 138 L 274 114" stroke="#0284c7" stroke-width="2" marker-end="url(#blueArrow)" />
+    <text x="274" y="106" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="11" font-weight="700" fill="#0369a1">v⃗</text>
+
+    <!-- Legend & Explanation -->
+    <text x="22" y="255" font-family="Sarabun, Tahoma, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b">คาบเวลา: ~100,000 ปี</text>
+    <text x="22" y="276" font-family="Sarabun, Tahoma, sans-serif" font-size="12" fill="#475569">• วงโคจรเปลี่ยนจากเกือบกลม (เส้นประ)</text>
+    <text x="22" y="295" font-family="Sarabun, Tahoma, sans-serif" font-size="12" fill="#475569">  เป็นวงรีมากขึ้น ส่งผลต่อระยะห่างจากดวงอาทิตย์</text>
+  </g>
+
+  <!-- Card 2: Obliquity -->
+  <g transform="translate(335, 56)">
+    <rect x="0" y="0" width="290" height="320" rx="12" fill="#ffffff" stroke="#fde68a" stroke-width="1.5" />
+    <rect x="0" y="0" width="290" height="44" rx="12" fill="#fffbeb" />
+    <text x="145" y="27" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#b45309">2. มุมเอียงของแกนโลก (Obliquity)</text>
+
+    <!-- Orbital Plane -->
+    <line x1="40" y1="158" x2="250" y2="158" stroke="#cbd5e1" stroke-width="2" />
+    <!-- Vertical reference line -->
+    <line x1="145" y1="72" x2="145" y2="232" stroke="#64748b" stroke-width="1.8" stroke-dasharray="4 4" />
+
+    <!-- Tilted Earth -->
+    <circle cx="145" cy="158" r="40" fill="url(#earthSphere)" opacity="0.92" />
+    <!-- Equator -->
+    <ellipse cx="145" cy="158" rx="40" ry="10" transform="rotate(23.5 145 158)" fill="none" stroke="#fef08a" stroke-width="1.8" stroke-dasharray="3 2" />
+
+    <!-- Axis at 22.1 deg and 24.5 deg -->
+    <line x1="108" y1="226" x2="182" y2="90" stroke="#dc2626" stroke-width="2.5" />
+    <line x1="114" y1="222" x2="176" y2="94" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="3 2" />
+    <!-- Angle Arc -->
+    <path d="M 145 104 A 54 54 0 0 1 167 110" fill="none" stroke="#b45309" stroke-width="2.5" />
+    <text x="198" y="88" font-family="Sarabun, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#b45309">22.1° – 24.5°</text>
+
+    <text x="22" y="255" font-family="Sarabun, Tahoma, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b">คาบเวลา: ~41,000 ปี (ปัจจุบัน 23.5°)</text>
+    <text x="22" y="276" font-family="Sarabun, Tahoma, sans-serif" font-size="12" fill="#475569">• มุมเอียงลดลง → ฤดูหนาวอุ่นขึ้น ฤดูร้อนเย็นลง</text>
+    <text x="22" y="295" font-family="Sarabun, Tahoma, sans-serif" font-size="12" fill="#475569">  ความแตกต่างของฤดูในละติจูดสูงลดลง</text>
+  </g>
+
+  <!-- Card 3: Precession -->
+  <g transform="translate(646, 56)">
+    <rect x="0" y="0" width="290" height="320" rx="12" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.5" />
+    <rect x="0" y="0" width="290" height="44" rx="12" fill="#f5f3ff" />
+    <text x="145" y="27" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#6d28d9">3. การหมุนควงของแกน (Precession)</text>
+
+    <!-- Precession Cone -->
+    <ellipse cx="145" cy="92" rx="46" ry="13" fill="#ede9fe" stroke="#7c3aed" stroke-width="2" />
+    <path d="M 185 88 C 194 93 185 99 170 102" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#purpleArrow)" />
+    <line x1="99" y1="92" x2="145" y2="165" stroke="#a78bfa" stroke-width="1.4" stroke-dasharray="4 3" />
+    <line x1="191" y1="92" x2="145" y2="165" stroke="#a78bfa" stroke-width="1.4" stroke-dasharray="4 3" />
+
+    <!-- Earth -->
+    <circle cx="145" cy="165" r="36" fill="url(#earthSphere)" />
+    <!-- Tilted Axis -->
+    <line x1="120" y1="220" x2="176" y2="95" stroke="#6d28d9" stroke-width="2.8" />
+    <!-- Spin ellipse -->
+    <path d="M 122 142 C 138 148 158 148 170 140" fill="none" stroke="#fde047" stroke-width="2" marker-end="url(#purpleArrow)" />
+
+    <text x="202" y="92" font-family="Sarabun, Tahoma, sans-serif" font-size="11.5" font-weight="700" fill="#6d28d9">แกนควงเป็นรูปกรวย</text>
+    <text x="22" y="255" font-family="Sarabun, Tahoma, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b">คาบเวลา: ~26,000 ปี</text>
+    <text x="22" y="276" font-family="Sarabun, Tahoma, sans-serif" font-size="12" fill="#475569">• แกนหมุนโลกส่ายคล้ายลูกข่าง</text>
+    <text x="22" y="295" font-family="Sarabun, Tahoma, sans-serif" font-size="12" fill="#475569">• เปลี่ยนช่วงเวลาที่ซีกโลกเข้าใกล้ดวงอาทิตย์</text>
+  </g>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="100%" height="auto" role="img" aria-labelledby="cia-title cia-desc">
+  <title id="cia-title">ผลกระทบจากการเปลี่ยนแปลงภูมิอากาศและแผนการรับมือ (รูป 9.8 - 9.10)</title>
+  <desc id="cia-desc">สรุปหลักฐานการลดลงของน้ำแข็งอาร์กติก การเพิ่มขึ้นของระดับน้ำทะเล 3.4 มม./ปี ข้อตกลงปารีส และแผนแม่บทรองรับการเปลี่ยนแปลงสภาพภูมิอากาศของประเทศไทย พ.ศ. 2558-2593 (ลดแก๊สเรือนกระจก 8 ด้าน และการปรับตัว 6 ด้าน)</desc>
+  <rect x="0" y="0" width="960" height="470" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <text x="480" y="34" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="18" font-weight="700" fill="#0f172a">ผลกระทบระดับโลก ข้อตกลงปารีส และแผนแม่บทรองรับการเปลี่ยนแปลงสภาพภูมิอากาศของไทย</text>
+
+  <!-- Left Column: Evidence & Impacts (Figs 9.8 & 9.9) -->
+  <g transform="translate(24, 54)">
+    <rect x="0" y="0" width="446" height="392" rx="12" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5" />
+    <rect x="0" y="0" width="446" height="42" rx="12" fill="#e0f2fe" />
+    <text x="223" y="27" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#0369a1">หลักฐานการเปลี่ยนแปลงระบบโลก (NSIDC &amp; NASA)</text>
+
+    <!-- Arctic Sea Ice Bar Comparison (Fig 9.8) -->
+    <text x="22" y="70" font-family="Sarabun, Tahoma, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">1. พื้นที่น้ำแข็งปกคลุมมหาสมุทรอาร์กติก (เดือนกันยายน)</text>
+    <text x="22" y="96" font-family="Sarabun, Tahoma, sans-serif" font-size="12" fill="#334155">14 ก.ย. พ.ศ. 2527 (&gt; 7 ล้าน km²)</text>
+    <rect x="22" y="104" width="380" height="22" rx="6" fill="#0284c7" />
+    <text x="392" y="120" text-anchor="end" font-family="Sarabun, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#ffffff">&gt; 7.00 ล้าน km²</text>
+
+    <text x="22" y="146" font-family="Sarabun, Tahoma, sans-serif" font-size="12" fill="#334155">13 ก.ย. พ.ศ. 2555 (ลดลงเหลือ 3.41 ล้าน km²)</text>
+    <rect x="22" y="154" width="380" height="22" rx="6" fill="#e2e8f0" />
+    <rect x="22" y="154" width="185" height="22" rx="6" fill="#38bdf8" />
+    <text x="215" y="170" font-family="Sarabun, Tahoma, sans-serif" font-size="12" font-weight="700" fill="#0369a1">3.41 ล้าน km² (ลดลงกว่าครึ่ง)</text>
+
+    <!-- Sea Level Rise Sparkline (Fig 9.9) -->
+    <text x="22" y="206" font-family="Sarabun, Tahoma, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">2. การเพิ่มขึ้นของระดับน้ำทะเลเฉลี่ย (พ.ศ. 2557 – 2560)</text>
+    <rect x="22" y="218" width="402" height="92" rx="8" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1" />
+    <polyline points="40,292 75,286 110,290 145,274 180,278 215,260 250,264 285,250 320,248 355,238 395,230" fill="none" stroke="#0284c7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="395" cy="230" r="4.5" fill="#dc2626" />
+    <rect x="255" y="266" width="156" height="32" rx="6" fill="#ffffff" stroke="#7dd3fc" stroke-width="1" />
+    <text x="333" y="287" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#0369a1">↑ 3.4 มิลลิเมตร/ปี</text>
+
+    <!-- Paris Agreement Box -->
+    <rect x="22" y="324" width="402" height="54" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.2" />
+    <text x="36" y="344" font-family="Sarabun, Tahoma, sans-serif" font-size="13" font-weight="700" fill="#065f46">ข้อตกลงปารีส (Paris Agreement — 12 ธ.ค. พ.ศ. 2558)</text>
+    <text x="36" y="365" font-family="Sarabun, Tahoma, sans-serif" font-size="12" fill="#047857">จำกัดการเพิ่มอุณหภูมิเฉลี่ยโลกไม่ให้เกิน 2 °C จากยุคปฏิวัติอุตสาหกรรม</text>
+  </g>
+
+  <!-- Right Column: Thailand Master Plan 2558-2593 (Mitigation 8 + Adaptation 6) -->
+  <g transform="translate(490, 54)">
+    <rect x="0" y="0" width="446" height="392" rx="12" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.5" />
+    <rect x="0" y="0" width="446" height="42" rx="12" fill="#dcfce7" />
+    <text x="223" y="27" text-anchor="middle" font-family="Sarabun, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#166534">แผนแม่บทรองรับการเปลี่ยนแปลงสภาพภูมิอากาศ (พ.ศ. 2558–2593)</text>
+
+    <!-- Mitigation 8 Sectors -->
+    <text x="20" y="68" font-family="Sarabun, Tahoma, sans-serif" font-size="13.5" font-weight="700" fill="#14532d">ก. ลดการปล่อยแก๊สเรือนกระจก (Mitigation) ร้อยละ 20–25 ภายใน พ.ศ. 2573</text>
+    <g transform="translate(20, 80)" font-family="Sarabun, Tahoma, sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">
+      <rect x="0" y="0" width="96" height="30" rx="6" fill="#f0fdf4" stroke="#86efac" /><text x="48" y="19" text-anchor="middle">1. การผลิตไฟฟ้า</text>
+      <rect x="104" y="0" width="96" height="30" rx="6" fill="#f0fdf4" stroke="#86efac" /><text x="152" y="19" text-anchor="middle">2. คมนาคมขนส่ง</text>
+      <rect x="208" y="0" width="96" height="30" rx="6" fill="#f0fdf4" stroke="#86efac" /><text x="256" y="19" text-anchor="middle">3. อาคาร</text>
+      <rect x="312" y="0" width="94" height="30" rx="6" fill="#f0fdf4" stroke="#86efac" /><text x="359" y="19" text-anchor="middle">4. อุตสาหกรรม</text>
+
+      <rect x="0" y="38" width="96" height="30" rx="6" fill="#f0fdf4" stroke="#86efac" /><text x="48" y="57" text-anchor="middle">5. ภาคของเสีย</text>
+      <rect x="104" y="38" width="96" height="30" rx="6" fill="#f0fdf4" stroke="#86efac" /><text x="152" y="57" text-anchor="middle">6. ภาคการเกษตร</text>
+      <rect x="208" y="38" width="96" height="30" rx="6" fill="#f0fdf4" stroke="#86efac" /><text x="256" y="57" text-anchor="middle">7. ภาคป่าไม้</text>
+      <rect x="312" y="38" width="94" height="30" rx="6" fill="#f0fdf4" stroke="#86efac" /><text x="359" y="57" text-anchor="middle">8. การจัดการเมือง</text>
+    </g>
+
+    <!-- Adaptation 6 Sectors (Fig 9.10) -->
+    <text x="20" y="176" font-family="Sarabun, Tahoma, sans-serif" font-size="13.5" font-weight="700" fill="#1e3a8a">ข. การปรับตัวต่อผลกระทบ (Adaptation) 6 ด้านหลัก (รูป 9.10)</text>
+    <g transform="translate(20, 188)" font-family="Sarabun, Tahoma, sans-serif">
+      <rect x="0" y="0" width="198" height="54" rx="8" fill="#eff6ff" stroke="#93c5fd" />
+      <text x="12" y="21" font-size="12" font-weight="700" fill="#1d4ed8">1. การจัดการน้ำ อุทกภัย และภัยแล้ง</text>
+      <text x="12" y="40" font-size="11" fill="#475569">จัดการน้ำบูรณาการ ลดเสี่ยงภัยธรรมชาติ</text>
+
+      <rect x="208" y="0" width="198" height="54" rx="8" fill="#fefce8" stroke="#fde047" />
+      <text x="220" y="21" font-size="12" font-weight="700" fill="#a16207">2. การท่องเที่ยว</text>
+      <text x="220" y="40" font-size="11" fill="#475569">ส่งเสริมท่องเที่ยวเชิงนิเวศและยั่งยืน</text>
+
+      <rect x="0" y="64" width="198" height="54" rx="8" fill="#f0fdf4" stroke="#86efac" />
+      <text x="12" y="85" font-size="12" font-weight="700" fill="#15803d">3. เกษตรและความมั่นคงทางอาหาร</text>
+      <text x="12" y="104" font-size="11" fill="#475569">ปรับตัวและรักษาความมั่นคงทางอาหาร</text>
+
+      <rect x="208" y="64" width="198" height="54" rx="8" fill="#fff7ed" stroke="#fdba74" />
+      <text x="220" y="85" font-size="12" font-weight="700" fill="#c2410c">4. การตั้งถิ่นฐานและความมั่นคงมนุษย์</text>
+      <text x="220" y="104" font-size="11" fill="#475569">ลดเสี่ยงภัยธรรมชาติ สร้างชุมชนปรับตัว</text>
+
+      <rect x="0" y="128" width="198" height="54" rx="8" fill="#fef2f2" stroke="#fca5a5" />
+      <text x="12" y="149" font-size="12" font-weight="700" fill="#b91c1c">5. สาธารณสุข</text>
+      <text x="12" y="168" font-size="11" fill="#475569">เฝ้าระวัง ป้องกันโรค และเข้าถึงบริการ</text>
+
+      <rect x="208" y="128" width="198" height="54" rx="8" fill="#ecfeff" stroke="#67e8f9" />
+      <text x="220" y="149" font-size="12" font-weight="700" fill="#0e7490">6. การจัดการทรัพยากรธรรมชาติ</text>
+      <text x="220" y="168" font-size="11" fill="#475569">สงวนฟื้นฟูระบบนิเวศ ใช้อย่างยั่งยืน</text>
+    </g>
+  </g>
+</svg>
