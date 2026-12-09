@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520">
+  <defs>
+    <style>
+      .title { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 18px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 14px; font-weight: 700; fill: #0369a1; }
+      .label { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 12.5px; fill: #1e293b; }
+      .label-bold { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 12.5px; font-weight: 700; fill: #0f172a; }
+      .small { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 11px; fill: #475569; }
+      .badge-text { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 11.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <linearGradient id="earthGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="55%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="rayArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#ea580c"/>
+    </marker>
+    <marker id="orbitArrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="520" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="480" y="34" text-anchor="middle" class="title">สัณฐานโลก มุมตกกระทบของรังสีดวงอาทิตย์ และตำแหน่งในวงโคจรรอบดวงอาทิตย์</text>
+
+  <!-- Left Panel: Curvature & Angle of Incidence -->
+  <rect x="20" y="52" width="445" height="446" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="242" y="78" text-anchor="middle" class="subtitle">1. ความโค้งของโลกกับความเข้มรังสีต่อหน่วยพื้นที่</text>
+
+  <!-- Sun rays source bar on right of left panel -->
+  <rect x="348" y="102" width="104" height="320" rx="8" fill="#fef3c7" opacity="0.6"/>
+  <text x="400" y="122" text-anchor="middle" class="label-bold" fill="#b45309">รังสีดวงอาทิตย์</text>
+  <text x="400" y="138" text-anchor="middle" class="small">(ลำแสงขนาน)</text>
+
+  <!-- Earth sphere -->
+  <circle cx="155" cy="272" r="118" fill="url(#earthGrad)" stroke="#0369a1" stroke-width="2"/>
+  <!-- Land accents -->
+  <path d="M 110 210 C 130 198, 165 205, 175 230 C 185 255, 160 280, 145 305 C 130 330, 108 310, 100 280 C 92 250, 95 222, 110 210 Z" fill="#22c55e" opacity="0.55"/>
+  <path d="M 190 245 C 215 240, 235 258, 228 292 C 222 320, 198 332, 185 312 C 175 292, 178 255, 190 245 Z" fill="#16a34a" opacity="0.55"/>
+
+  <!-- Latitude lines & poles -->
+  <line x1="155" y1="138" x2="155" y2="408" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="155" y="132" text-anchor="middle" class="label-bold">ขั้วโลกเหนือ (90°N)</text>
+  <text x="155" y="424" text-anchor="middle" class="label-bold">ขั้วโลกใต้ (90°S)</text>
+
+  <!-- Equator 0 deg -->
+  <line x1="37" y1="272" x2="273" y2="272" stroke="#f8fafc" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="58" y="266" class="badge-text">0°</text>
+
+  <!-- 60 deg N line -->
+  <line x1="96" y1="170" x2="214" y2="170" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="108" y="164" class="badge-text">60°N</text>
+
+  <!-- 30 deg N line -->
+  <line x1="53" y1="213" x2="257" y2="213" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="68" y="207" class="badge-text">30°N</text>
+
+  <!-- Ray bundle at 60°N (oblique: y=158 to y=182, hits sphere at R=118) -->
+  <polygon points="348,158 205,158 224,182 348,182" fill="#f97316" opacity="0.28"/>
+  <line x1="348" y1="158" x2="208" y2="158" stroke="#ea580c" stroke-width="2" marker-end="url(#rayArrow)"/>
+  <line x1="348" y1="170" x2="217" y2="170" stroke="#ea580c" stroke-width="2" marker-end="url(#rayArrow)"/>
+  <line x1="348" y1="182" x2="226" y2="182" stroke="#ea580c" stroke-width="2" marker-end="url(#rayArrow)"/>
+  <!-- Tangent line at 60°N -->
+  <line x1="176" y1="138" x2="252" y2="205" stroke="#dc2626" stroke-width="2"/>
+  <text x="275" y="148" class="label-bold" fill="#b91c1c">มุมตกกระทบเฉียง (θ = 30°)</text>
+  <text x="275" y="198" class="small">พื้นที่รับแสงกว้าง A = 2A₀ → ความเข้มต่ำ</text>
+
+  <!-- Ray bundle at Equator 0° (perpendicular: y=260 to y=284) -->
+  <polygon points="348,260 272,260 272,284 348,284" fill="#f97316" opacity="0.4"/>
+  <line x1="348" y1="260" x2="277" y2="260" stroke="#ea580c" stroke-width="2.2" marker-end="url(#rayArrow)"/>
+  <line x1="348" y1="272" x2="278" y2="272" stroke="#ea580c" stroke-width="2.2" marker-end="url(#rayArrow)"/>
+  <line x1="348" y1="284" x2="277" y2="284" stroke="#ea580c" stroke-width="2.2" marker-end="url(#rayArrow)"/>
+  <!-- Tangent line at Equator -->
+  <line x1="273" y1="242" x2="273" y2="302" stroke="#dc2626" stroke-width="2"/>
+  <rect x="263" y="262" width="10" height="10" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="284" y="250" class="label-bold" fill="#b91c1c">ตกกระทบตั้งฉาก (θ = 90°)</text>
+  <text x="284" y="302" class="small">พื้นที่รับแสงแคบ A = A₀ → ความเข้มสูงสุด</text>
+
+  <!-- Ray bundle at 30°S (y=320 to y=344) -->
+  <line x1="348" y1="332" x2="260" y2="332" stroke="#ea580c" stroke-width="2" marker-end="url(#rayArrow)"/>
+  <text x="284" y="352" class="small">ละติจูดกลาง (θ ประมาณ 60°)</text>
+
+  <!-- Bottom note left panel -->
+  <rect x="34" y="440" width="417" height="44" rx="8" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="242" y="459" text-anchor="middle" class="label-bold" fill="#0369a1">สรุปความสัมพันธ์: ความเข้มรังสี I = I₀ sin θ</text>
+  <text x="242" y="476" text-anchor="middle" class="small">ยิ่งละติจูดสูง มุมตกกระทบ θ ยิ่งน้อย พื้นที่รับแสงยิ่งแผ่กว้าง ความเข้มรังสีต่อหน่วยพื้นที่ยิ่งลดลง</text>
+
+  <!-- Right Panel: 4 Orbital Positions & 23.5° Tilt -->
+  <rect x="480" y="52" width="460" height="446" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="710" y="78" text-anchor="middle" class="subtitle">2. แกนโลกเอียง 23.5° และตำแหน่งตั้งฉากในรอบ 1 ปี (รูป 8.3)</text>
+
+  <!-- Orbit ellipse -->
+  <ellipse cx="710" cy="260" rx="168" ry="118" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6,4"/>
+  <!-- Orbit direction arrows (counter-clockwise) -->
+  <path d="M 605 164 A 168 118 0 0 0 562 205" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#orbitArrow)"/>
+  <path d="M 815 356 A 168 118 0 0 0 858 315" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#orbitArrow)"/>
+
+  <!-- Sun in center -->
+  <circle cx="710" cy="260" r="38" fill="url(#sunGlow)"/>
+  <circle cx="710" cy="260" r="24" fill="#f59e0b" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="710" y="264" text-anchor="middle" class="label-bold" fill="#7c2d12">ดวงอาทิตย์</text>
+
+  <!-- Position 1: Left (21 มิถุนายน) - Axis tilted toward upper-right (to Sun!) -->
+  <g transform="translate(542, 260)">
+    <circle cx="0" cy="0" r="28" fill="#0284c7" stroke="#0f172a" stroke-width="1.2"/>
+    <!-- Night half on left -->
+    <path d="M 0 -28 A 28 28 0 0 0 0 28 Z" fill="#1e293b" opacity="0.55"/>
+    <!-- Tilted axis 23.5° clockwise from vertical (top tilted right toward Sun) -->
+    <line x1="-14" y1="32" x2="14" y2="-32" stroke="#dc2626" stroke-width="2"/>
+    <!-- Equator perpendicular to axis -->
+    <line x1="-25" y1="-11" x2="25" y2="11" stroke="#fef08a" stroke-width="1.5" stroke-dasharray="3,2"/>
+    <!-- Subsolar point at 23.5 N -->
+    <circle cx="28" cy="0" r="3.5" fill="#fde047" stroke="#b45309" stroke-width="1"/>
+  </g>
+  <rect x="488" y="302" width="118" height="58" rx="6" fill="#ffffff" stroke="#fca5a5"/>
+  <text x="547" y="319" text-anchor="middle" class="label-bold" fill="#b91c1c">ตำแหน่ง 1 (21 มิ.ย.)</text>
+  <text x="547" y="335" text-anchor="middle" class="small">ตั้งฉากที่ 23.5° เหนือ</text>
+  <text x="547" y="350" text-anchor="middle" class="small">ซีกโลกเหนือเป็นฤดูร้อน</text>
+
+  <!-- Position 2: Bottom (22 กันยายน) - Axis tilted upper-right -->
+  <g transform="translate(710, 378)">
+    <circle cx="0" cy="0" r="28" fill="#0284c7" stroke="#0f172a" stroke-width="1.2"/>
+    <path d="M -28 0 A 28 28 0 0 0 28 0 Z" fill="#1e293b" opacity="0.55"/>
+    <line x1="-14" y1="32" x2="14" y2="-32" stroke="#dc2626" stroke-width="2"/>
+    <line x1="-25" y1="-11" x2="25" y2="11" stroke="#fef08a" stroke-width="1.5" stroke-dasharray="3,2"/>
+    <circle cx="0" cy="-28" r="3.5" fill="#fde047" stroke="#b45309" stroke-width="1"/>
+  </g>
+  <rect x="642" y="416" width="136" height="46" rx="6" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="710" y="434" text-anchor="middle" class="label-bold" fill="#0369a1">ตำแหน่ง 2 (22 ก.ย.)</text>
+  <text x="710" y="451" text-anchor="middle" class="small">ตั้งฉากที่เส้นศูนย์สูตร (0°)</text>
+
+  <!-- Position 3: Right (21 ธันวาคม) - Axis tilted upper-right (away from Sun on left) -->
+  <g transform="translate(878, 260)">
+    <circle cx="0" cy="0" r="28" fill="#0284c7" stroke="#0f172a" stroke-width="1.2"/>
+    <path d="M 0 -28 A 28 28 0 0 1 0 28 Z" fill="#1e293b" opacity="0.55"/>
+    <line x1="-14" y1="32" x2="14" y2="-32" stroke="#dc2626" stroke-width="2"/>
+    <line x1="-25" y1="-11" x2="25" y2="11" stroke="#fef08a" stroke-width="1.5" stroke-dasharray="3,2"/>
+    <circle cx="-28" cy="0" r="3.5" fill="#fde047" stroke="#b45309" stroke-width="1"/>
+  </g>
+  <rect x="814" y="302" width="118" height="58" rx="6" fill="#ffffff" stroke="#fca5a5"/>
+  <text x="873" y="319" text-anchor="middle" class="label-bold" fill="#b91c1c">ตำแหน่ง 3 (21 ธ.ค.)</text>
+  <text x="873" y="335" text-anchor="middle" class="small">ตั้งฉากที่ 23.5° ใต้</text>
+  <text x="873" y="350" text-anchor="middle" class="small">ซีกโลกเหนือเป็นฤดูหนาว</text>
+
+  <!-- Position 4: Top (21 มีนาคม) -->
+  <g transform="translate(710, 142)">
+    <circle cx="0" cy="0" r="28" fill="#0284c7" stroke="#0f172a" stroke-width="1.2"/>
+    <path d="M -28 0 A 28 28 0 0 1 28 0 Z" fill="#1e293b" opacity="0.55"/>
+    <line x1="-14" y1="32" x2="14" y2="-32" stroke="#dc2626" stroke-width="2"/>
+    <line x1="-25" y1="-11" x2="25" y2="11" stroke="#fef08a" stroke-width="1.5" stroke-dasharray="3,2"/>
+    <circle cx="0" cy="28" r="3.5" fill="#fde047" stroke="#b45309" stroke-width="1"/>
+  </g>
+  <rect x="642" y="88" width="136" height="44" rx="6" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="710" y="105" text-anchor="middle" class="label-bold" fill="#0369a1">ตำแหน่ง 4 (21 มี.ค.)</text>
+  <text x="710" y="122" text-anchor="middle" class="small">ตั้งฉากที่เส้นศูนย์สูตร (0°)</text>
+
+  <text x="710" y="484" text-anchor="middle" class="small">แกนโลกเอียง 23.5° กับแนวตั้งฉากของระนาบโคจร ทำให้บริเวณที่รับแสงตั้งฉากเลื่อนไปมาระหว่าง 23.5°N ถึง 23.5°S</text>
+</svg>

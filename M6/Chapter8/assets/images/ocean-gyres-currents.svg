@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <style>
+      .title { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 18px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 13.5px; font-weight: 700; fill: #0369a1; }
+      .label { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 11.5px; fill: #1e293b; }
+      .label-bold { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
+      .small { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 10.5px; fill: #334155; }
+    </style>
+    <marker id="warmArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+    <marker id="coldArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="neutralArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="540" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="480" y="32" text-anchor="middle" class="title">รูปแบบการหมุนเวียนของน้ำผิวหน้ามหาสมุทร (Ocean Gyres) และอิทธิพลต่อชายฝั่ง (รูป 8.20–8.21)</text>
+
+  <!-- World Ocean Background -->
+  <rect x="24" y="48" width="912" height="332" rx="12" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+
+  <!-- Equator & Latitude lines -->
+  <line x1="24" y1="214" x2="936" y2="214" stroke="#64748b" stroke-width="1" stroke-dasharray="5,4"/>
+  <text x="32" y="210" class="small">0° เส้นศูนย์สูตร</text>
+  <line x1="24" y1="138" x2="936" y2="138" stroke="#94a3b8" stroke-width="0.8" stroke-dasharray="3,4"/>
+  <text x="32" y="134" class="small">30°N</text>
+  <line x1="24" y1="290" x2="936" y2="290" stroke="#94a3b8" stroke-width="0.8" stroke-dasharray="3,4"/>
+  <text x="32" y="286" class="small">30°S</text>
+
+  <!-- Stylized Continents -->
+  <!-- Asia (left) -->
+  <path d="M 24 62 L 155 62 L 175 110 L 145 155 L 118 190 L 75 182 L 45 205 L 24 195 Z" fill="#86efac" stroke="#16a34a"/>
+  <text x="90" y="128" text-anchor="middle" class="label-bold" fill="#14532d">ทวีปเอเชีย</text>
+  <!-- Australia -->
+  <path d="M 110 268 L 190 264 L 205 310 L 165 330 L 112 316 Z" fill="#86efac" stroke="#16a34a"/>
+  <text x="156" y="302" text-anchor="middle" class="small" fill="#14532d">ออสเตรเลีย</text>
+  <!-- North America -->
+  <path d="M 390 62 L 545 62 L 560 112 L 502 162 L 458 198 L 415 170 L 385 112 Z" fill="#86efac" stroke="#16a34a"/>
+  <text x="470" y="122" text-anchor="middle" class="label-bold" fill="#14532d">อเมริกาเหนือ</text>
+  <!-- South America -->
+  <path d="M 472 214 L 555 232 L 568 275 L 520 342 L 495 344 L 472 260 Z" fill="#86efac" stroke="#16a34a"/>
+  <text x="515" y="278" text-anchor="middle" class="label-bold" fill="#14532d">อเมริกาใต้</text>
+  <!-- Europe & Africa (right) -->
+  <path d="M 730 62 L 885 62 L 875 130 L 760 142 L 732 108 Z" fill="#86efac" stroke="#16a34a"/>
+  <text x="808" y="102" text-anchor="middle" class="label-bold" fill="#14532d">ยุโรป</text>
+  <path d="M 718 160 L 850 162 L 882 212 L 835 312 L 788 318 L 762 246 L 718 205 Z" fill="#86efac" stroke="#16a34a"/>
+  <text x="802" y="236" text-anchor="middle" class="label-bold" fill="#14532d">ทวีปแอฟริกา</text>
+  <!-- Antarctica -->
+  <rect x="24" y="356" width="912" height="24" rx="0" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="480" y="372" text-anchor="middle" class="small">ทวีปแอนตาร์กติกา</text>
+
+  <!-- Ocean Labels -->
+  <text x="295" y="182" text-anchor="middle" class="subtitle" opacity="0.7">มหาสมุทรแปซิฟิก</text>
+  <text x="635" y="182" text-anchor="middle" class="subtitle" opacity="0.7">มหาสมุทรแอตแลนติก</text>
+  <text x="905" y="278" text-anchor="middle" class="small" opacity="0.8">อินเดีย</text>
+
+  <!-- NORTH PACIFIC GYRE (Clockwise) -->
+  <path d="M 380 198 L 175 198" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#neutralArrow)"/>
+  <path d="M 162 188 Q 165 138 196 112" fill="none" stroke="#dc2626" stroke-width="3" marker-end="url(#warmArrow)"/>
+  <text x="218" y="152" class="small" fill="#b91c1c">กุโรชิโอ (อุ่น)</text>
+  <!-- Cold Oyashio -->
+  <path d="M 218 74 Q 204 95 196 108" fill="none" stroke="#1d4ed8" stroke-width="2.8" marker-end="url(#coldArrow)"/>
+  <text x="234" y="84" class="small" fill="#1d4ed8">โอยาชิโอ (เย็น)</text>
+  <path d="M 212 108 L 372 108" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#neutralArrow)"/>
+  <path d="M 385 118 Q 395 156 385 190" fill="none" stroke="#1d4ed8" stroke-width="3" marker-end="url(#coldArrow)"/>
+  <text x="378" y="158" text-anchor="end" class="small" fill="#1d4ed8">แคลิฟอร์เนีย (เย็น)</text>
+
+  <!-- SOUTH PACIFIC GYRE (Counter-Clockwise) -->
+  <path d="M 448 228 L 210 228" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#neutralArrow)"/>
+  <path d="M 205 240 Q 212 288 232 322" fill="none" stroke="#dc2626" stroke-width="3" marker-end="url(#warmArrow)"/>
+  <text x="224" y="294" class="small" fill="#b91c1c">ออสเตรเลียตะวันออก</text>
+  <path d="M 244 334 L 448 334" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#neutralArrow)"/>
+  <path d="M 462 326 Q 465 278 456 238" fill="none" stroke="#1d4ed8" stroke-width="3" marker-end="url(#coldArrow)"/>
+  <text x="452" y="286" text-anchor="end" class="small" fill="#1d4ed8">กระแสน้ำเย็นเปรู</text>
+
+  <!-- NORTH ATLANTIC GYRE (Clockwise) -->
+  <path d="M 702 198 L 535 198" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#neutralArrow)"/>
+  <path d="M 526 184 Q 542 135 590 112" fill="none" stroke="#dc2626" stroke-width="3" marker-end="url(#warmArrow)"/>
+  <text x="582" y="150" class="small" fill="#b91c1c">กัลฟ์สตรีม (อุ่น)</text>
+  <path d="M 605 106 L 702 106" fill="none" stroke="#dc2626" stroke-width="2.5" marker-end="url(#warmArrow)"/>
+  <path d="M 712 118 Q 716 158 708 190" fill="none" stroke="#1d4ed8" stroke-width="3" marker-end="url(#coldArrow)"/>
+  <text x="702" y="156" text-anchor="end" class="small" fill="#1d4ed8">คะแนรี (เย็น)</text>
+  <!-- Labrador -->
+  <path d="M 578 72 Q 572 95 572 112" fill="none" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#coldArrow)"/>
+  <text x="586" y="84" class="small" fill="#1d4ed8">ลาบราดอร์ (เย็น)</text>
+
+  <!-- SOUTH ATLANTIC GYRE (Counter-Clockwise) -->
+  <path d="M 732 228 L 580 228" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#neutralArrow)"/>
+  <path d="M 572 240 Q 572 288 588 322" fill="none" stroke="#dc2626" stroke-width="3" marker-end="url(#warmArrow)"/>
+  <text x="584" y="290" class="small" fill="#b91c1c">บราซิล (อุ่น)</text>
+  <path d="M 596 334 L 732 334" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#neutralArrow)"/>
+  <path d="M 744 326 Q 748 278 740 238" fill="none" stroke="#1d4ed8" stroke-width="3" marker-end="url(#coldArrow)"/>
+  <text x="734" y="286" text-anchor="end" class="small" fill="#1d4ed8">เบงเกวลา (เย็น)</text>
+
+  <!-- Agulhas Warm Current on E Africa -->
+  <path d="M 885 235 Q 872 285 846 318" fill="none" stroke="#dc2626" stroke-width="3" marker-end="url(#warmArrow)"/>
+  <text x="862" y="308" class="small" fill="#b91c1c">อะกะลัส (อุ่น)</text>
+
+  <!-- Antarctic Circumpolar Current -->
+  <path d="M 80 348 L 880 348" fill="none" stroke="#0f172a" stroke-width="2" stroke-dasharray="6,3" marker-end="url(#neutralArrow)"/>
+  <text x="480" y="344" text-anchor="middle" class="small">กระแสน้ำรอบทวีปแอนตาร์กติกา (ไหลไปทางตะวันออกตามลมตะวันตก)</text>
+
+  <!-- Legend -->
+  <rect x="24" y="392" width="446" height="132" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="44" y="416" class="subtitle">หลักการหมุนเวียนและสัญลักษณ์</text>
+  <line x1="44" y1="438" x2="94" y2="438" stroke="#dc2626" stroke-width="3.5" marker-end="url(#warmArrow)"/>
+  <text x="106" y="442" class="label"><tspan font-weight="700">กระแสน้ำอุ่น:</tspan> ไหลจากละติจูดต่ำไปละติจูดสูง (อากาศอุ่น ระเหยมาก ฝนชุก)</text>
+  <line x1="44" y1="466" x2="94" y2="466" stroke="#1d4ed8" stroke-width="3.5" marker-end="url(#coldArrow)"/>
+  <text x="106" y="470" class="label"><tspan font-weight="700">กระแสน้ำเย็น:</tspan> ไหลจากละติจูดสูงไปละติจูดต่ำ (อากาศเย็น ระเหยน้อย แห้งแล้ง)</text>
+  <text x="44" y="496" class="small">• ซีกโลกเหนือ: วงจรกระแสน้ำวนหมุน <tspan font-weight="700">ตามเข็มนาฬิกา</tspan> | ซีกโลกใต้: หมุน <tspan font-weight="700">ทวนเข็มนาฬิกา</tspan></text>
+  <text x="44" y="512" class="small">• คูริลแบงค์ (กุโรชิโอ + โอยาชิโอ บรรจบกัน): แพลงก์ตอนและสัตว์น้ำชุกชุม แต่มีหมอกหนา</text>
+
+  <!-- Case Study Southern Africa (Fig 8.21) -->
+  <rect x="486" y="392" width="450" height="132" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="711" y="416" text-anchor="middle" class="subtitle">กรณีศึกษา: ทวีปแอฟริกาตอนใต้ที่ละติจูด 30°S (กิจกรรม 8.3)</text>
+  <rect x="502" y="428" width="202" height="82" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="603" y="448" text-anchor="middle" class="label-bold" fill="#1d4ed8">ชายฝั่งตะวันตก: Port Nolloth</text>
+  <text x="603" y="466" text-anchor="middle" class="small">กระแสน้ำเย็นเบงเกวลาไหลผ่าน</text>
+  <text x="603" y="482" text-anchor="middle" class="small">อุณหภูมิ 9–22°C ฝนน้อย (&lt;20 มม./เดือน)</text>
+  <text x="603" y="498" text-anchor="middle" class="label-bold" fill="#b45309">→ สภาพแห้งแล้ง/ทะเลทราย</text>
+
+  <rect x="718" y="428" width="202" height="82" rx="8" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="819" y="448" text-anchor="middle" class="label-bold" fill="#15803d">ชายฝั่งตะวันออก: Mtunzini</text>
+  <text x="819" y="466" text-anchor="middle" class="small">กระแสน้ำอุ่นอะกะลัสไหลผ่าน</text>
+  <text x="819" y="482" text-anchor="middle" class="small">อุณหภูมิ 11–32°C ฝนชุก (40–120+ มม.)</text>
+  <text x="819" y="498" text-anchor="middle" class="label-bold" fill="#15803d">→ สภาพชุ่มชื้น/ป่าไม้</text>
+</svg>

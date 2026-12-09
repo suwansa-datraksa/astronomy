@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520">
+  <defs>
+    <style>
+      .title { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 18px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 14px; font-weight: 700; fill: #0369a1; }
+      .label { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 12.5px; fill: #1e293b; }
+      .label-bold { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 12.5px; font-weight: 700; fill: #0f172a; }
+      .small { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 11px; fill: #475569; }
+      .h-badge { font-family: 'Sarabun', sans-serif; font-size: 20px; font-weight: 800; fill: #2563eb; }
+      .l-badge { font-family: 'Sarabun', sans-serif; font-size: 20px; font-weight: 800; fill: #dc2626; }
+    </style>
+    <marker id="windBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0284c7"/>
+    </marker>
+    <marker id="windRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+    <marker id="pgfArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#94a3b8"/>
+    </marker>
+    <marker id="realWind" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="520" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="480" y="34" text-anchor="middle" class="title">ความกดอากาศ แรงเกรเดียนต์ความกดอากาศ และแรงคอริออลิสต่อทิศทางลม (รูป 8.7 และ 8.11)</text>
+
+  <!-- Panel 1: Pressure Gradient Convection (H to L) -->
+  <rect x="20" y="52" width="445" height="224" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="242" y="76" text-anchor="middle" class="subtitle">1. การหมุนเวียนอากาศระหว่างหย่อมความกดอากาศ H และ L</text>
+
+  <!-- Ground -->
+  <rect x="44" y="216" width="398" height="20" rx="4" fill="#78350f"/>
+  <!-- High pressure side -->
+  <circle cx="115" cy="184" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="115" y="191" text-anchor="middle" class="h-badge">H</text>
+  <text x="115" y="252" text-anchor="middle" class="label-bold" fill="#1d4ed8">อุณหภูมิต่ำ / ความกดอากาศสูง</text>
+  <text x="115" y="267" text-anchor="middle" class="small">อากาศจมตัวลง ท้องฟ้าปลอดโปร่ง</text>
+  <!-- Sinking arrows -->
+  <line x1="100" y1="120" x2="100" y2="156" stroke="#0284c7" stroke-width="2.5" marker-end="url(#windBlue)"/>
+  <line x1="130" y1="120" x2="130" y2="156" stroke="#0284c7" stroke-width="2.5" marker-end="url(#windBlue)"/>
+
+  <!-- Low pressure side -->
+  <circle cx="370" cy="184" r="20" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="370" y="191" text-anchor="middle" class="l-badge">L</text>
+  <text x="370" y="252" text-anchor="middle" class="label-bold" fill="#b91c1c">อุณหภูมิสูง / ความกดอากาศต่ำ</text>
+  <text x="370" y="267" text-anchor="middle" class="small">อากาศยกตัวขึ้น เกิดเมฆมากและฝน</text>
+  <!-- Rising arrows -->
+  <line x1="355" y1="158" x2="355" y2="122" stroke="#dc2626" stroke-width="2.5" marker-end="url(#windRed)"/>
+  <line x1="385" y1="158" x2="385" y2="122" stroke="#dc2626" stroke-width="2.5" marker-end="url(#windRed)"/>
+  <!-- Cloud over L -->
+  <path d="M 332 114 C 322 114, 318 104, 326 98 C 328 86, 345 80, 358 87 C 368 78, 390 81, 394 94 C 406 96, 408 114, 394 114 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+
+  <!-- Surface wind H -> L -->
+  <line x1="145" y1="196" x2="338" y2="196" stroke="#0284c7" stroke-width="3" marker-end="url(#windBlue)"/>
+  <text x="242" y="187" text-anchor="middle" class="label-bold" fill="#0369a1">ลมผิวพื้น (จาก H → L)</text>
+  <!-- Upper return flow -->
+  <line x1="316" y1="102" x2="148" y2="102" stroke="#64748b" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#pgfArrow)"/>
+  <text x="228" y="95" text-anchor="middle" class="small">อากาศระดับบนไหลกลับ</text>
+
+  <!-- Panel 2: Thai Monsoons -->
+  <rect x="20" y="290" width="445" height="210" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="242" y="314" text-anchor="middle" class="subtitle">2. ตัวอย่างมรสุมในประเทศไทยจากความแตกต่างความกดอากาศ</text>
+
+  <!-- NE Monsoon -->
+  <rect x="34" y="328" width="202" height="156" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="135" y="348" text-anchor="middle" class="label-bold" fill="#1d4ed8">มรสุมตะวันออกเฉียงเหนือ</text>
+  <text x="135" y="364" text-anchor="middle" class="small">(พฤศจิกายน – กุมภาพันธ์)</text>
+  <circle cx="196" cy="390" r="14" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="196" y="395" text-anchor="middle" class="label-bold" fill="#1d4ed8">H จีน</text>
+  <circle cx="76" cy="450" r="14" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="76" y="455" text-anchor="middle" class="label-bold" fill="#b91c1c">L ไทย</text>
+  <line x1="176" y1="400" x2="96" y2="442" stroke="#0284c7" stroke-width="2.5" marker-end="url(#windBlue)"/>
+  <text x="148" y="460" text-anchor="middle" class="small">อากาศเย็น แห้ง (ภาคใต้ฝั่งตะวันออกมีฝน)</text>
+
+  <!-- SW Monsoon -->
+  <rect x="250" y="328" width="202" height="156" rx="8" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <text x="351" y="348" text-anchor="middle" class="label-bold" fill="#15803d">มรสุมตะวันตกเฉียงใต้</text>
+  <text x="351" y="364" text-anchor="middle" class="small">(พฤษภาคม – ตุลาคม)</text>
+  <circle cx="292" cy="448" r="16" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="292" y="452" text-anchor="middle" class="small" fill="#1d4ed8">H อินเดีย</text>
+  <circle cx="408" cy="390" r="14" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="408" y="395" text-anchor="middle" class="label-bold" fill="#b91c1c">L ไทย</text>
+  <line x1="312" y1="438" x2="388" y2="400" stroke="#16a34a" stroke-width="2.5" marker-end="url(#realWind)"/>
+  <text x="351" y="476" text-anchor="middle" class="small">นำความชื้นสูงเข้าไทย ทำให้มีเมฆมากและฝนตก</text>
+
+  <!-- Panel 3: Coriolis Deflection on Isobars (Textbook Exercise 4) -->
+  <rect x="480" y="52" width="460" height="448" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="710" y="76" text-anchor="middle" class="subtitle">3. การเบนของทิศทางลมเนื่องจากแรงคอริออลิสบนเส้นความกดอากาศเท่า</text>
+
+  <!-- Northern Hemisphere Isobar -->
+  <rect x="498" y="92" width="424" height="186" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="710" y="114" text-anchor="middle" class="label-bold" fill="#0369a1">ซีกโลกเหนือ (Northern Hemisphere): ลมเบนไปทาง "ขวา" ของทิศเดิม</text>
+  <!-- Isobars 1020 (top) and 1008 (bottom) -->
+  <path d="M 526 144 Q 710 124 894 156" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <text x="710" y="131" text-anchor="middle" class="label-bold" fill="#dc2626">ก: 1020 hPa (ความกดอากาศสูง)</text>
+  <path d="M 526 226 Q 710 206 894 238" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <text x="710" y="246" text-anchor="middle" class="label-bold" fill="#dc2626">ข: 1008 hPa (ความกดอากาศต่ำ)</text>
+
+  <!-- Straight PGF vector (dashed) -->
+  <line x1="600" y1="146" x2="600" y2="212" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#pgfArrow)"/>
+  <text x="560" y="182" text-anchor="middle" class="small">โลกไม่หมุน (Fₚ)</text>
+  <!-- Curved wind deflecting RIGHT (when facing south -> viewer's left!) -->
+  <path d="M 650 144 Q 645 186 616 212" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#realWind)"/>
+  <path d="M 710 144 Q 705 186 676 212" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#realWind)"/>
+  <path d="M 770 146 Q 765 188 736 214" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#realWind)"/>
+  <path d="M 830 152 Q 825 194 796 220" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#realWind)"/>
+  <text x="710" y="266" text-anchor="middle" class="small">เมื่อมองตามทิศลมจาก ก → ข (ลงล่าง) ขวามือของทิศเคลื่อนที่คือฝั่งซ้ายของภาพ → โค้งเบนขวาถูกต้อง</text>
+
+  <!-- Southern Hemisphere Isobar -->
+  <rect x="498" y="294" width="424" height="190" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="710" y="316" text-anchor="middle" class="label-bold" fill="#1d4ed8">ซีกโลกใต้ (Southern Hemisphere): ลมเบนไปทาง "ซ้าย" ของทิศเดิม</text>
+  <!-- Isobars 1006 (top) and 1010 (bottom) -->
+  <path d="M 526 348 Q 710 328 894 360" fill="none" stroke="#ca8a04" stroke-width="3"/>
+  <text x="710" y="335" text-anchor="middle" class="label-bold" fill="#a16207">ค: 1006 hPa (ความกดอากาศต่ำ)</text>
+  <path d="M 526 430 Q 710 410 894 442" fill="none" stroke="#ca8a04" stroke-width="3"/>
+  <text x="710" y="450" text-anchor="middle" class="label-bold" fill="#a16207">ง: 1010 hPa (ความกดอากาศสูง)</text>
+
+  <!-- Straight PGF vector (upward from 1010 to 1006) -->
+  <line x1="600" y1="418" x2="600" y2="352" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#pgfArrow)"/>
+  <text x="560" y="388" text-anchor="middle" class="small">โลกไม่หมุน (Fₚ)</text>
+  <!-- Curved wind deflecting LEFT (when facing north/up -> viewer's left!) -->
+  <path d="M 660 416 Q 655 376 626 350" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#realWind)"/>
+  <path d="M 720 416 Q 715 376 686 350" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#realWind)"/>
+  <path d="M 780 418 Q 775 378 746 352" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#realWind)"/>
+  <path d="M 840 424 Q 835 384 806 358" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#realWind)"/>
+  <text x="710" y="472" text-anchor="middle" class="small">เมื่อมองตามทิศลมจาก ง → ค (ขึ้นบน) ซ้ายมือของทิศเคลื่อนที่คือฝั่งซ้ายของภาพ → โค้งเบนซ้ายถูกต้อง</text>
+</svg>

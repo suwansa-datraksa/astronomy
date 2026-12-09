@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500">
+  <defs>
+    <style>
+      .title { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 18px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 14px; font-weight: 700; fill: #0369a1; }
+      .label { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 12.5px; fill: #1e293b; }
+      .label-bold { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 12.5px; font-weight: 700; fill: #0f172a; }
+      .small { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 11px; fill: #475569; }
+    </style>
+    <marker id="sunRay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#ea580c"/>
+    </marker>
+    <marker id="reflectRay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="500" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="480" y="34" text-anchor="middle" class="title">เมฆ ละอองลอย และอัตราส่วนรังสีสะท้อน (Albedo) ของพื้นผิวโลก (รูป 8.4 และ 8.6)</text>
+
+  <!-- Left Panel: Clouds & Aerosols -->
+  <rect x="20" y="52" width="445" height="426" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="242" y="78" text-anchor="middle" class="subtitle">1. บทบาทของเมฆและละอองลอยในชั้นโทรโพสเฟียร์</text>
+
+  <!-- Sub-box A: Cloudy & Aerosol day -->
+  <rect x="36" y="96" width="200" height="295" rx="10" fill="#e0f2fe" stroke="#93c5fd"/>
+  <text x="136" y="116" text-anchor="middle" class="label-bold">วันที่มีเมฆและละอองลอยมาก</text>
+  <circle cx="80" cy="152" r="20" fill="#f59e0b"/>
+  <!-- Cloud -->
+  <path d="M 75 215 C 65 215, 60 205, 68 197 C 66 186, 80 178, 92 184 C 102 174, 125 178, 128 193 C 142 194, 145 215, 130 215 Z" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="103" y="203" text-anchor="middle" class="small">เมฆ</text>
+  <!-- Aerosols -->
+  <circle cx="165" cy="242" r="4" fill="#64748b"/><circle cx="182" cy="252" r="3" fill="#475569"/>
+  <circle cx="152" cy="260" r="3.5" fill="#64748b"/><circle cx="174" cy="268" r="3" fill="#475569"/>
+  <text x="172" y="230" text-anchor="middle" class="small">ละอองลอย (Aerosol)</text>
+  <!-- Incoming ray -->
+  <line x1="88" y1="168" x2="104" y2="188" stroke="#ea580c" stroke-width="3" marker-end="url(#sunRay)"/>
+  <!-- Reflected ray -->
+  <line x1="112" y1="184" x2="152" y2="144" stroke="#0284c7" stroke-width="2.5" marker-end="url(#reflectRay)"/>
+  <text x="166" y="152" class="small" fill="#0369a1">สะท้อนกลับ</text>
+  <!-- Scattered rays -->
+  <line x1="165" y1="242" x2="122" y2="274" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#reflectRay)"/>
+  <line x1="165" y1="242" x2="205" y2="274" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#reflectRay)"/>
+  <text x="166" y="294" text-anchor="middle" class="small" fill="#0369a1">กระเจิง + ดูดกลืน</text>
+  <!-- Weak ray reaching ground -->
+  <line x1="100" y1="216" x2="100" y2="335" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#sunRay)"/>
+  <rect x="36" y="340" width="200" height="51" rx="0" fill="#86efac"/>
+  <text x="136" y="362" text-anchor="middle" class="label-bold" fill="#14532d">ความเข้มรังสีถึงพื้นผิวน้อย</text>
+  <text x="136" y="378" text-anchor="middle" class="small" fill="#166534">อุณหภูมิผิวโลกต่ำกว่า</text>
+
+  <!-- Sub-box B: Clear day -->
+  <rect x="249" y="96" width="200" height="295" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="349" y="116" text-anchor="middle" class="label-bold">วันที่ท้องฟ้าปลอดโปร่ง</text>
+  <circle cx="349" cy="152" r="22" fill="#f59e0b"/>
+  <!-- Strong rays reaching ground -->
+  <line x1="335" y1="176" x2="305" y2="335" stroke="#ea580c" stroke-width="2.5" marker-end="url(#sunRay)"/>
+  <line x1="349" y1="178" x2="349" y2="335" stroke="#ea580c" stroke-width="3" marker-end="url(#sunRay)"/>
+  <line x1="363" y1="176" x2="393" y2="335" stroke="#ea580c" stroke-width="2.5" marker-end="url(#sunRay)"/>
+  <rect x="249" y="340" width="200" height="51" rx="0" fill="#4ade80"/>
+  <text x="349" y="362" text-anchor="middle" class="label-bold" fill="#14532d">ความเข้มรังสีถึงพื้นผิวมาก</text>
+  <text x="349" y="378" text-anchor="middle" class="small" fill="#166534">รังสีทะลุผ่านลงมาได้มาก</text>
+
+  <rect x="36" y="406" width="413" height="56" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="242" y="427" text-anchor="middle" class="label-bold">ตัวอย่างละอองลอย (Aerosols) ในธรรมชาติและจากมนุษย์</text>
+  <text x="242" y="446" text-anchor="middle" class="small">ฝุ่นละออง เกลือทะเล เขม่าจากการเผาไหม้ และละอองประเภทซัลเฟต</text>
+
+  <!-- Right Panel: Albedo Bar Chart (Fig 8.6) -->
+  <rect x="480" y="52" width="460" height="426" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="710" y="78" text-anchor="middle" class="subtitle">2. อัตราส่วนรังสีสะท้อน (Albedo, α) ของพื้นผิวต่าง ๆ (รูป 8.6)</text>
+
+  <!-- Formula box -->
+  <rect x="500" y="94" width="420" height="46" rx="8" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="710" y="114" text-anchor="middle" class="label-bold" fill="#0369a1">α = ความเข้มรังสีที่สะท้อนออกจากพื้นผิว / ความเข้มรังสีที่ตกกระทบทั้งหมด</text>
+  <text x="710" y="131" text-anchor="middle" class="small">α มาก → สะท้อนมาก ดูดกลืนความร้อนน้อย | α น้อย → สะท้อนน้อย ดูดกลืนความร้อนมาก</text>
+
+  <!-- Chart Axes & Gridlines -->
+  <!-- X range: 0.0 at x=595 to 1.0 at x=905 (width = 310px, so 0.1 = 31px) -->
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="595" y1="160" x2="595" y2="395" stroke="#475569" stroke-width="1.5"/>
+    <line x1="626" y1="160" x2="626" y2="395"/>
+    <line x1="657" y1="160" x2="657" y2="395"/>
+    <line x1="688" y1="160" x2="688" y2="395"/>
+    <line x1="719" y1="160" x2="719" y2="395"/>
+    <line x1="750" y1="160" x2="750" y2="395"/>
+    <line x1="781" y1="160" x2="781" y2="395"/>
+    <line x1="812" y1="160" x2="812" y2="395"/>
+    <line x1="843" y1="160" x2="843" y2="395"/>
+    <line x1="874" y1="160" x2="874" y2="395"/>
+    <line x1="905" y1="160" x2="905" y2="395"/>
+  </g>
+  <!-- X axis labels -->
+  <text x="595" y="412" text-anchor="middle" class="small">0</text>
+  <text x="626" y="412" text-anchor="middle" class="small">0.1</text>
+  <text x="657" y="412" text-anchor="middle" class="small">0.2</text>
+  <text x="688" y="412" text-anchor="middle" class="small">0.3</text>
+  <text x="719" y="412" text-anchor="middle" class="small">0.4</text>
+  <text x="750" y="412" text-anchor="middle" class="small">0.5</text>
+  <text x="781" y="412" text-anchor="middle" class="small">0.6</text>
+  <text x="812" y="412" text-anchor="middle" class="small">0.7</text>
+  <text x="843" y="412" text-anchor="middle" class="small">0.8</text>
+  <text x="874" y="412" text-anchor="middle" class="small">0.9</text>
+  <text x="905" y="412" text-anchor="middle" class="small">1.0</text>
+
+  <!-- Bars matching Fig 8.6 -->
+  <!-- 1. หิมะ (0.75 - 0.90) -> x = 595 + 0.75*310 = 827.5 to 595 + 0.90*310 = 874 -->
+  <text x="585" y="185" text-anchor="end" class="label-bold">หิมะ (Snow)</text>
+  <rect x="827.5" y="168" width="46.5" height="24" rx="4" fill="#bae6fd" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="851" y="184" text-anchor="middle" class="small" fill="#0c4a6e">0.75–0.90</text>
+
+  <!-- 2. คอนกรีตแห้ง (~0.55) -> x = 595 + 0.55*310 = 765.5 -->
+  <text x="585" y="224" text-anchor="end" class="label-bold">คอนกรีตแห้ง</text>
+  <rect x="762" y="207" width="8" height="24" rx="2" fill="#64748b"/>
+  <text x="778" y="223" class="small">≈ 0.55</text>
+
+  <!-- 3. ทราย (0.15 - 0.45) -> x = 595 + 0.15*310 = 641.5 to 595 + 0.45*310 = 734.5 -->
+  <text x="585" y="263" text-anchor="end" class="label-bold">ทราย (Sand)</text>
+  <rect x="641.5" y="246" width="93" height="24" rx="4" fill="#fde047" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="688" y="262" text-anchor="middle" class="small" fill="#713f12">0.15–0.45</text>
+
+  <!-- 4. สนามหญ้า (0.10 - 0.30) -> x = 626 to 688 -->
+  <text x="585" y="302" text-anchor="end" class="label-bold">สนามหญ้า</text>
+  <rect x="626" y="285" width="62" height="24" rx="4" fill="#4ade80" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="657" y="301" text-anchor="middle" class="small" fill="#14532d">0.10–0.30</text>
+
+  <!-- 5. น้ำ* (~0.10) -> x = 623 to 628 -->
+  <text x="585" y="341" text-anchor="end" class="label-bold">น้ำ* (Water)</text>
+  <rect x="622" y="324" width="8" height="24" rx="2" fill="#0284c7"/>
+  <text x="638" y="340" class="small">≈ 0.10 (เฉลี่ยรายวัน)</text>
+
+  <!-- 6. ดินดำ (0.05 - 0.12) -> x = 610.5 to 632.2 -->
+  <text x="585" y="380" text-anchor="end" class="label-bold">ดินดำ (Dark Soil)</text>
+  <rect x="610.5" y="363" width="22" height="24" rx="3" fill="#451a03"/>
+  <text x="640" y="379" class="small">0.05–0.12</text>
+
+  <text x="710" y="446" text-anchor="middle" class="small">* หมายเหตุ: หากหิมะที่ขั้วโลกหลอมเหลวเหลือพื้นดินหรือน้ำ อัตราส่วนรังสีสะท้อน (α) จะลดลงมาก</text>
+  <text x="710" y="462" text-anchor="middle" class="small">ทำให้พื้นผิวโลกดูดกลืนรังสีดวงอาทิตย์มากขึ้น ส่งผลให้อุณหภูมิบริเวณขั้วโลกเพิ่มสูงขึ้น</text>
+</svg>

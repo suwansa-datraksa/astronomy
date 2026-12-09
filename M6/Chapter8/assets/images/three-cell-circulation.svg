@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <style>
+      .title { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 18px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 14px; font-weight: 700; fill: #0369a1; }
+      .label { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 12px; fill: #1e293b; }
+      .label-bold { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 12.5px; font-weight: 700; fill: #0f172a; }
+      .small { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 11px; fill: #475569; }
+      .white-bold { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 12px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <linearGradient id="tempBand" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="22%" stop-color="#38bdf8"/>
+      <stop offset="35%" stop-color="#fbbf24"/>
+      <stop offset="50%" stop-color="#ef4444"/>
+      <stop offset="65%" stop-color="#fbbf24"/>
+      <stop offset="78%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <marker id="arrowWhite" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#ffffff"/>
+    </marker>
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="540" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="480" y="34" text-anchor="middle" class="title">แบบจำลองการหมุนเวียนอากาศตามเขตละติจูด 3 วงจร (รูป 8.12 และ 8.13)</text>
+
+  <!-- Left: Global Sphere 3-Cell Model -->
+  <rect x="20" y="52" width="465" height="468" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="252" y="76" text-anchor="middle" class="subtitle">1. ลมประจำเขตละติจูดและแนวความกดอากาศบนโลก</text>
+
+  <!-- Earth circle center (235, 290), radius 165 -->
+  <circle cx="235" cy="290" r="165" fill="url(#tempBand)" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Latitude boundaries inside circle -->
+  <!-- 60N at y=290 - 165*sin(60)=147; 30N at y=290 - 165*sin(30)=207.5; 0 at y=290; 30S at y=372.5; 60S at y=433 -->
+  <line x1="152" y1="147" x2="318" y2="147" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="92" y1="208" x2="378" y2="208" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="70" y1="290" x2="400" y2="290" stroke="#7f1d1d" stroke-width="2" stroke-dasharray="6,3"/>
+  <line x1="92" y1="372" x2="378" y2="372" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="152" y1="433" x2="318" y2="433" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+  <!-- Latitude Labels on Left -->
+  <text x="235" y="114" text-anchor="middle" class="label-bold">90°N (ขั้วโลกเหนือ: H)</text>
+  <text x="138" y="144" text-anchor="end" class="label-bold">60°N (L)</text>
+  <text x="80" y="205" text-anchor="end" class="label-bold">30°N (H)</text>
+  <text x="58" y="294" text-anchor="end" class="label-bold">0° (ITCZ: L)</text>
+  <text x="80" y="376" text-anchor="end" class="label-bold">30°S (H)</text>
+  <text x="138" y="438" text-anchor="end" class="label-bold">60°S (L)</text>
+  <text x="235" y="476" text-anchor="middle" class="label-bold">90°S (ขั้วโลกใต้: H)</text>
+
+  <!-- Wind arrows in Northern Hemisphere (Deflected RIGHT of N/S pressure direction) -->
+  <!-- Polar Easterlies (60N-90N): blows from N to S, deflect right -> SW -->
+  <path d="M 215 126 Q 208 138 192 142" fill="none" stroke="#ffffff" stroke-width="2.5" marker-end="url(#arrowWhite)"/>
+  <path d="M 272 126 Q 265 138 249 142" fill="none" stroke="#ffffff" stroke-width="2.5" marker-end="url(#arrowWhite)"/>
+  <text x="235" y="138" text-anchor="middle" class="white-bold">ลมตะวันออก</text>
+
+  <!-- Westerlies (30N-60N): blows from S to N, deflect right -> NE -->
+  <path d="M 150 198 Q 160 176 184 162" fill="none" stroke="#ffffff" stroke-width="2.5" marker-end="url(#arrowWhite)"/>
+  <path d="M 225 198 Q 235 176 259 162" fill="none" stroke="#ffffff" stroke-width="2.5" marker-end="url(#arrowWhite)"/>
+  <path d="M 300 198 Q 310 176 334 162" fill="none" stroke="#ffffff" stroke-width="2.5" marker-end="url(#arrowWhite)"/>
+  <text x="235" y="182" text-anchor="middle" class="white-bold">ลมตะวันตก (Westerlies)</text>
+
+  <!-- NE Trade Winds (0-30N): blows from N to S, deflect right -> SW -->
+  <path d="M 162 222 Q 152 252 128 274" fill="none" stroke="#ffffff" stroke-width="2.8" marker-end="url(#arrowWhite)"/>
+  <path d="M 245 222 Q 235 252 211 274" fill="none" stroke="#ffffff" stroke-width="2.8" marker-end="url(#arrowWhite)"/>
+  <path d="M 328 222 Q 318 252 294 274" fill="none" stroke="#ffffff" stroke-width="2.8" marker-end="url(#arrowWhite)"/>
+  <text x="235" y="248" text-anchor="middle" class="white-bold">ลมค้า (Trade Winds)</text>
+
+  <!-- ITCZ Label -->
+  <rect x="148" y="280" width="174" height="20" rx="10" fill="#7f1d1d" opacity="0.88"/>
+  <text x="235" y="294" text-anchor="middle" class="white-bold">ร่องความกดอากาศต่ำ (ITCZ)</text>
+
+  <!-- Southern Hemisphere Wind arrows (Deflected LEFT of N/S direction) -->
+  <!-- SE Trade Winds (0-30S): blows from S to N, deflect left -> NW -->
+  <path d="M 162 360 Q 152 330 128 308" fill="none" stroke="#ffffff" stroke-width="2.8" marker-end="url(#arrowWhite)"/>
+  <path d="M 245 360 Q 235 330 211 308" fill="none" stroke="#ffffff" stroke-width="2.8" marker-end="url(#arrowWhite)"/>
+  <path d="M 328 360 Q 318 330 294 308" fill="none" stroke="#ffffff" stroke-width="2.8" marker-end="url(#arrowWhite)"/>
+  <text x="235" y="340" text-anchor="middle" class="white-bold">ลมค้า (Trade Winds)</text>
+
+  <!-- SH Westerlies (30S-60S): blows from N to S, deflect left -> SE -->
+  <path d="M 150 384 Q 160 406 184 422" fill="none" stroke="#ffffff" stroke-width="2.5" marker-end="url(#arrowWhite)"/>
+  <path d="M 225 384 Q 235 406 259 422" fill="none" stroke="#ffffff" stroke-width="2.5" marker-end="url(#arrowWhite)"/>
+  <path d="M 300 384 Q 310 406 334 422" fill="none" stroke="#ffffff" stroke-width="2.5" marker-end="url(#arrowWhite)"/>
+  <text x="235" y="406" text-anchor="middle" class="white-bold">ลมตะวันตก (Westerlies)</text>
+
+  <!-- SH Polar Easterlies (60S-90S): blows from S to N, deflect left -> NW -->
+  <path d="M 235 452 Q 225 442 210 438" fill="none" stroke="#ffffff" stroke-width="2.5" marker-end="url(#arrowWhite)"/>
+  <text x="268" y="450" class="white-bold">ลมตะวันออก</text>
+
+  <!-- Right Panel: Cross Section 0° to 90°N -->
+  <rect x="500" y="52" width="440" height="468" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="720" y="76" text-anchor="middle" class="subtitle">2. ภาคตัดขวางการหมุนเวียนอากาศ (ซีกโลกเหนือ 0°–90°N)</text>
+
+  <!-- Sky Box -->
+  <rect x="520" y="100" width="400" height="270" rx="10" fill="#e0f2fe" stroke="#93c5fd"/>
+  <!-- Tropopause Curve (higher at equator, lower at pole) -->
+  <path d="M 520 135 Q 720 145 920 198" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <text x="720" y="130" text-anchor="middle" class="label-bold" fill="#dc2626">ชั้นโทรโพพอส (Tropopause)</text>
+
+  <!-- Ground bar -->
+  <rect x="520" y="346" width="400" height="24" fill="#16a34a"/>
+  <!-- Latitude ticks: 0° at x=540, 30°N at x=660, 60°N at x=780, 90°N at x=900 -->
+  <text x="540" y="388" text-anchor="middle" class="label-bold">0° (ศูนย์สูตร)</text>
+  <text x="660" y="388" text-anchor="middle" class="label-bold">30°N</text>
+  <text x="780" y="388" text-anchor="middle" class="label-bold">60°N</text>
+  <text x="900" y="388" text-anchor="middle" class="label-bold">90°N (ขั้วโลก)</text>
+
+  <!-- Hadley Cell Loop (540 to 660): rise at 540, sink at 660 -->
+  <path d="M 552 330 L 552 162 Q 552 152 570 152 L 642 154 Q 652 154 652 172 L 652 330" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arrowDark)"/>
+  <line x1="646" y1="336" x2="562" y2="336" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arrowDark)"/>
+  <text x="602" y="242" text-anchor="middle" class="label-bold" fill="#b91c1c">แฮดลีย์เซลล์</text>
+  <text x="602" y="258" text-anchor="middle" class="small">(Hadley Cell)</text>
+
+  <!-- Ferrel Cell Loop (660 to 780): sink at 660, rise at 780 -->
+  <path d="M 672 176 L 672 332 L 768 332 L 768 184" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arrowDark)"/>
+  <line x1="760" y1="172" x2="682" y2="168" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arrowDark)"/>
+  <text x="720" y="242" text-anchor="middle" class="label-bold" fill="#0369a1">เฟอร์เรลเซลล์</text>
+  <text x="720" y="258" text-anchor="middle" class="small">(Ferrel Cell)</text>
+
+  <!-- Polar Cell Loop (780 to 900): rise at 780, sink at 900 -->
+  <path d="M 792 330 L 792 192 L 888 210 L 888 330" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arrowDark)"/>
+  <line x1="882" y1="336" x2="804" y2="336" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arrowDark)"/>
+  <text x="844" y="264" text-anchor="middle" class="label-bold" fill="#1d4ed8">โพลาร์เซลล์</text>
+  <text x="844" y="280" text-anchor="middle" class="small">(Polar Cell)</text>
+
+  <!-- Rain Clouds at 0° and 60°N -->
+  <path d="M 526 220 C 520 205, 535 190, 550 194 C 558 182, 578 188, 576 205 C 584 212, 574 224, 560 224 Z" fill="#ffffff" stroke="#64748b"/>
+  <path d="M 758 232 C 752 218, 766 206, 778 210 C 786 200, 804 205, 802 220 C 808 228, 798 236, 785 236 Z" fill="#ffffff" stroke="#64748b"/>
+
+  <!-- Climate Zones Summary Table -->
+  <rect x="520" y="402" width="400" height="104" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="720" y="422" text-anchor="middle" class="label-bold">สรุปรอยต่อเขตละติจูดและภูมิอากาศสำคัญ</text>
+  <text x="532" y="444" class="small">• เส้นศูนย์สูตร (0° - ITCZ): อากาศยกตัว → เมฆคิวมูโลนิมบัส ฝนชุกร้อนชื้นตลอดปี</text>
+  <text x="532" y="462" class="small">• ละติจูด 30° N/S: อากาศจมตัว → แนวความกดอากาศสูง แห้งแล้งจนถึงทะเลทราย</text>
+  <text x="532" y="480" class="small">• ละติจูด 60° N/S: อากาศอุ่นปะทะอากาศเย็นแล้วยกตัว → อบอุ่นและชื้นตลอดปี</text>
+  <text x="532" y="498" class="small">• ขั้วโลก 90° N/S: อากาศจมตัว → แห้งแล้ง หนาวจัด มีพืดน้ำแข็ง (Ice Sheet) ปกคลุม</text>
+</svg>

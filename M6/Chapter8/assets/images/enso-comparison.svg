@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <defs>
+    <style>
+      .title { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 18px; font-weight: 700; fill: #0f172a; }
+      .panel-title { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .label { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 12px; fill: #1e293b; }
+      .label-bold { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
+      .small { font-family: 'Sarabun', 'Prompt', 'Noto Sans Thai', sans-serif; font-size: 11px; fill: #334155; }
+    </style>
+    <marker id="tradeWind" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0f172a"/>
+    </marker>
+    <marker id="upwellArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="warmFlow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="560" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="480" y="32" text-anchor="middle" class="title">เปรียบเทียบกลไกมหาสมุทรแปซิฟิก: สภาวะปกติ เอลนีโญ และลานีญา (รูป 8.22–8.24)</text>
+
+  <!-- 1. NORMAL CONDITIONS -->
+  <rect x="24" y="48" width="912" height="156" rx="12" fill="#f0f9ff" stroke="#7dd3fc"/>
+  <text x="40" y="70" class="panel-title" fill="#0369a1">1. สภาวะปกติ (Normal Conditions)</text>
+  <!-- Deep Ocean -->
+  <rect x="110" y="114" width="740" height="76" fill="#bfdbfe"/>
+  <!-- Warm pool on West (left) sloping thermocline -->
+  <path d="M 110 114 L 850 114 L 850 124 Q 550 132 380 158 L 110 162 Z" fill="#f87171" opacity="0.85"/>
+  <!-- Continents West & East -->
+  <path d="M 40 94 L 112 106 L 112 190 L 40 190 Z" fill="#86efac" stroke="#16a34a"/>
+  <text x="76" y="138" text-anchor="middle" class="label-bold">เอเชีย / ไทย</text>
+  <text x="76" y="154" text-anchor="middle" class="small">อินโดนีเซีย</text>
+  <path d="M 848 104 L 920 94 L 920 190 L 848 190 Z" fill="#86efac" stroke="#16a34a"/>
+  <text x="884" y="138" text-anchor="middle" class="label-bold">อเมริกาใต้</text>
+  <text x="884" y="154" text-anchor="middle" class="small">เปรู / เอกวาดอร์</text>
+  <!-- Trade winds -->
+  <line x1="760" y1="92" x2="290" y2="92" stroke="#0f172a" stroke-width="3" marker-end="url(#tradeWind)"/>
+  <text x="525" y="84" text-anchor="middle" class="label-bold">ลมค้าพัดจากตะวันออก → ตะวันตกสม่ำเสมอ</text>
+  <!-- Rain cloud on West -->
+  <path d="M 155 102 C 145 102, 142 90, 152 84 C 156 72, 178 72, 184 82 C 196 76, 214 82, 212 94 C 222 98, 214 106, 200 106 Z" fill="#94a3b8" stroke="#475569"/>
+  <text x="182" y="128" text-anchor="middle" class="small" fill="#7f1d1d" font-weight="700">น้ำอุ่นสะสม → ฝนตกปกติ</text>
+  <!-- Upwelling on East -->
+  <path d="M 800 182 Q 805 148 815 126" fill="none" stroke="#1d4ed8" stroke-width="3" marker-end="url(#upwellArrow)"/>
+  <text x="705" y="172" text-anchor="middle" class="small" fill="#1e3a8a" font-weight="700">น้ำชั้นล่างเย็นมีสารอาหารสูงยกตัวขึ้น (น้ำผุด) → ปลาชุกชุม</text>
+
+  <!-- 2. EL NINO -->
+  <rect x="24" y="218" width="912" height="156" rx="12" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="40" y="240" class="panel-title" fill="#c2410c">2. ปรากฏการณ์เอลนีโญ (El Niño) — พ.ศ. 2540–2541 รุนแรงในไทย</text>
+  <rect x="110" y="284" width="740" height="76" fill="#bfdbfe"/>
+  <!-- Warm water shifts to Central & East -->
+  <path d="M 110 284 L 850 284 L 850 326 L 110 310 Z" fill="#ef4444" opacity="0.85"/>
+  <!-- Continents -->
+  <path d="M 40 264 L 112 276 L 112 360 L 40 360 Z" fill="#fde68a" stroke="#ca8a04"/>
+  <text x="76" y="308" text-anchor="middle" class="label-bold">เอเชีย / ไทย</text>
+  <text x="76" y="324" text-anchor="middle" class="small" fill="#b45309">แล้ง / ร้อน</text>
+  <path d="M 848 274 L 920 264 L 920 360 L 848 360 Z" fill="#86efac" stroke="#16a34a"/>
+  <text x="884" y="308" text-anchor="middle" class="label-bold">อเมริกาใต้</text>
+  <text x="884" y="324" text-anchor="middle" class="small" fill="#1d4ed8">ฝนหนัก / ท่วม</text>
+  <!-- Weak Trade Winds -->
+  <line x1="650" y1="262" x2="540" y2="262" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#tradeWind)"/>
+  <text x="480" y="254" text-anchor="middle" class="label-bold" fill="#c2410c">ลมค้าอ่อนกำลังกว่าปกติ (น้ำอุ่นแผ่กลับสู่ตอนกลางและตะวันออก)</text>
+  <!-- Rain cloud shifted to East/Central -->
+  <path d="M 705 272 C 695 272, 692 260, 702 254 C 706 242, 728 242, 734 252 C 746 246, 764 252, 762 264 C 772 268, 764 276, 750 276 Z" fill="#64748b" stroke="#334155"/>
+  <text x="240" y="302" text-anchor="middle" class="small" fill="#7f1d1d" font-weight="700">น้ำผิวน้ำฝั่งตะวันตกเย็นลง → ฝนน้อย แห้งแล้ง</text>
+  <text x="720" y="302" text-anchor="middle" class="small" fill="#7f1d1d" font-weight="700">น้ำอุ่นสะสมฝั่งตะวันออก → ฝนหนัก น้ำท่วม ดินถล่ม</text>
+  <!-- Weak upwelling -->
+  <path d="M 800 352 L 806 336" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="2,2" marker-end="url(#upwellArrow)"/>
+  <text x="705" y="346" text-anchor="middle" class="small" fill="#1e3a8a">น้ำชั้นล่างยกตัวน้อยลง → สารอาหารน้อย จับปลาได้น้อยลง</text>
+
+  <!-- 3. LA NINA -->
+  <rect x="24" y="388" width="912" height="156" rx="12" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="40" y="410" class="panel-title" fill="#1d4ed8">3. ปรากฏการณ์ลานีญา (La Niña) — พ.ศ. 2542–2543 รุนแรงในไทย</text>
+  <rect x="110" y="454" width="740" height="76" fill="#bfdbfe"/>
+  <!-- Intense warm pool pushed hard to West -->
+  <path d="M 110 454 L 850 454 L 850 458 Q 480 462 320 508 L 110 510 Z" fill="#dc2626" opacity="0.88"/>
+  <!-- Continents -->
+  <path d="M 40 434 L 112 446 L 112 530 L 40 530 Z" fill="#4ade80" stroke="#15803d"/>
+  <text x="76" y="478" text-anchor="middle" class="label-bold">เอเชีย / ไทย</text>
+  <text x="76" y="494" text-anchor="middle" class="small" fill="#1d4ed8">ฝนชุก / หนาว</text>
+  <path d="M 848 444 L 920 434 L 920 530 L 848 530 Z" fill="#fde68a" stroke="#ca8a04"/>
+  <text x="884" y="478" text-anchor="middle" class="label-bold">อเมริกาใต้</text>
+  <text x="884" y="494" text-anchor="middle" class="small" fill="#b45309">แห้งแล้ง</text>
+  <!-- Very strong Trade Winds -->
+  <line x1="800" y1="432" x2="250" y2="432" stroke="#0f172a" stroke-width="4.5" marker-end="url(#tradeWind)"/>
+  <text x="525" y="424" text-anchor="middle" class="label-bold" fill="#1d4ed8">ลมค้ามีกำลังแรงกว่าปกติ พัดน้ำอุ่นไปสะสมฝั่งตะวันตกมากขึ้น</text>
+  <!-- Heavy rain clouds in West -->
+  <path d="M 140 442 C 130 442, 127 430, 137 424 C 141 412, 163 412, 169 422 C 181 416, 199 422, 197 434 C 207 438, 199 446, 185 446 Z" fill="#475569" stroke="#1e293b"/>
+  <text x="235" y="474" text-anchor="middle" class="small" fill="#ffffff" font-weight="700">น้ำอุ่นสะสมสูง → เมฆฝนมาก น้ำท่วม ดินถล่ม</text>
+  <!-- Intense upwelling -->
+  <path d="M 800 524 Q 808 486 820 462" fill="none" stroke="#1d4ed8" stroke-width="4" marker-end="url(#upwellArrow)"/>
+  <text x="695" y="512" text-anchor="middle" class="small" fill="#1e3a8a" font-weight="700">น้ำชั้นล่างยกตัวมากขึ้น → อากาศแห้งแล้ง แต่ประมงอุดมสมบูรณ์มาก</text>
+</svg>
