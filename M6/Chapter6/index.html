@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="สื่อการเรียนการสอน เรื่อง การแปรสัณฐานของแผ่นธรณี (Plate Tectonics) วิชาวิทยาศาสตร์โลกและอวกาศ ระดับชั้น ม.4-6 จัดทำโดย ครูสุวรรณษา เดชรักษา">
+  <meta name="keywords" content="การแปรสัณฐานของแผ่นธรณี, plate tectonics, ทวีปเลื่อน, วิทยาศาสตร์โลก, ม.6">
+  <meta name="author" content="ครูสุวรรณษา เดชรักษา">
+  <title>การแปรสัณฐานของแผ่นธรณี | วิทยาศาสตร์โลกและอวกาศ ม.4-6</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700;800&family=Sarabun:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- MathJax for LaTeX rendering -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        packages: { '[+]': ['ams'] }
+      },
+      options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea'] }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ======= NAVIGATION ======= -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand">
+        <div class="nav-brand-icon">🌍</div>
+        <div class="nav-brand-text">
+          การแปรสัณฐานของแผ่นธรณี
+          <span>วิทยาศาสตร์โลกและอวกาศ ม.4–6</span>
+        </div>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="เมนู">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#objectives">จุดประสงค์</a></li>
+        <li><a href="#sec1">ทวีปเลื่อน</a></li>
+        <li><a href="#sec2">พื้นสมุทร</a></li>
+        <li><a href="#sec3">Plate Tectonics</a></li>
+        <li><a href="#sec4">ธรณีสัณฐาน</a></li>
+        <li><a href="#summary">สรุป</a></li>
+        <li><a href="#quiz">แบบทดสอบ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ======= HERO ======= -->
+  <section id="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge">🌋 บทที่ 6 | Earth &amp; Space Science</div>
+        <h1>การแปรสัณฐานของแผ่นธรณี<br><span style="font-weight:400;font-size:0.75em;opacity:0.9">Plate Tectonics</span>
+        </h1>
+        <p class="hero-subtitle">ศึกษาพัฒนาการทฤษฎีและหลักฐานที่สนับสนุนการเคลื่อนที่ของแผ่นธรณีโลก
+          ตั้งแต่ทฤษฎีทวีปเลื่อนจนถึงทฤษฎีการแปรสัณฐานของแผ่นธรณีในปัจจุบัน</p>
+        <div class="hero-meta">
+          <span class="hero-meta-item">📚 วิทยาศาสตร์โลกและอวกาศ</span>
+          <span class="hero-meta-item">🎓 ระดับ ม.4–6</span>
+          <span class="hero-meta-item">👩‍🏫 ครูสุวรรณษา เดชรักษา</span>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <img src="images/world_plates.png" alt="แผนที่แผ่นธรณีโลก">
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= OBJECTIVES ======= -->
+  <section id="objectives">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">📋 จุดประสงค์การเรียนรู้</div>
+        <h2>สิ่งที่นักเรียนจะได้เรียนรู้</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="objectives-grid fade-in">
+        <div class="objective-card">
+          <div class="obj-num">1</div>
+          <div class="obj-text">อธิบายแนวคิดและทฤษฎีเกี่ยวกับการเคลื่อนที่ของแผ่นธรณี</div>
+        </div>
+        <div class="objective-card">
+          <div class="obj-num">2</div>
+          <div class="obj-text">อธิบายหลักฐานทางธรณีวิทยาที่สนับสนุนการเคลื่อนที่ของแผ่นธรณี</div>
+        </div>
+        <div class="objective-card">
+          <div class="obj-num">3</div>
+          <div class="obj-text">อธิบายสาเหตุ กระบวนการเคลื่อนที่ และผลที่เกิดจากการเคลื่อนที่ของแผ่นธรณี</div>
+        </div>
+        <div class="objective-card">
+          <div class="obj-num">4</div>
+          <div class="obj-text">อธิบายรูปแบบการเคลื่อนที่ของแผ่นธรณีที่สัมพันธ์กับการเกิดธรณีสัณฐานและโครงสร้างทางธรณี
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= SECTION 1: CONTINENTAL DRIFT ======= -->
+  <section id="sec1">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">6.1</div>
+        <h2>แนวคิดทฤษฎีทวีปเลื่อนและหลักฐานสนับสนุน</h2>
+        <p style="max-width:650px;margin:0.75rem auto 0;color:var(--text-muted)">Continental Drift Theory &amp;
+          Supporting Evidence</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- Introduction -->
+      <div class="content-card fade-in">
+        <h3>
+          <div class="card-icon">🔍</div> บทนำและที่มาของทฤษฎี
+        </h3>
+        <div class="two-col">
+          <div>
+            <p>ในต้นศตวรรษที่ $19$ <strong>อัลเฟรด โลธาร์ เวเกเนอร์ (Alfred Lothar Wegener, พ.ศ. 2423–2473)</strong>
+              นักวิทยาศาสตร์ชาวเยอรมัน สังเกตว่ารูปร่างของขอบทวีปบางทวีปสามารถต่อเข้าหากันได้พอดี
+              โดยเฉพาะอย่างยิ่งชายฝั่งตะวันออกของอเมริกาใต้กับชายฝั่งตะวันตกของแอฟริกา</p>
+            <p>ในปี พ.ศ. $2455$ เวเกเนอร์ได้เขียนหนังสือเรื่อง <em>"The Origin of Continents and Oceans"</em>
+              นำเสนอแนวคิดว่าในอดีตทวีปทั้งหมดเคยเชื่อมต่อกันเป็นแผ่นดินขนาดใหญ่เพียงผืนเดียวที่เรียกว่า <strong
+                class="highlight">พันเจีย (Pangaea)</strong></p>
+            <div class="info-box blue">
+              <div class="info-box-icon">💡</div>
+              <div class="info-box-content">
+                <div class="info-box-title">ทำไมต้องใช้ขอบลาดทวีป?</div>
+                <p>การต่อรูปร่างทวีปโดยพิจารณาจาก <strong>แนวชายฝั่งในปัจจุบัน</strong>
+                  อาจต่อกันได้ไม่สมบูรณ์เพราะมีการกร่อนและการสะสมตัวของตะกอนมาหลายร้อยล้านปี แต่ถ้าใช้
+                  <strong>ขอบของลาดทวีป (Continental Shelf)</strong> เป็นเกณฑ์จะพบว่าทวีปต่าง ๆ
+                  สามารถเชื่อมต่อกันได้ดีกว่ามาก</p>
+              </div>
+            </div>
+          </div>
+          <div class="figure">
+            <img src="images/pangaea.png" alt="พันเจีย ทวีปโบราณผืนเดียว">
+            <div class="figure-caption">รูปที่ 6.1: พันเจีย (Pangaea) แผ่นดินเดียวในอดีตเมื่อประมาณ 250 ล้านปีก่อน
+              ที่ต่อมาแตกออกเป็นทวีปต่าง ๆ ในปัจจุบัน</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Evidence Tabs -->
+      <div class="content-card fade-in">
+        <h3>
+          <div class="card-icon">📜</div> หลักฐานสนับสนุนทฤษฎีทวีปเลื่อน
+        </h3>
+
+        <div class="evidence-tabs">
+          <button class="ev-tab active" data-tab="ev1" onclick="showTab('ev1')">🦴 ซากดึกดำบรรพ์</button>
+          <button class="ev-tab" data-tab="ev2" onclick="showTab('ev2')">⛰️ กลุ่มหินและเทือกเขา</button>
+          <button class="ev-tab" data-tab="ev3" onclick="showTab('ev3')">🧊 ธารน้ำแข็งบรรพกาล</button>
+          <button class="ev-tab" data-tab="ev4" onclick="showTab('ev4')">🗺️ รูปร่างขอบทวีป</button>
+        </div>
+
+        <!-- Tab 1: Fossils -->
+        <div class="ev-panel active" id="ev1">
+          <h4 style="color:var(--primary);margin-bottom:1rem">(1) หลักฐานซากดึกดำบรรพ์ (Fossil Evidence)</h4>
+          <p>จากการพบซากดึกดำบรรพ์ของพืชและสัตว์บนทวีปต่าง ๆ ที่ปัจจุบันมีมหาสมุทรคั่นอยู่และอยู่ห่างกันมาก
+            แต่กลับพบซากดึกดำบรรพ์ชนิดเดียวกัน ซึ่งพิสูจน์ว่าในอดีตทวีปดังกล่าวเคยเชื่อมต่อกันมาก่อน</p>
+          <div class="fossil-grid">
+            <div class="fossil-card">
+              <h4>กลอสโซพเทรีส</h4>
+              <div class="fossil-sci">Glossopteris</div>
+              <p>พืชโบราณ ไม่สามารถขยายพันธุ์ข้ามมหาสมุทรได้ พบในอเมริกาใต้ แอฟริกา อินเดีย ออสเตรเลีย และแอนตาร์กติกา
+              </p>
+            </div>
+            <div class="fossil-card">
+              <h4>มีโซซอรัส</h4>
+              <div class="fossil-sci">Mesosaurus</div>
+              <p>สัตว์เลื้อยคลานในน้ำจืด ว่ายน้ำข้ามมหาสมุทรไม่ได้ พบเฉพาะในอเมริกาใต้และแอฟริกา</p>
+            </div>
+            <div class="fossil-card">
+              <h4>ไซโนเนทัส</h4>
+              <div class="fossil-sci">Cynognathus</div>
+              <p>สัตว์เลื้อยคลานบนบก ข้ามมหาสมุทรไม่ได้ พบในอเมริกาใต้และแอฟริกา</p>
+            </div>
+            <div class="fossil-card">
+              <h4>ลีสโทรซอรัส</h4>
+              <div class="fossil-sci">Lystrosaurus</div>
+              <p>สัตว์เลื้อยคลานบนบก พบในแอฟริกา อินเดีย และแอนตาร์กติกา</p>
+            </div>
+          </div>
+          <div class="figure">
+            <img src="images/fossil_map.png" alt="แผนที่การกระจายตัวของซากดึกดำบรรพ์">
+            <div class="figure-caption">รูปที่ 6.3: การกระจายตัวของซากดึกดำบรรพ์พืชและสัตว์ชนิดต่าง ๆ
+              ที่ค้นพบในแต่ละทวีป แสดงถึงการเชื่อมต่อของแผ่นดินในอดีต</div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Rock & Mountains -->
+        <div class="ev-panel" id="ev2">
+          <h4 style="color:var(--primary);margin-bottom:1rem">(2) หลักฐานจากกลุ่มหินและแนวเทือกเขา</h4>
+          <p>นักวิทยาศาสตร์ได้ศึกษาชนิดหินและกลุ่มหินตามแนวเทือกเขาต่าง ๆ บนสองฝั่งของมหาสมุทร
+            พบว่ามีความคล้ายคลึงกันอย่างน่าทึ่ง</p>
+          <div class="info-box orange">
+            <div class="info-box-icon">⛰️</div>
+            <div class="info-box-content">
+              <div class="info-box-title">ตัวอย่างสำคัญ: เทือกเขาแอปพาเลเซียน vs คาเลโดเนียน</div>
+              <p><strong>แนวเทือกเขาแอปพาเลเซียน (Appalachian Mountains)</strong> ในทวีปอเมริกาเหนือ และ
+                <strong>แนวเทือกเขาคาเลโดเนียน (Caledonian Mountains)</strong> ในนอร์เวย์ กรีนแลนด์ ไอร์แลนด์ และอังกฤษ
+                มีกลุ่มหินที่คล้ายคลึงกันและมี<strong>ช่วงอายุเดียวกันประมาณ $200$ ล้านปี</strong>
+                เมื่อนำขอบลาดทวีปมาเชื่อมต่อกันพบว่าในอดีตเทือกเขาทั้งสองวางตัวเป็นแนวเทือกเขาเดียวกัน</p>
+            </div>
+          </div>
+          <div class="figure">
+            <img src="images/mountain_evidence.png" alt="หลักฐานเทือกเขาและกลุ่มหิน">
+            <div class="figure-caption">รูปที่ 6.4: หลักฐานจากกลุ่มหินและแนวเทือกเขา
+              แสดงให้เห็นว่าในอดีตเทือกเขาแอปพาเลเซียนและคาเลโดเนียนวางตัวเป็นแนวเดียวกัน</div>
+          </div>
+          <p>นอกจากนี้นักวิทยาศาสตร์ยังพบว่ากลุ่มหินบริเวณทวีปอเมริกาใต้ แอฟริกา ออสเตรเลีย และอินเดีย มีอายุระหว่าง
+            $359–146$ ล้านปี และมีสภาพแวดล้อมการเกิดของหินคล้ายคลึงกัน</p>
+        </div>
+
+        <!-- Tab 3: Glacial -->
+        <div class="ev-panel" id="ev3">
+          <h4 style="color:var(--primary);margin-bottom:1rem">(3) หลักฐานจากการเคลื่อนที่ของธารน้ำแข็งบรรพกาล</h4>
+          <p>ในบางบริเวณของทวีปออสเตรเลีย แอฟริกา อเมริกาใต้ และอินเดีย ซึ่งปัจจุบันอยู่ในเขตร้อนหรือเขตอบอุ่น
+            พบ<strong>หลักฐานรอยครูดถู</strong>ที่แสดงการเคลื่อนที่ของ<strong>ธารน้ำแข็งบรรพกาล</strong>อายุประมาณ
+            <strong>$280$ ล้านปี</strong></p>
+          <div class="info-box green">
+            <div class="info-box-icon">🧊</div>
+            <div class="info-box-content">
+              <div class="info-box-title">ข้อสรุปสำคัญ</div>
+              <p>เมื่อนำทวีปมาต่อกันและพิจารณาทิศทางการเคลื่อนที่ของธารน้ำแข็งจากรอยครูดถูบนหินฐาน
+                พบว่าธารน้ำแข็งบรรพกาลมีการเคลื่อนที่<strong>กระจายออกจากทวีปแอฟริกา</strong>ไปสู่บริเวณอื่น ๆ
+                คล้ายกับลักษณะการเคลื่อนที่ของธารน้ำแข็งในแอนตาร์กติกาในปัจจุบัน
+                จึงตั้งสมมติฐานว่าทวีปดังกล่าวเคยอยู่ใกล้บริเวณขั้วโลกใต้และมีพืดน้ำแข็งปกคลุม</p>
+            </div>
+          </div>
+          <div class="info-box purple">
+            <div class="info-box-icon">📖</div>
+            <div class="info-box-content">
+              <div class="info-box-title">คำศัพท์ที่ควรรู้</div>
+              <p><strong>ภูมิอากาศบรรพกาล (Paleoclimate)</strong> หมายถึง ภูมิอากาศของช่วงเวลาใดเวลาหนึ่งทางธรณีกาล</p>
+              <p style="margin:0"><strong>พืดน้ำแข็ง (Ice Cap)</strong> หมายถึง
+                ชั้นน้ำแข็งที่ปกคลุมพื้นดินเป็นบริเวณกว้างใหญ่แถบขั้วโลก</p>
+            </div>
+          </div>
+          <div class="figure">
+            <img src="images/glacial_evidence.png" alt="หลักฐานธารน้ำแข็งบรรพกาล">
+            <div class="figure-caption">รูปที่ 6.5: ทิศทางการเคลื่อนที่ของธารน้ำแข็งบรรพกาล และการที่ทวีปต่าง ๆ
+              เคยอยู่ติดกันบริเวณขั้วโลกใต้</div>
+          </div>
+        </div>
+
+        <!-- Tab 4: Shape -->
+        <div class="ev-panel" id="ev4">
+          <h4 style="color:var(--primary);margin-bottom:1rem">(4) หลักฐานจากรูปร่างขอบทวีป</h4>
+          <p>หลักฐานแรกที่เวเกเนอร์นำมาใช้คือ <strong>รูปร่างของขอบทวีปต่าง ๆ</strong> บนโลก
+            โดยพบว่าบางทวีปมีขอบที่ต่อกันได้พอดี เช่น ทวีปอเมริกาใต้ด้านตะวันออกกับทวีปแอฟริกาด้านตะวันตก</p>
+          <div class="info-box blue">
+            <div class="info-box-icon">🌊</div>
+            <div class="info-box-content">
+              <div class="info-box-title">ทำไมต้องใช้ขอบลาดทวีปในการต่อ?</div>
+              <p>การต่อทวีปโดยใช้แนวชายฝั่งในปัจจุบันอาจได้ผลไม่สมบูรณ์
+                เนื่องจากมีการกร่อนและสะสมตัวของตะกอนมาหลายร้อยล้านปี แต่ถ้าใช้ <strong>ขอบของลาดทวีป (Continental
+                  Slope)</strong> จะพบว่าทวีปต่าง ๆ เชื่อมต่อกันได้สมบูรณ์มากขึ้น</p>
+            </div>
+          </div>
+          <div class="info-box orange">
+            <div class="info-box-icon">⚠️</div>
+            <div class="info-box-content">
+              <div class="info-box-title">ข้อจำกัดของหลักฐานนี้</div>
+              <p>การต่อรูปร่างขอบทวีปเพียงอย่างเดียวไม่เพียงพอต่อการพิสูจน์ทฤษฎีทวีปเลื่อน
+                เวเกเนอร์จึงต้องรวบรวมหลักฐานอื่น ๆ ด้วย ได้แก่ ซากดึกดำบรรพ์ กลุ่มหินและเทือกเขา
+                และร่องรอยธารน้ำแข็งบรรพกาล</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Continental Drift Theory Box -->
+      <div class="content-card fade-in"
+        style="background:linear-gradient(135deg,#E3F2FD,#E8F5E9);border:2px solid var(--primary)">
+        <h3 style="color:var(--primary)">
+          <div class="card-icon">📌</div> ทฤษฎีทวีปเลื่อน (Continental Drift Theory)
+        </h3>
+        <p>จากหลักฐานต่าง ๆ ข้างต้น อัลเฟรด เวเกเนอร์จึงสรุปเป็น <strong>ทฤษฎีทวีปเลื่อน (Continental Drift)</strong>
+          ที่กล่าวว่า:</p>
+        <div class="info-box blue" style="margin-top:0.5rem">
+          <div class="info-box-icon">🌍</div>
+          <div class="info-box-content">
+            <p style="margin:0;font-size:1rem;font-weight:500;color:var(--primary-dark)">
+              "ในอดีตโลกมีแผ่นทวีปขนาดใหญ่เพียงแผ่นเดียวที่เรียกว่า <strong>พันเจีย (Pangaea)</strong>
+              จากนั้นจึงมีการแยกตัวและเคลื่อนที่ออกจากกันเป็นทวีปต่าง ๆ ดังที่เป็นอยู่ในปัจจุบัน"</p>
+          </div>
+        </div>
+        <div class="info-box orange" style="margin-bottom:0">
+          <div class="info-box-icon">❓</div>
+          <div class="info-box-content">
+            <div class="info-box-title">ปัญหาของทฤษฎีนี้</div>
+            <p style="margin:0">นักวิทยาศาสตร์ในสมัยนั้นยังไม่ยอมรับทฤษฎีนี้
+              เนื่องจาก<strong>ยังไม่สามารถอธิบายกระบวนการหรือกลไกที่ทำให้ทวีปเคลื่อนที่แยกออกจากกันได้</strong>
+              จนกระทั่งมีการค้นพบการแผ่ขยายของพื้นมหาสมุทรในภายหลัง</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= SECTION 2: SEA-FLOOR SPREADING ======= -->
+  <section id="sec2">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag green">6.2</div>
+        <h2>แนวคิดทฤษฎีการแผ่ขยายพื้นสมุทรและหลักฐานสนับสนุน</h2>
+        <p style="max-width:650px;margin:0.75rem auto 0;color:var(--text-muted)">Sea-Floor Spreading Theory &amp;
+          Supporting Evidence</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- Harry Hess -->
+      <div class="content-card fade-in">
+        <h3>
+          <div class="card-icon">🔭</div> การค้นพบของแฮรี่ แฮมมอนด์ เฮส
+        </h3>
+        <div class="two-col">
+          <div>
+            <div class="info-box blue">
+              <div class="info-box-icon">👤</div>
+              <div class="info-box-content">
+                <div class="info-box-title">แฮรี่ แฮมมอนด์ เฮส (Harry Hammond Hess, พ.ศ. 2449–2512)</div>
+                <p style="margin:0">นักธรณีวิทยาและนายทหารเรือชาวอเมริกัน ผู้เสนอทฤษฎีการแผ่ขยายพื้นมหาสมุทร
+                  จากการสำรวจพบเทือกเขาเป็นแนวยาวและเชื่อมต่อกันบริเวณพื้นมหาสมุทรแปซิฟิก</p>
+              </div>
+            </div>
+            <p>เฮสค้นพบว่าบริเวณ <strong>สันเขากลางสมุทร (Mid-Oceanic Ridge)</strong> มีแมกมาแทรกตัวขึ้นมาตามรอยแยก
+              แข็งตัวกลายเป็นหินเกิดเป็นเปลือกโลกมหาสมุทรใหม่อย่างต่อเนื่อง
+              ส่งผลให้พื้นมหาสมุทรขยายตัวและทวีปทั้งสองฝั่งของสันเขากลางสมุทรแยกออกจากกันอย่างช้า ๆ</p>
+          </div>
+          <div class="figure">
+            <img src="images/seafloor_spreading.png" alt="ทฤษฎีการแผ่ขยายพื้นสมุทร">
+            <div class="figure-caption">รูปที่ 6.6:
+              บริเวณสันเขากลางสมุทรที่มีแมกมาแทรกดันขึ้นมาและแข็งตัวเป็นเปลือกโลกใหม่</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Evidence -->
+      <div class="content-card fade-in">
+        <h3>
+          <div class="card-icon">🧲</div> หลักฐานสนับสนุนทฤษฎีการแผ่ขยายพื้นสมุทร
+        </h3>
+
+        <div class="info-box green">
+          <div class="info-box-icon">1️⃣</div>
+          <div class="info-box-content">
+            <div class="info-box-title">หลักฐานจากชนิดและอายุหิน</div>
+            <p>พื้นมหาสมุทรเป็น<strong>หินบะซอลต์</strong>เกือบทั้งหมด
+              และ<strong>หินที่อยู่ไกลจากรอยแยกบริเวณสันเขากลางสมุทรมีอายุมากกว่าหินที่อยู่ใกล้รอยแยก</strong>
+              โดยมีรูปแบบสมมาตรตามแนวสันเขากลางสมุทร
+              นั่นหมายความว่าหินบะซอลต์ใหม่เกิดขึ้นที่รอยแยกอยู่ตลอดเวลาและถูกพัดพาออกไปทั้งสองข้าง</p>
+          </div>
+        </div>
+
+        <div class="info-box purple">
+          <div class="info-box-icon">2️⃣</div>
+          <div class="info-box-content">
+            <div class="info-box-title">หลักฐานจากภาวะแม่เหล็กบรรพกาล (Paleomagnetism)</div>
+            <p>หินบะซอลต์ที่มีอายุเดียวกันทั้งสองข้างของรอยแยก
+              แสดงทิศทางการเรียงตัวของแร่แม่เหล็กตาม<strong>สนามแม่เหล็กโลกเหมือนกัน</strong> และปรากฏเป็นแถบสลับทิศทาง
+              (magnetic striping) สมมาตรทั้งสองข้าง แสดงว่าหินทั้งสองข้างเกิดขึ้นพร้อมกันแล้วถูกแยกออกจากกัน</p>
+          </div>
+        </div>
+
+        <div class="info-box orange">
+          <div class="info-box-icon">3️⃣</div>
+          <div class="info-box-content">
+            <div class="info-box-title">การค้นพบสันเขากลางสมุทรและร่องลึกก้นสมุทร</div>
+            <p>การสำรวจพื้นมหาสมุทรพบว่ามีสันเขากลางสมุทรเชื่อมต่อกันเป็นแนวยาวรอบโลก
+              และในทางตรงข้ามมีร่องลึกก้นสมุทรซึ่งเป็นบริเวณที่แผ่นธรณีมุดตัวลงไปด้านล่าง</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Simulation 1: Sea-Floor Spreading -->
+      <div class="content-card sim-card green fade-in" id="sim-seafloor">
+        <div class="sim-header">
+          <h3>
+            <div class="card-icon" style="background:linear-gradient(135deg,var(--secondary),var(--secondary-light))">🌊</div>
+            แบบจำลองและการจำลอง: การแผ่ขยายพื้นสมุทรและหลักฐานสนับสนุน
+          </h3>
+          <span class="sim-badge">🔬 Interactive Lab 6.2</span>
+        </div>
+        <p class="sim-subtitle">สังเกตการแทรกตัวของแมกมาเกิดเป็นหินบะซอลต์ใหม่ การสลับขั้วแม่เหล็กโลกที่สมมาตรทั้งสองฝั่ง และการเทียบความหนาชั้นตะกอน</p>
+
+        <div class="sim-mode-tabs" id="sfTabs">
+          <button type="button" class="sim-tab active" data-mode="sim">🌊 จำลองการแผ่ขยายและแถบแม่เหล็ก (Dynamic Sim)</button>
+          <button type="button" class="sim-tab" data-mode="model">📄 แบบจำลองแถบกระดาษสมมาตร (Evidence Model)</button>
+        </div>
+
+        <div class="sim-stage">
+          <canvas id="sfCanvas" class="sim-canvas interactive-probe" aria-label="แบบจำลองการแผ่ขยายพื้นสมุทรและภาวะแม่เหล็กบรรพกาล"></canvas>
+        </div>
+
+        <div class="sim-controls" id="sfControlsSim">
+          <div class="sim-btn-group">
+            <button type="button" class="sim-btn secondary" id="sfPlayBtn">⏸ หยุดชั่วคราว</button>
+            <button type="button" class="sim-btn" id="sfResetBtn">↺ เริ่มใหม่</button>
+            <button type="button" class="sim-btn accent" id="sfFlipBtn">🧲 กลับขั้วแม่เหล็กโลก</button>
+            <span class="sim-polarity-pill" id="sfPolarityBadge">ขั้วปกติ (N↑)</span>
+          </div>
+          <label class="sim-toggle"><input type="checkbox" id="sfAutoFlip" checked> กลับขั้วอัตโนมัติ</label>
+          <div class="sim-slider-group">
+            <label for="sfSpeed">อัตราขยายตัว:</label>
+            <input type="range" id="sfSpeed" min="1" max="10" value="4">
+            <span class="sim-val" id="sfSpeedVal">4.0 ซม./ปี</span>
+          </div>
+          <div class="sim-slider-group">
+            <label for="sfLayer">แสดงผล:</label>
+            <select id="sfLayer" class="sim-select">
+              <option value="magnetic">แถบแม่เหล็ก (Paleomagnetism)</option>
+              <option value="age">อายุหินบะซอลต์ (Rock Age)</option>
+              <option value="both">ผสมผสาน (อายุ + แม่เหล็ก)</option>
+            </select>
+          </div>
+          <div class="sim-toggle-group">
+            <label class="sim-toggle"><input type="checkbox" id="sfShowSediment" checked> ชั้นตะกอน &amp; เรือสำรวจ</label>
+            <label class="sim-toggle"><input type="checkbox" id="sfShowTrench" checked> เขตมุดตัวขอบสมุทร</label>
+          </div>
+        </div>
+
+        <div class="sim-controls" id="sfControlsModel" hidden>
+          <div class="sim-btn-group">
+            <button type="button" class="sim-btn secondary" id="sfModelPlayBtn">▶ เล่นเวลา</button>
+            <button type="button" class="sim-btn" id="sfModelResetBtn">↺ รีเซ็ตแบบจำลอง</button>
+          </div>
+          <div class="sim-slider-group">
+            <label for="sfModelTime">เวลาที่แผ่นกระดาษเคลื่อนออก:</label>
+            <input type="range" id="sfModelTime" min="10" max="100" value="70">
+            <span class="sim-val" id="sfModelTimeVal">7.0 ล้านปี</span>
+          </div>
+          <div class="sim-slider-group">
+            <label for="sfMirrorDist">จุดเปรียบเทียบสมมาตร A / A':</label>
+            <input type="range" id="sfMirrorDist" min="5" max="95" value="45">
+            <span class="sim-val" id="sfMirrorDistVal">±126 กม.</span>
+          </div>
+        </div>
+
+        <div class="sim-telemetry" id="sfTelemetry">
+          <div class="sim-metric">
+            <div class="sim-metric-label">เวลาจำลองทั้งหมด</div>
+            <div class="sim-metric-value" id="sfStatTime">0.0 ล้านปี</div>
+          </div>
+          <div class="sim-metric">
+            <div class="sim-metric-label">ระยะจากสันเขา (จุดวัด)</div>
+            <div class="sim-metric-value" id="sfStatDist">±120 กม.</div>
+          </div>
+          <div class="sim-metric">
+            <div class="sim-metric-label">อายุหินบะซอลต์ (ซ้าย = ขวา)</div>
+            <div class="sim-metric-value" id="sfStatAge">3.0 ล้านปี</div>
+          </div>
+          <div class="sim-metric">
+            <div class="sim-metric-label">ภาวะแม่เหล็ก ณ จุดวัด</div>
+            <div class="sim-metric-value" id="sfStatMag">ปกติ (Normal ↑)</div>
+          </div>
+          <div class="sim-metric">
+            <div class="sim-metric-label">ความหนาชั้นตะกอน</div>
+            <div class="sim-metric-value" id="sfStatSed">150 ม.</div>
+          </div>
+        </div>
+
+        <div class="info-box green sim-insight">
+          <div class="info-box-icon">🧭</div>
+          <div class="info-box-content">
+            <div class="info-box-title">ข้อสังเกตทางวิทยาศาสตร์</div>
+            <p id="sfInsight">ลากหรือคลิกบนผิวน้ำเพื่อย้ายเรือสำรวจ และเปรียบเทียบอายุหินกับแถบแม่เหล็ก ณ จุดสมมาตรทั้งสองฝั่งของสันเขากลางสมุทร</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Theory Box -->
+      <div class="content-card fade-in"
+        style="background:linear-gradient(135deg,#E8F5E9,#E0F2F1);border:2px solid var(--secondary)">
+        <h3 style="color:var(--secondary)">
+          <div class="card-icon" style="background:linear-gradient(135deg,var(--secondary),var(--secondary-light))">📌
+          </div> ทฤษฎีการแผ่ขยายพื้นสมุทร (Sea-Floor Spreading Theory)
+        </h3>
+        <div class="info-box green" style="margin-bottom:0">
+          <div class="info-box-icon">🌊</div>
+          <div class="info-box-content">
+            <p style="margin:0;font-size:1rem;font-weight:500;color:#1B5E20">
+              "พื้นมหาสมุทรมีการเคลื่อนที่และขยายตัวออกเนื่องจาก<strong>การแทรกดันของลาวาขึ้นมาตามรอยแยกของพื้นมหาสมุทร</strong>และแข็งตัวกลายเป็นหินบะซอลต์
+              ทำให้เกิดเป็นพื้นมหาสมุทรใหม่ และพาทวีปทั้งสองฝั่งเคลื่อนที่ออกจากกัน"</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= SECTION 3: PLATE TECTONICS THEORY ======= -->
+  <section id="sec3">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag orange">6.3</div>
+        <h2>ทฤษฎีการแปรสัณฐานของแผ่นธรณี</h2>
+        <p style="max-width:650px;margin:0.75rem auto 0;color:var(--text-muted)">Plate Tectonics Theory</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- What is a plate -->
+      <div class="content-card fade-in">
+        <h3>
+          <div class="card-icon">🌐</div> แผ่นธรณีคืออะไร?
+        </h3>
+        <div class="two-col">
+          <div>
+            <p>รอยแยกที่เกิดขึ้นบนพื้นมหาสมุทรเป็นรอยแตกในธรณีภาค ทำให้ธรณีภาคแตกออกเป็นแผ่นย่อย ๆ เรียกว่า <strong
+                class="highlight">แผ่นธรณี (Plate / Lithospheric Plate)</strong></p>
+            <p>แผ่นธรณีแต่ละแผ่นอาจรองรับทั้งพื้นมหาสมุทรและพื้นทวีป มีความหนาประมาณ <strong>$100$ กิโลเมตร</strong></p>
+            <div class="info-box blue">
+              <div class="info-box-icon">🌍</div>
+              <div class="info-box-content">
+                <div class="info-box-title">แผ่นธรณีสำคัญของโลก</div>
+                <p style="margin:0">แผ่นยูเรเซีย • แผ่นแปซิฟิก • แผ่นอินเดีย-ออสเตรเลีย • แผ่นอเมริกาเหนือ •
+                  แผ่นอเมริกาใต้ • แผ่นแอฟริกา • แผ่นแอนตาร์กติกา</p>
+              </div>
+            </div>
+          </div>
+          <div class="figure">
+            <img src="images/world_plates.png" alt="แผ่นธรณีของโลก">
+            <div class="figure-caption">รูปที่ 6.8: แผ่นธรณีหลัก ๆ ของโลก
+              แสดงทิศทางการเคลื่อนที่และตำแหน่งของแผ่นธรณีแต่ละแผ่น</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Convection Cell -->
+      <div class="content-card fade-in">
+        <h3>
+          <div class="card-icon">♨️</div> วงจรการพาความร้อน (Convection Cell)
+        </h3>
+        <div class="two-col img-left">
+          <div class="figure">
+            <img src="images/convection_cell.png" alt="วงจรการพาความร้อนภายในโลก">
+            <div class="figure-caption">รูปที่ 6.9: วงจรการพาความร้อนภายในโลก
+              ซึ่งเป็นกลไกสำคัญที่ขับเคลื่อนการเคลื่อนที่ของแผ่นธรณี</div>
+          </div>
+          <div>
+            <p>แผ่นธรณีเคลื่อนที่ได้เนื่องจาก<strong>กระบวนการพาความร้อนภายในโลก</strong> ซึ่งเกิดขึ้นดังนี้:</p>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot">1</div>
+                <div class="timeline-content">
+                  <h4>ความร้อนจากแก่นโลก</h4>
+                  <p>ความร้อนจากแก่นโลกส่งผ่านเนื้อโลกตอนล่างมาถึงเนื้อโลกตอนบน ทำให้เนื้อโลกตอนล่างร้อนและลอยตัวขึ้น
+                  </p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot">2</div>
+                <div class="timeline-content">
+                  <h4>เนื้อโลกเย็นตัวและจมลง</h4>
+                  <p>เมื่อเนื้อโลกตอนบนสูญเสียความร้อนบางส่วนให้กับธรณีภาค อุณหภูมิลดลงจึงจมลงสู่ด้านล่าง</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot">3</div>
+                <div class="timeline-content">
+                  <h4>วงจรหมุนเวียนต่อเนื่อง</h4>
+                  <p>เกิดการเคลื่อนที่หมุนวนเป็นวงจร ทำให้แผ่นธรณีที่วางตัวอยู่ด้านบนเคลื่อนที่ตามไปด้วย</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Simulation 2: Convection Cell -->
+      <div class="content-card sim-card orange fade-in" id="sim-convection">
+        <div class="sim-header">
+          <h3>
+            <div class="card-icon" style="background:linear-gradient(135deg,var(--accent),var(--accent-light))">♨️</div>
+            แบบจำลองและการจำลอง: วงจรการพาความร้อน (Convection Cell)
+          </h3>
+          <span class="sim-badge">🔥 Activity 6.2 &amp; Mantle Sim</span>
+        </div>
+        <p class="sim-subtitle">สำรวจกลไกความร้อนจากแก่นโลกที่ขับเคลื่อนเนื้อโลกให้หมุนวนเป็นวงจร และทดลองจำลองกิจกรรม 6.2 ในห้องปฏิบัติการเสมือนจริง</p>
+
+        <div class="sim-mode-tabs" id="ccTabs">
+          <button type="button" class="sim-tab active" data-mode="mantle">🌍 วงจรการพาความร้อนในเนื้อโลก (Mantle Convection)</button>
+          <button type="button" class="sim-tab" data-mode="beaker">🧪 แบบจำลองกิจกรรม 6.2 (บีกเกอร์น้ำมันพืช + แผ่นโฟม)</button>
+        </div>
+
+        <div class="sim-stage">
+          <canvas id="ccCanvas" class="sim-canvas" aria-label="แบบจำลองวงจรการพาความร้อนภายในโลกและกิจกรรม 6.2"></canvas>
+        </div>
+
+        <div class="sim-controls" id="ccControlsMantle">
+          <div class="sim-btn-group">
+            <button type="button" class="sim-btn accent" id="ccPlayBtn">⏸ หยุดชั่วคราว</button>
+            <button type="button" class="sim-btn" id="ccResetBtn">↺ เริ่มใหม่</button>
+          </div>
+          <div class="sim-slider-group">
+            <label for="ccHeat">ความร้อนจากแก่นโลก:</label>
+            <input type="range" id="ccHeat" min="0" max="100" value="75">
+            <span class="sim-val" id="ccHeatVal">75%</span>
+          </div>
+          <div class="sim-slider-group">
+            <label for="ccCells">รูปแบบวงจร:</label>
+            <select id="ccCells" class="sim-select">
+              <option value="2">2 วงจร (แยกตัวตรงกลาง)</option>
+              <option value="3">3 วงจร (แยกตัว + มุดตัว)</option>
+            </select>
+          </div>
+          <div class="sim-toggle-group">
+            <label class="sim-toggle"><input type="checkbox" id="ccShowArrows" checked> ลูกศรการไหล</label>
+            <label class="sim-toggle"><input type="checkbox" id="ccShowThermal" checked> แถบสีอุณหภูมิ</label>
+            <label class="sim-toggle"><input type="checkbox" id="ccShowForces" checked> แรงขับเคลื่อนแผ่นธรณี</label>
+          </div>
+        </div>
+
+        <div class="sim-controls" id="ccControlsBeaker" hidden>
+          <div class="sim-btn-group">
+            <button type="button" class="sim-btn accent" id="ccBurnerBtn">🔥 จุดไฟตะเกียงแอลกอฮอล์</button>
+            <button type="button" class="sim-btn" id="ccResetFoamBtn">🔄 วางแผ่นโฟมกลับตรงกลาง</button>
+          </div>
+          <div class="sim-slider-group">
+            <label for="ccFlame">ความแรงเปลวไฟ:</label>
+            <input type="range" id="ccFlame" min="1" max="10" value="6">
+            <span class="sim-val" id="ccFlameVal">ระดับ 6</span>
+          </div>
+          <div class="sim-toggle-group">
+            <label class="sim-toggle"><input type="checkbox" id="ccShowAnalogy" checked> แสดงป้ายเทียบกับธรรมชาติ</label>
+          </div>
+        </div>
+
+        <div class="sim-telemetry" id="ccTelemetry">
+          <div class="sim-metric">
+            <div class="sim-metric-label" id="ccLabel1">อุณหภูมิแก่นโลกจำลอง</div>
+            <div class="sim-metric-value" id="ccVal1">4,200 °C</div>
+          </div>
+          <div class="sim-metric">
+            <div class="sim-metric-label" id="ccLabel2">ความเร็วการพาความร้อน</div>
+            <div class="sim-metric-value" id="ccVal2">สูง (หมุนวนชัดเจน)</div>
+          </div>
+          <div class="sim-metric">
+            <div class="sim-metric-label" id="ccLabel3">สถานะความหนาแน่น</div>
+            <div class="sim-metric-value" id="ccVal3">ร้อน: เบา/ลอยขึ้น | เย็น: หนัก/จมลง</div>
+          </div>
+          <div class="sim-metric">
+            <div class="sim-metric-label" id="ccLabel4">อัตราเคลื่อนที่แผ่นธรณี</div>
+            <div class="sim-metric-value" id="ccVal4">5.2 ซม./ปี</div>
+          </div>
+        </div>
+
+        <div class="info-box orange sim-insight">
+          <div class="info-box-icon">💡</div>
+          <div class="info-box-content">
+            <div class="info-box-title">กลไกและการเชื่อมโยงความรู้</div>
+            <p id="ccInsight">ความร้อนจากแก่นโลกทำให้เนื้อโลกตอนล่างร้อน ขยายตัว ความหนาแน่นลดลงและลอยตัวขึ้น ก่อนสูญเสียความร้อนให้ธรณีภาคแล้วจมกลับลงเป็นวงจร</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Theory Box -->
+      <div class="content-card fade-in"
+        style="background:linear-gradient(135deg,#FFF3E0,#FFF8E1);border:2px solid var(--accent)">
+        <h3 style="color:var(--accent)">
+          <div class="card-icon" style="background:linear-gradient(135deg,var(--accent),var(--accent-light))">📌</div>
+          ทฤษฎีการแปรสัณฐานของแผ่นธรณี (Plate Tectonics Theory)
+        </h3>
+        <p>นักวิทยาศาสตร์ได้รวบรวมหลักฐาน แนวคิด และทฤษฎีต่าง ๆ ตั้งแต่ทฤษฎีทวีปเลื่อน ทฤษฎีการแผ่ขยายพื้นมหาสมุทร
+          และแนวคิดวงจรการพาความร้อน มาสรุปเป็น<strong>ทฤษฎีการแปรสัณฐานของแผ่นธรณี (Plate Tectonics)</strong>
+          ซึ่งกล่าวถึง:</p>
+        <div class="objectives-grid" style="margin-top:1rem">
+          <div class="objective-card">
+            <div class="obj-num" style="background:var(--accent)">A</div>
+            <div class="obj-text">การเคลื่อนที่และการเปลี่ยนแปลงขนาด ตำแหน่งของแผ่นธรณี</div>
+          </div>
+          <div class="objective-card">
+            <div class="obj-num" style="background:var(--accent)">B</div>
+            <div class="obj-text">วงจรการพาความร้อนภายในโลกเป็นกลไกสำคัญในการขับเคลื่อนแผ่นธรณี</div>
+          </div>
+          <div class="objective-card">
+            <div class="obj-num" style="background:var(--accent)">C</div>
+            <div class="obj-text">การเคลื่อนที่ส่งผลต่อการเกิดทวีป มหาสมุทร ธรณีสัณฐาน และภัยพิบัติทางธรณี</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= SECTION 4: LANDFORMS ======= -->
+  <section id="sec4">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag dark">6.4</div>
+        <h2>ธรณีสัณฐานและโครงสร้างทางธรณีที่เกิดจากการเคลื่อนที่ของแผ่นธรณี</h2>
+        <p style="max-width:700px;margin:0.75rem auto 0;color:var(--text-muted)">Landforms &amp; Geological Structures
+          from Plate Movement</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- Intro -->
+      <div class="content-card fade-in">
+        <h3>
+          <div class="card-icon">📊</div> รูปแบบแนวรอยต่อของแผ่นธรณี
+        </h3>
+        <p>แนวรอยต่อของแผ่นธรณีมี <strong>$3$ รูปแบบ</strong> ได้แก่:</p>
+        <div class="objectives-grid">
+          <div class="objective-card" style="border-left-color:#1565C0">
+            <div class="obj-num" style="background:#1565C0">1</div>
+            <div class="obj-text"><strong>แนวแผ่นธรณีแยกตัว</strong><br><small style="color:var(--text-muted)">Divergent
+                Plate Boundary</small></div>
+          </div>
+          <div class="objective-card" style="border-left-color:#C62828">
+            <div class="obj-num" style="background:#C62828">2</div>
+            <div class="obj-text"><strong>แนวแผ่นธรณีเคลื่อนหากัน</strong><br><small
+                style="color:var(--text-muted)">Convergent Plate Boundary</small></div>
+          </div>
+          <div class="objective-card" style="border-left-color:#4A148C">
+            <div class="obj-num" style="background:#4A148C">3</div>
+            <div class="obj-text"><strong>แนวแผ่นธรณีเคลื่อนผ่านกันในแนวราบ</strong><br><small
+                style="color:var(--text-muted)">Transform Plate Boundary</small></div>
+          </div>
+        </div>
+        <div class="figure" style="margin-top:1.5rem">
+          <img src="images/plate_boundaries_overview.png" alt="ภาพรวมรูปแบบรอยต่อแผ่นธรณี">
+          <div class="figure-caption">รูปที่ 6.10: แนวรอยต่อของแผ่นธรณีแบบต่าง ๆ
+            ที่สัมพันธ์กับธรณีสัณฐานและโครงสร้างทางธรณี</div>
+        </div>
+      </div>
+
+      <!-- Interactive Simulation 3: Plate Boundaries -->
+      <div class="content-card sim-card dark fade-in" id="sim-boundaries">
+        <div class="sim-header">
+          <h3>
+            <div class="card-icon">🗺️</div>
+            แบบจำลองและการจำลอง: รูปแบบแนวรอยต่อของแผ่นธรณีและธรณีสัณฐาน
+          </h3>
+          <span class="sim-badge">⛰️ 6 Interactive Scenarios</span>
+        </div>
+        <p class="sim-subtitle">เลือกชมทั้ง 6 รูปแบบย่อยของแนวรอยต่อแผ่นธรณี พร้อมสไลเดอร์เลื่อนเวลาทางธรณีวิทยา จุดเกิดแผ่นดินไหว และธรณีสัณฐานจริง</p>
+
+        <div class="sim-mode-tabs" id="pbTabs">
+          <button type="button" class="sim-tab divergent-tab active" data-type="div-oo">↔️ แยกตัว: มหาสมุทร–มหาสมุทร</button>
+          <button type="button" class="sim-tab divergent-tab" data-type="div-cc">↔️ แยกตัว: ทวีป–ทวีป</button>
+          <button type="button" class="sim-tab convergent-tab" data-type="conv-oo">💥 ชนกัน: มหาสมุทร–มหาสมุทร</button>
+          <button type="button" class="sim-tab convergent-tab" data-type="conv-oc">💥 ชนกัน: มหาสมุทร–ทวีป</button>
+          <button type="button" class="sim-tab convergent-tab" data-type="conv-cc">💥 ชนกัน: ทวีป–ทวีป</button>
+          <button type="button" class="sim-tab transform-tab" data-type="transform">⇄ เลื่อนผ่านกัน: แนวราบ</button>
+        </div>
+
+        <div class="sim-stage">
+          <canvas id="pbCanvas" class="sim-canvas" aria-label="แบบจำลองรูปแบบแนวรอยต่อของแผ่นธรณี"></canvas>
+        </div>
+
+        <div class="sim-controls" id="pbControls">
+          <div class="sim-btn-group">
+            <button type="button" class="sim-btn primary" id="pbPlayBtn">⏸ หยุดชั่วคราว</button>
+            <button type="button" class="sim-btn" id="pbResetBtn">↺ เริ่มใหม่</button>
+            <button type="button" class="sim-btn danger" id="pbQuakeBtn" hidden>⚡ ปล่อยแรงสะสม (แผ่นดินไหว!)</button>
+          </div>
+          <div class="sim-slider-group">
+            <label for="pbTime">วิวัฒนาการทางธรณี:</label>
+            <input type="range" id="pbTime" min="0" max="100" value="35">
+            <span class="sim-val" id="pbTimeVal">17.5 ล้านปี</span>
+          </div>
+          <div class="sim-slider-group">
+            <label for="pbSpeed">ความเร็วแผ่นธรณี:</label>
+            <input type="range" id="pbSpeed" min="1" max="10" value="5">
+            <span class="sim-val" id="pbSpeedVal">5 ซม./ปี</span>
+          </div>
+          <div class="sim-toggle-group">
+            <label class="sim-toggle"><input type="checkbox" id="pbShowLabels" checked> 🏷️ ป้ายชื่อธรณีสัณฐาน</label>
+            <label class="sim-toggle"><input type="checkbox" id="pbShowQuakes" checked> ⚡ จุดเกิดแผ่นดินไหว</label>
+            <label class="sim-toggle"><input type="checkbox" id="pbShowVectors" checked> ➡️ ลูกศรทิศทาง</label>
+          </div>
+        </div>
+
+        <div class="sim-telemetry" id="pbFacts">
+          <div class="sim-metric">
+            <div class="sim-metric-label">ประเภทแรงทางธรณี</div>
+            <div class="sim-metric-value" id="pbFactForce">แรงดึง (Tension)</div>
+          </div>
+          <div class="sim-metric">
+            <div class="sim-metric-label">ธรณีสัณฐาน / โครงสร้าง</div>
+            <div class="sim-metric-value" id="pbFactLandform">สันเขากลางสมุทร</div>
+          </div>
+          <div class="sim-metric">
+            <div class="sim-metric-label">ปรากฏการณ์ทางธรณี</div>
+            <div class="sim-metric-value" id="pbFactHazard">แผ่นดินไหวตื้น, ภูเขาไฟใต้น้ำ</div>
+          </div>
+          <div class="sim-metric">
+            <div class="sim-metric-label">ตัวอย่างสถานที่จริง</div>
+            <div class="sim-metric-value" id="pbFactExample">สันเขากลางมหาสมุทรแอตแลนติก</div>
+          </div>
+        </div>
+
+        <div class="info-box blue sim-insight">
+          <div class="info-box-icon">🧭</div>
+          <div class="info-box-content">
+            <div class="info-box-title">คำอธิบายกระบวนการตามช่วงเวลา</div>
+            <p id="pbInsight">แมกมาแทรกดันตัวขึ้นตามรอยแยกบริเวณสันเขากลางสมุทร แข็งตัวกลายเป็นเปลือกโลกมหาสมุทรใหม่อย่างต่อเนื่อง</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Boundary Cards -->
+      <div class="boundary-cards fade-in">
+        <!-- Divergent -->
+        <div class="boundary-card">
+          <div class="boundary-card-header divergent">
+            <span>↔️</span> แนวแผ่นธรณีแยกตัว
+          </div>
+          <img class="boundary-card-img" src="images/divergent.png" alt="แนวแผ่นธรณีแยกตัว">
+          <div class="boundary-card-body">
+            <p><strong>กระบวนการ:</strong> แมกมาแทรกดันขึ้นจากฐานธรณีภาค ทำให้แผ่นธรณีโก่งตัวขึ้น ส่วนบนยืดออกและบางลง
+              เกิดรอยแตกและทรุดตัวลงเป็นหุบเขาทรุด เกิดได้ทั้งบนทวีปและกลางมหาสมุทร</p>
+            <div class="boundary-tag-list">
+              <span class="b-tag" style="background:#E3F2FD;color:#1565C0">สันเขากลางสมุทร</span>
+              <span class="b-tag" style="background:#E3F2FD;color:#1565C0">หุบเขาทรุด</span>
+            </div>
+            <div class="info-box blue" style="margin-top:0.75rem;margin-bottom:0">
+              <div class="info-box-icon">📍</div>
+              <div class="info-box-content">
+                <p style="margin:0;font-size:0.88rem"><strong>ตัวอย่าง:</strong> ทะเลแดง, หุบเขาทรุดแอฟริกาตะวันออก,
+                  สันเขากลางมหาสมุทรแอตแลนติก</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Convergent -->
+        <div class="boundary-card">
+          <div class="boundary-card-header convergent">
+            <span>↔️</span> แนวแผ่นธรณีเคลื่อนหากัน
+          </div>
+          <img class="boundary-card-img" src="images/convergent_subduction.png" alt="แนวแผ่นธรณีเคลื่อนหากัน">
+          <div class="boundary-card-body">
+            <p><strong>กระบวนการ:</strong> แผ่นธรณีที่มีความหนาแน่นมากกว่า (มหาสมุทร)
+              มุดตัวลงใต้แผ่นที่มีความหนาแน่นน้อยกว่า เกิดการหลอมเหลวเป็นแมกมาขึ้นสู่ผิวโลก (เขตมุดตัว)</p>
+            <div class="boundary-tag-list">
+              <span class="b-tag" style="background:#FFEBEE;color:#C62828">ร่องลึกก้นสมุทร</span>
+              <span class="b-tag" style="background:#FFEBEE;color:#C62828">หมู่เกาะภูเขาไฟรูปโค้ง</span>
+              <span class="b-tag" style="background:#FFEBEE;color:#C62828">เทือกเขาสูง</span>
+            </div>
+            <div class="info-box orange" style="margin-top:0.75rem;margin-bottom:0">
+              <div class="info-box-icon">📍</div>
+              <div class="info-box-content">
+                <p style="margin:0;font-size:0.88rem"><strong>ตัวอย่าง:</strong> เทือกเขาหิมาลัย, เทือกเขาแอนดีส,
+                  หมู่เกาะญี่ปุ่น, ร่องลึกมาเรียนา</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Transform -->
+        <div class="boundary-card">
+          <div class="boundary-card-header transform">
+            <span>⇄</span> แนวแผ่นธรณีเคลื่อนผ่านกัน
+          </div>
+          <img class="boundary-card-img" src="images/transform.png" alt="แนวแผ่นธรณีเคลื่อนผ่านกัน">
+          <div class="boundary-card-body">
+            <p><strong>กระบวนการ:</strong> แผ่นธรณีสองแผ่นเคลื่อนที่ผ่านกันในแนวราบ เกิดได้ทั้งในมหาสมุทรและบนทวีป
+              ไม่มีการสร้างหรือทำลายแผ่นธรณี</p>
+            <div class="boundary-tag-list">
+              <span class="b-tag" style="background:#F3E5F5;color:#4A148C">แนวรอยเลื่อนขนาดใหญ่</span>
+            </div>
+            <div class="info-box purple" style="margin-top:0.75rem;margin-bottom:0">
+              <div class="info-box-icon">📍</div>
+              <div class="info-box-content">
+                <p style="margin:0;font-size:0.88rem"><strong>ตัวอย่าง:</strong> รอยเลื่อนซานแอนเดรียส,
+                  รอยเลื่อนอัลไพน์, รอยเลื่อนบริเวณสันเขากลางสมุทร</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Convergent Sub-types -->
+      <div class="content-card fade-in" style="margin-top:1.5rem">
+        <h3>
+          <div class="card-icon" style="background:linear-gradient(135deg,#C62828,#D32F2F)">↔️</div>
+          รูปแบบย่อยของแนวแผ่นธรณีเคลื่อนหากัน
+        </h3>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>ประเภท</th>
+                <th>กระบวนการ</th>
+                <th>ธรณีสัณฐานที่เกิดขึ้น</th>
+                <th>ตัวอย่าง</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>มหาสมุทร ↔ มหาสมุทร</strong></td>
+                <td>แผ่นที่หนาแน่นกว่ามุดลงใต้แผ่นที่หนาแน่นน้อยกว่า เกิดเขตมุดตัว</td>
+                <td>หมู่เกาะภูเขาไฟรูปโค้ง (Island Arc)<br>ร่องลึกก้นสมุทร (Trench)</td>
+                <td>หมู่เกาะญี่ปุ่น, มาเรียนา, อินโดนีเซีย</td>
+              </tr>
+              <tr>
+                <td><strong>มหาสมุทร ↔ ทวีป</strong></td>
+                <td>แผ่นมหาสมุทรซึ่งหนาแน่นกว่ามุดลงใต้แผ่นทวีป เกิดการหลอมเหลวและแมกมาพุ่งขึ้น</td>
+                <td>ร่องลึกก้นสมุทร<br>แนวภูเขาไฟชายฝั่ง (Volcanic Arc)</td>
+                <td>เทือกเขาแอนดีส, ร่องลึกก้นสมุทรเปรู-ชิลี</td>
+              </tr>
+              <tr>
+                <td><strong>ทวีป ↔ ทวีป</strong></td>
+                <td>แผ่นทวีปชนกัน ไม่มีการมุดตัว เปลือกโลกโก่งและดันตัวขึ้น</td>
+                <td>แนวเทือกเขาสูง (Fold Mountain)</td>
+                <td>เทือกเขาหิมาลัย (แผ่นอินเดีย + ยูเรเซีย)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Himalaya Detail -->
+      <div class="content-card fade-in">
+        <h3>
+          <div class="card-icon">🏔️</div> กรณีศึกษา: การก่อตัวของเทือกเขาหิมาลัย
+        </h3>
+        <div class="two-col">
+          <div>
+            <p>เทือกเขาหิมาลัยเกิดจากการชนกันของ<strong>แผ่นธรณีอินเดีย-ออสเตรเลีย</strong>
+              กับ<strong>แผ่นธรณียูเรเซีย</strong> เมื่อประมาณ $50$ ล้านปีก่อน โดยกระบวนการดังนี้:</p>
+            <ol style="padding-left:1.25rem;line-height:2">
+              <li>แผ่นอินเดีย-ออสเตรเลียเคลื่อนที่ไปทางเหนือ</li>
+              <li>ชนกับแผ่นยูเรเซีย</li>
+              <li>เนื่องจากทั้งสองแผ่นเป็นแผ่นทวีป ไม่มีการมุดตัว</li>
+              <li>เปลือกโลกโก่งตัวและดันตัวขึ้น เกิดเป็นเทือกเขาสูงที่สุดในโลก</li>
+            </ol>
+            <div class="info-box green" style="margin-top:0.75rem">
+              <div class="info-box-icon">📏</div>
+              <div class="info-box-content">
+                <p style="margin:0">เทือกเขาหิมาลัยยังคงสูงขึ้นเรื่อย ๆ ในปัจจุบันด้วยอัตราประมาณ $5$ มิลลิเมตรต่อปี
+                  เนื่องจากแผ่นธรณียังคงเคลื่อนที่เข้าหากัน</p>
+              </div>
+            </div>
+          </div>
+          <div class="figure">
+            <img src="images/himalaya.png" alt="การก่อตัวของเทือกเขาหิมาลัย">
+            <div class="figure-caption">การก่อตัวของเทือกเขาหิมาลัยจากการชนกันของแผ่นธรณีสองแผ่น</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rock Structures -->
+      <div class="content-card fade-in">
+        <h3>
+          <div class="card-icon">🪨</div> โครงสร้างทางธรณีอื่น ๆ ที่เกิดจากการเคลื่อนที่ของแผ่นธรณี
+        </h3>
+        <p>นอกจากธรณีสัณฐานบริเวณแนวรอยต่อของแผ่นธรณีแล้ว การเคลื่อนที่ของแผ่นธรณียังทำให้เกิดการเปลี่ยนลักษณะของชั้นหิน
+          เกิดเป็นโครงสร้างทางธรณีแบบต่าง ๆ ได้แก่:</p>
+        <div class="two-col">
+          <div class="info-box blue">
+            <div class="info-box-icon">〜</div>
+            <div class="info-box-content">
+              <div class="info-box-title">รอยคดโค้งหรือชั้นหินคดโค้ง (Fold)</div>
+              <p>เกิดจากแรงอัดที่มากระทำต่อชั้นหิน ทำให้ชั้นหินโก่งงอ คดโค้ง เปลี่ยนรูปร่างไปจากเดิม
+                พบได้ทั้งในบริเวณแนวรอยต่อของแผ่นธรณีและภายในแผ่นธรณีที่ผลกระทบของแรงส่งไปถึง</p>
+              <p style="margin:0;font-size:0.85rem;color:var(--text-muted)">ตัวอย่าง: รอยคดโค้งบ่อดินขุด อ.พัฒนานิคม
+                จ.ลพบุรี</p>
+            </div>
+          </div>
+          <div class="info-box orange">
+            <div class="info-box-icon">⚡</div>
+            <div class="info-box-content">
+              <div class="info-box-title">รอยเลื่อน (Fault)</div>
+              <p>เกิดจากแรงดึง แรงอัด หรือแรงเฉือนที่มากระทำต่อชั้นหิน ทำให้ชั้นหินแตกและเลื่อนตัวในแนวต่าง ๆ
+                เกิดได้ทั้งในบริเวณแนวรอยต่อและภายในแผ่นธรณี</p>
+              <p style="margin:0;font-size:0.85rem;color:var(--text-muted)">ตัวอย่าง: รอยเลื่อน เมืองมิริ ประเทศมาเลเซีย
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="info-box green" style="margin-bottom:0">
+          <div class="info-box-icon">🌋</div>
+          <div class="info-box-content">
+            <div class="info-box-title">ผลที่สำคัญอื่น ๆ จากการเคลื่อนที่ของแผ่นธรณี</div>
+            <p style="margin:0">การเคลื่อนที่ของแผ่นธรณียังทำให้เกิดปรากฏการณ์ทางธรณีที่สำคัญ เช่น
+              <strong>แผ่นดินไหว</strong> และ <strong>ภูเขาไฟระเบิด</strong> ซึ่งมักเกิดบริเวณแนวรอยต่อของแผ่นธรณี</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= SUMMARY ======= -->
+  <section id="summary">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">📋 สรุป</div>
+        <h2>สรุปเนื้อหาบทที่ 6</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- Summary Timeline -->
+      <div class="content-card fade-in">
+        <h3>
+          <div class="card-icon">📖</div> พัฒนาการของทฤษฎีการแปรสัณฐานของแผ่นธรณี
+        </h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot">🌍</div>
+            <div class="timeline-content">
+              <h4>ทฤษฎีทวีปเลื่อน (Alfred Wegener, พ.ศ. 2455)</h4>
+              <p>เสนอว่าทวีปทั้งหมดเคยรวมกันเป็นพันเจีย (Pangaea) โดยมีหลักฐาน: รูปร่างขอบทวีป, ซากดึกดำบรรพ์,
+                กลุ่มหินและเทือกเขา, ร่องรอยธารน้ำแข็งบรรพกาล</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot">🌊</div>
+            <div class="timeline-content">
+              <h4>ทฤษฎีการแผ่ขยายพื้นสมุทร (Harry Hess)</h4>
+              <p>พบว่าพื้นมหาสมุทรขยายตัวจากสันเขากลางสมุทร มีหลักฐานจาก: ภาวะแม่เหล็กบรรพกาล, อายุหินบะซอลต์,
+                การค้นพบสันเขากลางสมุทรและร่องลึกก้นสมุทร</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot">🌐</div>
+            <div class="timeline-content">
+              <h4>ทฤษฎีการแปรสัณฐานของแผ่นธรณี (Plate Tectonics)</h4>
+              <p>รวบรวมทุกหลักฐานและทฤษฎี อธิบายว่าวงจรการพาความร้อนในเนื้อโลกเป็นกลไกขับเคลื่อนแผ่นธรณี
+                ส่งผลให้เกิดธรณีสัณฐาน โครงสร้างทางธรณี และภัยพิบัติต่าง ๆ</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="summary-grid fade-in">
+        <div class="summary-item">
+          <div class="summary-item-icon">🦴</div>
+          <h4>หลักฐานทวีปเลื่อน</h4>
+          <p>รูปร่างขอบทวีป, ซากดึกดำบรรพ์, กลุ่มหิน-เทือกเขา, ธารน้ำแข็งบรรพกาล</p>
+        </div>
+        <div class="summary-item">
+          <div class="summary-item-icon">🧲</div>
+          <h4>หลักฐานพื้นสมุทร</h4>
+          <p>ภาวะแม่เหล็กบรรพกาล, อายุหินบะซอลต์, สันเขากลางสมุทร, ร่องลึกก้นสมุทร</p>
+        </div>
+        <div class="summary-item">
+          <div class="summary-item-icon">♨️</div>
+          <h4>กลไกขับเคลื่อน</h4>
+          <p>วงจรการพาความร้อน (Convection Cell) ในเนื้อโลก</p>
+        </div>
+        <div class="summary-item">
+          <div class="summary-item-icon">⛰️</div>
+          <h4>ผลจากการเคลื่อนที่</h4>
+          <p>สันเขากลางสมุทร, หุบเขาทรุด, เทือกเขา, ร่องลึก, ภูเขาไฟ, แผ่นดินไหว</p>
+        </div>
+      </div>
+
+      <!-- Summary Table -->
+      <div class="content-card fade-in" style="margin-top:1.5rem">
+        <h3>
+          <div class="card-icon">📊</div> สรุปรูปแบบแนวรอยต่อของแผ่นธรณีและผลจากการเคลื่อนที่
+        </h3>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>รูปแบบแนวรอยต่อ</th>
+                <th>กระบวนการทางธรณี</th>
+                <th>ธรณีสัณฐาน/โครงสร้างทางธรณี</th>
+                <th>ตัวอย่างสถานที่</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>แนวแผ่นธรณีแยกตัว</strong><br><small>Divergent</small></td>
+                <td>แมกมาแทรกดันขึ้น ทำให้แผ่นธรณีโก่งตัวและยืดออก</td>
+                <td>สันเขากลางสมุทร<br>หุบเขาทรุด</td>
+                <td>ทะเลแดง, หุบเขาทรุดแอฟริกาตะวันออก, สันเขากลางมหาสมุทรแอตแลนติก</td>
+              </tr>
+              <tr>
+                <td><strong>แนวแผ่นธรณีเคลื่อนหากัน</strong><br><small>Convergent (Ocean-Ocean)</small></td>
+                <td>แผ่นมหาสมุทรหนาแน่นกว่ามุดลง เกิดเขตมุดตัว แมกมาพุ่งขึ้น</td>
+                <td>หมู่เกาะภูเขาไฟรูปโค้ง<br>ร่องลึกก้นสมุทร</td>
+                <td>ญี่ปุ่น, มาเรียนา, อินโดนีเซีย</td>
+              </tr>
+              <tr>
+                <td><strong>แนวแผ่นธรณีเคลื่อนหากัน</strong><br><small>Convergent (Ocean-Continent)</small></td>
+                <td>แผ่นมหาสมุทรมุดลงใต้แผ่นทวีป เกิดเขตมุดตัว</td>
+                <td>ร่องลึกก้นสมุทร<br>แนวภูเขาไฟชายฝั่ง</td>
+                <td>เทือกเขาแอนดีส, ร่องลึกก้นสมุทรเปรู-ชิลี</td>
+              </tr>
+              <tr>
+                <td><strong>แนวแผ่นธรณีเคลื่อนหากัน</strong><br><small>Convergent (Continent-Continent)</small></td>
+                <td>แผ่นทวีปชนกัน ไม่มีการมุดตัว เปลือกโลกโก่งตัวขึ้น</td>
+                <td>แนวเทือกเขาสูง</td>
+                <td>เทือกเขาหิมาลัย</td>
+              </tr>
+              <tr>
+                <td><strong>แนวแผ่นธรณีเคลื่อนผ่านกัน</strong><br><small>Transform</small></td>
+                <td>แผ่นธรณีสองแผ่นเคลื่อนที่ผ่านกันในแนวราบ</td>
+                <td>แนวรอยเลื่อนขนาดใหญ่</td>
+                <td>รอยเลื่อนซานแอนเดรียส, รอยเลื่อนอัลไพน์</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= QUIZ ======= -->
+  <section id="quiz">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">✏️ แบบทดสอบ</div>
+        <h2>ทดสอบความรู้ของคุณ</h2>
+        <p style="max-width:550px;margin:0.75rem auto 0;color:var(--text-muted)">เลือกชุดแบบทดสอบ ตอบครั้งละ 1 ข้อ
+          พร้อมเฉลยอธิบายอย่างละเอียด</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="quiz-container">
+        <!-- Set Selector -->
+        <div class="quiz-selector">
+          <button class="quiz-select-btn active">📝 ชุดที่ 1 (10 ข้อ)</button>
+          <button class="quiz-select-btn">📝 ชุดที่ 2 (10 ข้อ)</button>
+        </div>
+
+        <!-- Quiz Main -->
+        <div id="quizMain">
+          <div class="quiz-progress-bar-wrap">
+            <div class="quiz-progress-bar" id="quizProgressBar" style="width:0%"></div>
+          </div>
+          <div class="quiz-counter" id="quizCounter">ข้อ 1 / 10</div>
+
+          <div class="quiz-card">
+            <div class="quiz-q-num" id="quizQNum">ข้อที่ 1</div>
+            <div class="quiz-question" id="quizQuestion"></div>
+            <div class="quiz-options" id="quizOptions"></div>
+            <div class="quiz-feedback" id="quizFeedback"></div>
+            <div class="quiz-nav">
+              <button class="quiz-btn quiz-btn-check" id="checkBtn" disabled>✅ ตรวจคำตอบ</button>
+              <button class="quiz-btn quiz-btn-next" id="nextBtn" style="display:none">ข้อถัดไป →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Score Card -->
+        <div class="quiz-card quiz-score-card" id="quizScore">
+          <div class="quiz-progress-bar-wrap" style="margin-bottom:1.5rem">
+            <div class="quiz-progress-bar" id="quizProgressBar2" style="width:100%"></div>
+          </div>
+          <div style="font-size:2.5rem;margin-bottom:0.5rem">🎓</div>
+          <div class="quiz-score-circle">
+            <span id="scoreNum">0/10</span>
+            <small id="scorePct">0%</small>
+          </div>
+          <div class="quiz-score-msg" id="scoreMsg"></div>
+          <div class="quiz-score-sub">คะแนนของคุณ</div>
+          <button class="quiz-restart-btn" id="restartBtn">🔄 ทำแบบทดสอบอีกครั้ง</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">🌍</div>
+      <h3>การแปรสัณฐานของแผ่นธรณี (Plate Tectonics)</h3>
+      <p>วิชาวิทยาศาสตร์โลกและอวกาศ | ระดับชั้นมัธยมศึกษาปีที่ 4–6</p>
+      <hr class="footer-divider">
+      <p style="font-size:0.9rem;color:rgba(255,255,255,0.8)">จัดทำโดย <strong style="color:white">ครูสุวรรณษา
+          เดชรักษา</strong></p>
+      <p>อ้างอิงเนื้อหาจาก: หนังสือเรียนวิทยาศาสตร์โลกและอวกาศ ม.6 บทที่ 6</p>
+      <p style="margin-top:0.5rem;font-size:0.8rem;color:rgba(255,255,255,0.5)">สื่อการเรียนการสอนนี้จัดทำเพื่อการศึกษา
+      </p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTop" aria-label="กลับด้านบน" title="กลับด้านบน">▲</button>
+
+  <script src="js/simulations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
