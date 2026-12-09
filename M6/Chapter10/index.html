@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>บทที่ 10 ข้อมูลสารสนเทศทางอุตุนิยมวิทยากับการใช้ประโยชน์ | วิทยาศาสตร์โลกและอวกาศ ม.4–ม.6</title>
+  <meta name="description" content="สื่อการเรียนรู้แบบโต้ตอบ วิชาวิทยาศาสตร์โลกและอวกาศ ม.4–ม.6 บทที่ 10 ข้อมูลสารสนเทศทางอุตุนิยมวิทยากับการใช้ประโยชน์ พร้อมแบบจำลองสถานีตรวจอากาศ แผนที่อากาศผิวพื้น ดาวเทียม เรดาร์ และแบบทดสอบ 2 ชุด">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Prompt:wght@500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- KaTeX CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <div id="read-progress" aria-hidden="true"></div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#intro" class="brand">
+        <span class="brand-badge">บ10</span>
+        <span class="brand-text">
+          <span class="brand-title">ข้อมูลสารสนเทศทางอุตุนิยมวิทยา</span>
+          <span class="brand-sub">วิทยาศาสตร์โลกและอวกาศ ม.4–ม.6</span>
+        </span>
+      </a>
+
+      <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav">
+        ☰ เมนูบทเรียน
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="เมนูหลักบทเรียน">
+        <a href="#intro" class="nav-link">บทนำ</a>
+        <a href="#sec-surface-map" class="nav-link">10.1.1 แผนที่อากาศ</a>
+        <a href="#sec-other-data" class="nav-link">10.1.2 ดาวเทียม·เรดาร์·NWP</a>
+        <a href="#sec-applications" class="nav-link">10.2 การใช้ประโยชน์</a>
+        <a href="#sec-summary" class="nav-link">สรุปบทเรียน</a>
+        <a href="#sec-quiz" class="nav-link nav-cta">แบบทดสอบ (20 ข้อ)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero & Learning Objectives -->
+    <section id="intro" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="hero-badge">รายวิชาวิทยาศาสตร์โลกและอวกาศ • ชั้นมัธยมศึกษาตอนปลาย (ม.4–ม.6)</span>
+            <h1>บทที่ 10 ข้อมูลสารสนเทศทางอุตุนิยมวิทยากับการใช้ประโยชน์</h1>
+            <p class="section-lead">
+              สภาพลมฟ้าอากาศบนโลกมีการเปลี่ยนแปลงอยู่ตลอดเวลาและส่งผลต่อการดำรงชีวิตประจำวัน การเดินทาง การท่องเที่ยว และการประกอบอาชีพ ข้อมูลสารสนเทศทางอุตุนิยมวิทยาช่วยให้เราสามารถวิเคราะห์และคาดการณ์สภาพลมฟ้าอากาศที่จะเกิดขึ้นในอนาคต เพื่อวางแผนการใช้ชีวิตและเตรียมรับมือกับภัยธรรมชาติได้อย่างเหมาะสม
+            </p>
+            <div class="hero-actions">
+              <a href="#sim-station" class="btn btn-primary">ทดลองจำลองสถานีตรวจอากาศ</a>
+              <a href="#sim-map" class="btn btn-outline">สำรวจแผนที่อากาศผิวพื้น</a>
+              <a href="#sec-quiz" class="btn btn-accent">ทำแบบทดสอบ 2 ชุด</a>
+            </div>
+          </div>
+
+          <aside class="objectives-card" aria-label="จุดประสงค์การเรียนรู้">
+            <h3>🎯 จุดประสงค์การเรียนรู้ (ตามหลักสูตร สสวท.)</h3>
+            <ul class="objectives-list">
+              <li>
+                <span class="obj-num">1</span>
+                <span>วิเคราะห์และแปลความหมายสัญลักษณ์แสดงสภาพลมฟ้าอากาศบริเวณกว้างบนแผนที่อากาศผิวพื้น และระบุสภาพลมฟ้าอากาศได้</span>
+              </li>
+              <li>
+                <span class="obj-num">2</span>
+                <span>อธิบายหลักการและการแปลความหมายจากภาพถ่ายดาวเทียมอุตุนิยมวิทยาในช่วงคลื่นแสงและช่วงคลื่นอินฟราเรดได้</span>
+              </li>
+              <li>
+                <span class="obj-num">3</span>
+                <span>วิเคราะห์และแปลความหมายข้อมูลเรดาร์ตรวจอากาศ ข้อมูลอากาศชั้นบน และแบบจำลองเชิงตัวเลขได้</span>
+              </li>
+              <li>
+                <span class="obj-num">4</span>
+                <span>นำข้อมูลสารสนเทศทางอุตุนิยมวิทยาและพยากรณ์อากาศมาวางแผนการดำเนินชีวิต การประกอบอาชีพ และการป้องกันภัยพิบัติได้</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+
+        <div class="quick-strip" aria-label="ทางลัดเข้าสู่เครื่องมือแบบโต้ตอบ">
+          <a href="#sim-station" class="quick-card">
+            <div class="quick-card-tag">Simulation 01</div>
+            <div class="quick-card-title">Station Model Decoder (ถอดรหัสสถานีผิวพื้น)</div>
+          </a>
+          <a href="#sim-map" class="quick-card">
+            <div class="quick-card-tag">Simulation 02</div>
+            <div class="quick-card-title">Surface Weather Map Explorer (สำรวจ Isobars &amp; Fronts)</div>
+          </a>
+          <a href="#sim-satrad" class="quick-card">
+            <div class="quick-card-tag">Simulation 03</div>
+            <div class="quick-card-title">Satellite &amp; Radar Switcher (VIS / IR / เรดาร์ PPI)</div>
+          </a>
+          <a href="#sec-quiz" class="quick-card">
+            <div class="quick-card-tag">Interactive Quiz</div>
+            <div class="quick-card-title">คลังแบบทดสอบวัดความรู้ 2 ชุด (20 ข้อ พร้อมเฉลย)</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">บทนำ • เครือข่ายตรวจวัดลมฟ้าอากาศทั่วโลก</span>
+          <h2>แหล่งที่มาของข้อมูลองค์ประกอบลมฟ้าอากาศ</h2>
+          <p class="section-lead">
+            การพยากรณ์อากาศอาศัยข้อมูลองค์ประกอบลมฟ้าอากาศที่เกิดขึ้นในอดีตจนถึงปัจจุบันเพื่อคาดการณ์สภาพลมฟ้าอากาศในอนาคต ยิ่งมีข้อมูลตรวจวัดครอบคลุมพื้นที่และระดับความสูงมากเท่าใด การพยากรณ์อากาศก็จะยิ่งมีความแม่นยำมากขึ้น
+          </p>
+        </div>
+
+        <p>
+          ข้อมูลจาก<strong>องค์การอุตุนิยมวิทยาโลก (World Meteorological Organization: WMO)</strong> ในปี พ.ศ. 2561 แสดงให้เห็นว่ามีการรวบรวมข้อมูลองค์ประกอบลมฟ้าอากาศจากแหล่งตรวจวัดทั่วโลกอย่างเป็นระบบและต่อเนื่อง ดังนี้
+        </p>
+
+        <div class="grid-4">
+          <div class="card card-accent-top">
+            <h4>สถานีผิวพื้น &amp; มหาสมุทร</h4>
+            <ul>
+              <li>สถานีตรวจอากาศผิวพื้น $\approx 10{,}000$ แห่ง</li>
+              <li>สถานีตรวจอากาศบนเรือ $\approx 7{,}000$ ลำ</li>
+              <li>ทุ่นลอยในมหาสมุทร $\approx 1{,}100$ แห่ง</li>
+            </ul>
+          </div>
+          <div class="card card-teal-top">
+            <h4>การตรวจอากาศชั้นบน</h4>
+            <ul>
+              <li>สถานีตรวจอากาศชั้นบน (Radiosonde) $\approx 1{,}000$ แห่ง</li>
+              <li>อุปกรณ์ตรวจวัดบนเครื่องบินพาณิชย์มากกว่า $3{,}000$ ลำ</li>
+            </ul>
+          </div>
+          <div class="card card-warm-top">
+            <h4>การสำรวจระยะไกล</h4>
+            <ul>
+              <li>สถานีเรดาร์ตรวจอากาศหลายร้อยแห่งทั่วโลก</li>
+              <li>ดาวเทียมอุตุนิยมวิทยาทั้งวงโคจรค้างฟ้าและวงโคจรขั้วโลก $66$ ดวง</li>
+            </ul>
+          </div>
+          <div class="card card-amber-top">
+            <h4>ผลลัพธ์สู่สารสนเทศ</h4>
+            <p>
+              นักอุตุนิยมวิทยานำข้อมูลทั้งหมดมาประมวลผลเป็น<strong>แผนที่อากาศชนิดต่าง ๆ ภาพถ่ายดาวเทียม ข้อมูลเรดาร์ตรวจอากาศ และแบบจำลองพยากรณ์อากาศเชิงตัวเลข</strong>
+            </p>
+          </div>
+        </div>
+
+        <figure class="figure-box">
+          <img src="./assets/images/wmo-observing-system.svg" alt="ระบบเครือข่ายตรวจวัดองค์ประกอบลมฟ้าอากาศทั่วโลกขององค์การอุตุนิยมวิทยาโลก">
+          <figcaption class="figure-caption">
+            รูปที่ 10.1 การตรวจวัดองค์ประกอบลมฟ้าอากาศจากแหล่งข้อมูลต่าง ๆ ทั่วโลกตามมาตรฐาน WMO (อ้างอิงหนังสือเรียน สสวท.)
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section 10.1.1 Surface Weather Maps -->
+    <section id="sec-surface-map" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">10.1 ข้อมูลและสารสนเทศทางอุตุนิยมวิทยา</span>
+          <h2>10.1.1 แผนที่อากาศผิวพื้น (Surface Weather Maps)</h2>
+          <p class="section-lead">
+            แผนที่อากาศผิวพื้นเป็นแผนที่ที่แสดงข้อมูลองค์ประกอบลมฟ้าอากาศ ณ พื้นผิวโลก ซึ่งได้จากการตรวจวัดของสถานีตรวจอากาศผิวพื้นหรือจากแบบจำลองพยากรณ์อากาศเชิงตัวเลข แล้วนำมาวิเคราะห์เป็นรูปแบบสัญลักษณ์บริเวณกว้าง
+          </p>
+        </div>
+
+        <h3>1. การอ่านและแปลความหมายสัญลักษณ์สถานีตรวจอากาศผิวพื้น (Station Model)</h3>
+        <p>
+          ข้อมูลองค์ประกอบลมฟ้าอากาศ ณ ตำแหน่งสถานีตรวจอากาศแต่ละแห่งจะถูกเขียนย่อด้วยรูปแบบมาตรฐานสากลของ WMO เพื่อให้บรรจุข้อมูลจำนวนมากลงในพื้นที่จำกัดบนแผนที่อากาศได้ ตำแหน่งของข้อมูลทุกตัวจะปรากฏ ณ <strong>ตำแหน่งเดิมเสมอ</strong> ยกเว้น <strong>ก้านแสดงทิศทางลม</strong> ที่จะหมุนเปลี่ยนทิศทางไปตามทิศที่ลมพัดเข้ามาในขณะตรวจวัด ทั้งนี้ในบางสถานีอาจแสดงข้อมูลไม่ครบทุกตำแหน่งขึ้นอยู่กับสภาพอากาศที่ตรวจวัดได้จริง
+        </p>
+
+        <figure class="figure-box">
+          <img src="./assets/images/station-model-anatomy.svg" alt="ตัวอย่างสัญลักษณ์แสดงข้อมูลองค์ประกอบลมฟ้าอากาศจากสถานีตรวจอากาศผิวพื้น">
+          <figcaption class="figure-caption">
+            รูปที่ 10.2 ตัวอย่างสัญลักษณ์แสดงข้อมูลองค์ประกอบลมฟ้าอากาศจากสถานีตรวจอากาศผิวพื้น (อ้างอิง สสวท. หน้า 249)
+          </figcaption>
+        </figure>
+
+        <figure class="figure-box">
+          <img src="./assets/images/wmo-cloud-wind-chart.svg" alt="ตารางสัญลักษณ์มาตรฐาน WMO ปริมาณเมฆปกคลุม ขนนกแสดงความเร็วลม และสภาพอากาศปัจจุบัน">
+          <figcaption class="figure-caption">
+            ตารางสัญลักษณ์มาตรฐาน WMO สำหรับสัดส่วนเมฆปกคลุมท้องฟ้า ($\text{Oktas}$), ขนนกแสดงความเร็วลม ($\text{knots}$) และสภาพลมฟ้าอากาศปัจจุบัน
+          </figcaption>
+        </figure>
+
+        <div class="grid-2">
+          <div class="card">
+            <h4>หลักการถอดรหัสความกดอากาศ 3 หลัก (WMO)</h4>
+            <p>บนแผนที่อากาศผิวพื้น ความกดอากาศที่ระดับน้ำทะเล ($P_0$) ในหน่วย $\text{hPa}$ จะแสดงเป็นเลขรหัส 3 หลักของหลักสิบ หลักหน่วย และทศนิยมตำแหน่งที่ 1 (ตัดจุดทศนิยมออก) โดยมีเกณฑ์การเติมตัวเลขด้านหน้าดังนี้:</p>
+            <ul>
+              <li><strong>ถ้าเลขตัวแรกอยู่ระหว่าง $0$ ถึง $4$</strong> ให้เติมเลข <code>10</code> ด้านหน้า แล้วใส่จุดทศนิยมก่อนเลขตัวสุดท้าย เช่น <code>124</code> $\rightarrow 1012.4\text{ hPa}$, <code>028</code> $\rightarrow 1002.8\text{ hPa}$</li>
+              <li><strong>ถ้าเลขตัวแรกอยู่ระหว่าง $5$ ถึง $9$</strong> ให้เติมเลข <code>9</code> ด้านหน้า แล้วใส่จุดทศนิยมก่อนเลขตัวสุดท้าย เช่น <code>998</code> $\rightarrow 999.8\text{ hPa}$ (ดังรูป 10.2), <code>865</code> $\rightarrow 986.5\text{ hPa}$</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h4>หลักการอ่านขนนกแสดงทิศทางและอัตราเร็วลม</h4>
+            <p>ก้านลมทำหน้าที่ชี้ไปยัง<strong>ทิศทางที่ลมพัดมา (ต้นทางลม)</strong> ไม่ใช่ทิศทางที่ลมพัดไป ตัวอย่างเช่น ก้านลมชี้ลงไปทางทิศตะวันออกเฉียงใต้ค่อนใต้ ($\text{SSE}$, มุม $155^\circ$) หมายถึง <strong>ลมพัดมาจากทิศ $\text{SSE}$</strong> มุ่งไปทางทิศ $\text{NNW}$</p>
+            <ul>
+              <li><strong>ธงสามเหลี่ยมทึบ (Pennant):</strong> แทนอัตราเร็วลม $50\text{ knots}$</li>
+              <li><strong>ขีดยาว (Full Barb):</strong> แทนอัตราเร็วลม $10\text{ knots}$</li>
+              <li><strong>ขีดสั้น (Half Barb):</strong> แทนอัตราเร็วลม $5\text{ knots}$ (อยู่ด้านในสุด)</li>
+              <li><strong>วงกลมซ้อน 2 วง (Calm):</strong> ลมสงบ อัตราเร็วลม $0\text{ knots}$</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Formulas: Sea-level Pressure, Wind Speed Conversion, UTC -->
+        <div class="formula-card">
+          <div class="formula-header">
+            <span class="formula-title">สมการปรับแก้ความกดอากาศสู่ระดับน้ำทะเล (Hypsometric Reduction)</span>
+            <span class="formula-tag">ความรู้เพิ่มเติม หน้า 250</span>
+          </div>
+          <p>
+            เนื่องจากสถานีตรวจอากาศแต่ละแห่งตั้งอยู่ที่ระดับความสูงเหนือระดับน้ำทะเลต่างกัน ความกดอากาศที่วัดได้จริง ณ สถานีจึงลดลงตามความสูง นักอุตุนิยมวิทยาจึงต้องแปลงค่าความกดอากาศทุกสถานีให้เป็น<strong>ความกดอากาศที่ระดับน้ำทะเล</strong> ก่อนลากเส้นความกดอากาศเท่า เพื่อให้เปรียบเทียบการเคลื่อนที่ของอากาศได้อย่างถูกต้อง:
+          </p>
+          <div class="formula-math">
+            $$P_0 = P \cdot \exp\left(\frac{g \cdot h}{R_d \cdot \bar{T}}\right)$$
+          </div>
+          <div class="table-wrap">
+            <table class="var-table">
+              <thead>
+                <tr>
+                  <th>สัญลักษณ์ / ตัวแปร</th>
+                  <th>ความหมายทางกายภาพ</th>
+                  <th>หน่วย SI / หน่วยมาตรฐาน</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>$P_0$</td>
+                  <td>ความกดอากาศที่ปรับเทียบสู่ระดับน้ำทะเลปานกลาง</td>
+                  <td>$\text{Pa}$ หรือ $\text{hPa}$ ($1\text{ hPa} = 100\text{ Pa}$)</td>
+                </tr>
+                <tr>
+                  <td>$P$</td>
+                  <td>ความกดอากาศที่ตรวจวัดได้จริง ณ ความสูงของสถานี</td>
+                  <td>$\text{Pa}$ หรือ $\text{hPa}$</td>
+                </tr>
+                <tr>
+                  <td>$g$</td>
+                  <td>ความเร่งเนื่องจากแรงโน้มถ่วงของโลก ($\approx 9.81$)</td>
+                  <td>$\text{m/s}^2$</td>
+                </tr>
+                <tr>
+                  <td>$h$</td>
+                  <td>ระดับความสูงของสถานีตรวจอากาศเหนือระดับน้ำทะเล</td>
+                  <td>$\text{m}$</td>
+                </tr>
+                <tr>
+                  <td>$R_d$</td>
+                  <td>ค่าคงตัวแก๊สจำเพาะของอากาศแห้ง ($\approx 287.05$)</td>
+                  <td>$\text{J}/(\text{kg}\cdot\text{K})$</td>
+                </tr>
+                <tr>
+                  <td>$\bar{T}$</td>
+                  <td>อุณหภูมิสัมบูรณ์เฉลี่ยของชั้นอากาศสมมติระหว่างสถานีกับระดับน้ำทะเล</td>
+                  <td>$\text{K}$ ($T(\text{K}) = T({}^\circ\text{C}) + 273.15$)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="formula-card">
+            <div class="formula-header">
+              <span class="formula-title">การแปลงหน่วยอัตราเร็วลม</span>
+              <span class="formula-tag">มาตรฐานการเดินเรือและการบิน</span>
+            </div>
+            <div class="formula-math">
+              $$1\text{ knot} = \frac{1{,}852\text{ m}}{3{,}600\text{ s}} \approx 0.5144\text{ m/s} = 1.852\text{ km/h}$$
+            </div>
+            <div class="table-wrap">
+              <table class="var-table">
+                <thead>
+                  <tr>
+                    <th>ตัวแปร / หน่วย</th>
+                    <th>ความหมาย</th>
+                    <th>หน่วย SI</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>$|\overset{\rightharpoonup}{v}|$</td>
+                    <td>ขนาดของเวกเตอร์ความเร็วลม (อัตราเร็วลม)</td>
+                    <td>$\text{m/s}$</td>
+                  </tr>
+                  <tr>
+                    <td>$1\text{ knot}$</td>
+                    <td>$1$ ไมล์ทะเลต่อชั่วโมง ($1\text{ NM/h}$)</td>
+                    <td>$\approx 0.5144\text{ m/s}$</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="formula-card">
+            <div class="formula-header">
+              <span class="formula-title">การแปลงเวลาสากลเชิงพิกัด ($\text{UTC}$) เป็นเวลาประเทศไทย</span>
+              <span class="formula-tag">ความรู้เพิ่มเติม หน้า 251</span>
+            </div>
+            <div class="formula-math">
+              $$t_{\text{TH}} = \left(t_{\text{UTC}} + 7\text{ h}\right) \bmod 24\text{ h}$$
+            </div>
+            <div class="table-wrap">
+              <table class="var-table">
+                <thead>
+                  <tr>
+                    <th>ตัวแปร</th>
+                    <th>ความหมาย</th>
+                    <th>หน่วย / เขตเวลา</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>$t_{\text{UTC}}$</td>
+                    <td>เวลาสากลเชิงพิกัด (Coordinated Universal Time)</td>
+                    <td>$\text{h}$ (เช่น $06\text{ UTC}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$t_{\text{TH}}$</td>
+                    <td>เวลาท้องถิ่นประเทศไทย ($\text{ICT} = \text{UTC}+7$)</td>
+                    <td>$\text{h}$ (เช่น $06\text{ UTC} = 13.00\text{ น.}$)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="utc-widget">
+              <label for="utc-input">ลองเลื่อนเวลา $\text{UTC}$:</label>
+              <input id="utc-input" type="range" min="0" max="23" step="1" value="6">
+              <span id="utc-display" class="utc-badge">06:00 UTC</span>
+              <span>=</span>
+              <span id="th-time-display" class="utc-badge">13:00 น.</span>
+              <span id="utc-day-note" style="font-size:0.85rem;color:#475569;">(วันเดียวกัน)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Simulation 1: Station Model Decoder -->
+        <section id="sim-station" class="sim-panel" aria-labelledby="sim1-title">
+          <div class="sim-header">
+            <div>
+              <span class="sim-badge">Interactive Simulation 01 • HTML5 Canvas</span>
+              <h3 id="sim1-title">Interactive Station Model Decoder (เครื่องมือจำลองและถอดรหัสสถานีตรวจอากาศ)</h3>
+              <p style="margin:0;">ปรับค่าตัวแปรทางอุตุนิยมวิทยาหรือเลือกชุดข้อมูลตัวอย่างเพื่อดูการเปลี่ยนแปลงของสัญลักษณ์ตามมาตรฐาน WMO แบบเรียลไทม์</p>
+            </div>
+            <div class="pill-bar" role="group" aria-label="ชุดค่าตัวอย่างสถานีตรวจอากาศ">
+              <button type="button" class="pill-btn active" data-station-preset="textbook">ตัวอย่าง สสวท. (รูป 10.2)</button>
+              <button type="button" class="pill-btn" data-station-preset="summer">ฤดูร้อน (ร้อนจัด)</button>
+              <button type="button" class="pill-btn" data-station-preset="winter">ฤดูหนาว (ลมตะวันออกเฉียงเหนือ)</button>
+              <button type="button" class="pill-btn" data-station-preset="typhoon">ใกล้ศูนย์กลางพายุไต้ฝุ่น</button>
+            </div>
+          </div>
+
+          <div class="sim-grid">
+            <div class="sim-controls">
+              <div class="control-group">
+                <label class="control-label" for="st-temp">
+                  <span>อุณหภูมิอากาศ ($T$)</span>
+                  <span id="st-temp-val" class="val-pill">29 °C</span>
+                </label>
+                <input id="st-temp" type="range" min="-10" max="45" step="1" value="29">
+              </div>
+
+              <div class="control-group">
+                <label class="control-label" for="st-dew">
+                  <span>อุณหภูมิจุดน้ำค้าง ($T_d$)</span>
+                  <span id="st-dew-val" class="val-pill">20 °C</span>
+                </label>
+                <input id="st-dew" type="range" min="-15" max="35" step="1" value="20">
+              </div>
+
+              <div class="control-group">
+                <label class="control-label" for="st-pressure">
+                  <span>ความกดอากาศที่ระดับน้ำทะเล ($P_0$)</span>
+                  <span id="st-pressure-val" class="val-pill">999.8 hPa</span>
+                </label>
+                <input id="st-pressure" type="range" min="950.0" max="1045.0" step="0.1" value="999.8">
+              </div>
+
+              <div class="control-group">
+                <label class="control-label" for="st-cloud">
+                  <span>ปริมาณเมฆปกคลุมท้องฟ้า (Oktas)</span>
+                </label>
+                <select id="st-cloud">
+                  <option value="0">0/8 — ท้องฟ้าโปร่งไร้เมฆ</option>
+                  <option value="1">1/8 — เมฆเล็กน้อย</option>
+                  <option value="2">2/8 — เมฆบางส่วน</option>
+                  <option value="3">3/8 — เมฆโปร่ง</option>
+                  <option value="4">4/8 — ครึ่งท้องฟ้า</option>
+                  <option value="5">5/8 — เมฆปานกลาง</option>
+                  <option value="6">6/8 — เมฆเป็นส่วนมาก</option>
+                  <option value="7" selected>7/8 — เมฆมากเกือบเต็มฟ้า</option>
+                  <option value="8">8/8 — มืดครึ้มเต็มท้องฟ้า</option>
+                  <option value="9">9/8 (X) — ท้องฟ้าถูกบดบัง (หมอก/พายุ)</option>
+                </select>
+              </div>
+
+              <div class="control-group">
+                <label class="control-label" for="st-wind-dir">
+                  <span>ทิศทางลม (พัดมาจากทิศ)</span>
+                  <span id="st-wind-dir-val" class="val-pill">155° (SSE)</span>
+                </label>
+                <input id="st-wind-dir" type="range" min="0" max="355" step="5" value="155">
+              </div>
+
+              <div class="control-group">
+                <label class="control-label" for="st-wind-spd">
+                  <span>อัตราเร็วลม ($|\overset{\rightharpoonup}{v}|$)</span>
+                  <span id="st-wind-spd-val" class="val-pill">15 knots</span>
+                </label>
+                <input id="st-wind-spd" type="range" min="0" max="85" step="5" value="15">
+              </div>
+
+              <div class="control-group">
+                <label class="control-label" for="st-wx"><span>สภาพลมฟ้าอากาศปัจจุบัน</span></label>
+                <select id="st-wx">
+                  <option value="none">ไม่มีปรากฏการณ์พิเศษ</option>
+                  <option value="mist">หมอกน้ำค้าง / ฟ้าหลัว (=)</option>
+                  <option value="fog">หมอกหนา (≡)</option>
+                  <option value="drizzle">ฝนละออง</option>
+                  <option value="rain">ฝนตกปานกลาง (••)</option>
+                  <option value="heavy_rain">ฝนตกหนัก (•••)</option>
+                  <option value="thunder" selected>พายุฝนฟ้าคะนอง (⚡)</option>
+                  <option value="snow">หิมะตก (*)</option>
+                  <option value="hail">ลูกเห็บตก (▲)</option>
+                </select>
+              </div>
+
+              <div class="grid-2" style="gap:0.6rem;">
+                <div class="control-group">
+                  <label class="control-label" for="st-tendency"><span>แนวโน้มความกดฯ</span></label>
+                  <select id="st-tendency">
+                    <option value="rising">เพิ่มขึ้นต่อเนื่อง</option>
+                    <option value="steady">คงที่</option>
+                    <option value="falling">ลดลงต่อเนื่อง</option>
+                    <option value="rise_fall" selected>เพิ่มแล้วลดลง</option>
+                    <option value="fall_rise">ลดแล้วเพิ่มขึ้น</option>
+                  </select>
+                </div>
+                <div class="control-group">
+                  <label class="control-label" for="st-past-wx"><span>อากาศที่ผ่านมา</span></label>
+                  <select id="st-past-wx">
+                    <option value="none">ไม่ระบุ</option>
+                    <option value="rain">ฝนตก</option>
+                    <option value="shower" selected>ฝนซู่ (Shower)</option>
+                    <option value="thunder">พายุฝนฟ้าคะนอง</option>
+                    <option value="fog">หมอก</option>
+                  </select>
+                </div>
+              </div>
+
+              <label class="checkbox-row">
+                <input id="st-show-guides" type="checkbox" checked>
+                <span>แสดงเส้นชี้กำกับตำแหน่งข้อมูล WMO</span>
+              </label>
+            </div>
+
+            <div>
+              <div class="canvas-stage">
+                <canvas id="sim-station-canvas" width="660" height="440" aria-label="แผนภาพจำลองสัญลักษณ์สถานีตรวจอากาศผิวพื้น"></canvas>
+              </div>
+              <div id="st-readout" class="sim-readout" aria-live="polite"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Synoptic Symbols -->
+        <h3>2. สัญลักษณ์แสดงสภาพลมฟ้าอากาศบริเวณกว้างบนแผนที่อากาศผิวพื้น</h3>
+        <p>
+          เมื่อรวบรวมข้อมูลจากสถานีตรวจอากาศผิวพื้นจำนวนมากมาวิเคราะห์พร้อมกับภาพถ่ายดาวเทียม นักอุตุนิยมวิทยาจะเขียนสัญลักษณ์แสดงสภาพลมฟ้าอากาศบริเวณกว้าง ครอบคลุมระดับประเทศ ภูมิภาค และทวีป ได้แก่ <strong>เส้นความกดอากาศเท่า (Isobars), บริเวณความกดอากาศสูง ($H$), หย่อมความกดอากาศต่ำ ($L$), พายุหมุนเขตร้อน, แนวปะทะอากาศ (Weather Fronts) และร่องความกดอากาศต่ำ (Trough)</strong>
+        </p>
+
+        <figure class="figure-box">
+          <img src="./assets/images/synoptic-symbols-thailand.svg" alt="สัญลักษณ์แสดงสภาพลมฟ้าอากาศบริเวณกว้าง หย่อม H หย่อม L เส้นความกดอากาศเท่า ร่องความกดอากาศต่ำ และพายุหมุนเขตร้อน">
+          <figcaption class="figure-caption">
+            สัญลักษณ์แสดงความกดอากาศ เส้นความกดอากาศเท่า ร่องความกดอากาศต่ำ และพายุหมุนเขตร้อนบนแผนที่อากาศผิวพื้น
+          </figcaption>
+        </figure>
+
+        <!-- Pressure Gradient Force Equation -->
+        <div class="formula-card">
+          <div class="formula-header">
+            <span class="formula-title">ความสัมพันธ์ระหว่างระยะห่างเส้น Isobars กับแรงความชันความกดอากาศและความเร็วลม</span>
+            <span class="formula-tag">พลศาสตร์ลมผิวพื้น</span>
+          </div>
+          <p>
+            อากาศเคลื่อนที่จากบริเวณที่มีความกดอากาศสูงไปยังบริเวณที่มีความกดอากาศต่ำกว่าเนื่องจาก<strong>แรงความชันความกดอากาศ ($\overset{\rightharpoonup}{F}_P$)</strong> บริเวณที่เส้นความกดอากาศเท่าอยู่<strong>ชิดกัน</strong> แสดงว่าความกดอากาศเปลี่ยนแปลงเร็วในระยะทางสั้น ทำให้แรงความชันความกดอากาศมีค่ามากและ<strong>ลมมีกำลังแรง</strong> ส่วนบริเวณที่เส้นความกดอากาศเท่าอยู่<strong>ห่างกัน</strong> ลมจะมีกำลังอ่อน:
+          </p>
+          <div class="formula-math">
+            $$\overset{\rightharpoonup}{F}_P = -\frac{1}{\rho}\overset{\rightharpoonup}{\nabla} P \qquad \Longrightarrow \qquad |\overset{\rightharpoonup}{F}_P| = \frac{1}{\rho}\frac{\Delta P}{\Delta n}$$
+          </div>
+          <div class="table-wrap">
+            <table class="var-table">
+              <thead>
+                <tr>
+                  <th>สัญลักษณ์ / ตัวแปร</th>
+                  <th>ความหมายทางกายภาพ</th>
+                  <th>หน่วย SI</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>$\overset{\rightharpoonup}{F}_P$</td>
+                  <td>แรงความชันความกดอากาศต่อหนึ่งหน่วยมวล (ชี้จากความกดอากาศสูงไปต่ำ ตั้งฉากกับเส้น Isobars)</td>
+                  <td>$\text{N/kg}$ หรือ $\text{m/s}^2$</td>
+                </tr>
+                <tr>
+                  <td>$\rho$</td>
+                  <td>ความหนาแน่นของอากาศ (ใกล้ผิวโลก $\approx 1.225$)</td>
+                  <td>$\text{kg/m}^3$</td>
+                </tr>
+                <tr>
+                  <td>$\overset{\rightharpoonup}{\nabla} P$</td>
+                  <td>เกรเดียนต์ของความกดอากาศ (อัตราการเปลี่ยนแปลงความกดอากาศเชิงเวกเตอร์ในแนวราบ)</td>
+                  <td>$\text{Pa/m}$</td>
+                </tr>
+                <tr>
+                  <td>$\Delta P$</td>
+                  <td>ผลต่างความกดอากาศระหว่างเส้น Isobars ที่อยู่ถัดกัน (โดยทั่วไป $\Delta P = 2\text{ hPa} = 200\text{ Pa}$)</td>
+                  <td>$\text{Pa}$</td>
+                </tr>
+                <tr>
+                  <td>$\Delta n$</td>
+                  <td>ระยะทางตั้งฉากระหว่างเส้นความกดอากาศเท่าบนพื้นผิวโลก</td>
+                  <td>$\text{m}$</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Weather Fronts & Japan Case Study -->
+        <h3>3. แนวปะทะอากาศ (Weather Fronts) และกรณีศึกษาประเทศญี่ปุ่น</h3>
+        <p>
+          เมื่อมวลอากาศตั้งแต่ $2$ ก้อนขึ้นไปที่มีอุณหภูมิและความชื้นแตกต่างกันอย่างชัดเจนเคลื่อนที่เข้าปะทะกัน จะเกิดเขตเปลี่ยนผ่านที่เรียกว่า <strong>แนวปะทะอากาศ (Weather Front)</strong> ซึ่งพบได้บ่อยบริเวณประเทศญี่ปุ่น (อ้างอิงรูป 10.6 สสวท. วันที่ 12 กันยายน พ.ศ. 2560 เวลา $17.00\text{ น.}$) เนื่องจากมวลอากาศเย็นแห้งจากทวีปเอเชียมาปะทะกับมวลอากาศอุ่นชื้นจากมหาสมุทรแปซิฟิก
+        </p>
+
+        <figure class="figure-box">
+          <img src="./assets/images/weather-fronts-diagram.svg" alt="แนวปะทะอากาศทั้ง 4 ชนิดตามมาตรฐาน WMO พร้อมแผนภาพภาคตัดขวาง">
+          <figcaption class="figure-caption">
+            สัญลักษณ์มาตรฐาน WMO และภาคตัดขวางของแนวปะทะอากาศเย็น อากาศอุ่น แนวปะทะคงที่ และแนวปะทะรวม
+          </figcaption>
+        </figure>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ชนิดแนวปะทะอากาศ</th>
+                <th>สัญลักษณ์บนแผนที่</th>
+                <th>กลไกการเกิดและลักษณะสภาพอากาศ</th>
+                <th>การเปลี่ยนแปลงอุณหภูมิหลังแนวปะทะผ่าน</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>แนวปะทะอากาศเย็น</strong><br>(Cold Front)</td>
+                <td>เส้นสีน้ำเงินพร้อมสามเหลี่ยมสีน้ำเงินชี้ไปตามทิศเคลื่อนที่</td>
+                <td>มวลอากาศเย็นที่หนาแน่นกว่ามุดแทรกใต้และดันอากาศอุ่นยกตัวอย่างรวดเร็ว เกิดเมฆคิวมูโลนิมบัส (เมฆก่อตัวแนวตั้ง) ส่งผลให้เกิด<strong>ลมพัดแรง พายุฝนฟ้าคะนอง ฝนตกหนัก และอาจมีหิมะตก</strong> (เช่น ทางตอนใต้ของญี่ปุ่นในรูป 10.6)</td>
+                <td><strong>อุณหภูมิลดลง</strong> อากาศแห้งและเย็นขึ้น</td>
+              </tr>
+              <tr>
+                <td><strong>แนวปะทะอากาศอุ่น</strong><br>(Warm Front)</td>
+                <td>เส้นสีแดงพร้อมครึ่งวงกลมสีแดงชี้ไปตามทิศเคลื่อนที่</td>
+                <td>มวลอากาศอุ่นไหลเลื่อนขึ้นทับเหนือมวลอากาศเย็นอย่างช้า ๆ ในแนวลาดชันน้อย เกิดเมฆแผ่นแผ่กว้าง (Ci $\rightarrow$ As $\rightarrow$ Ns) ส่งผลให้เกิด<strong>ลมแรง ฝนตกพรำ ๆ หรือหิมะตกเป็นบริเวณกว้างและต่อเนื่องยาวนาน</strong> (เช่น ทางตอนเหนือของญี่ปุ่นในรูป 10.6)</td>
+                <td><strong>อุณหภูมิสูงขึ้น</strong> อากาศอุ่นและชื้นขึ้น</td>
+              </tr>
+              <tr>
+                <td><strong>แนวปะทะอากาศคงที่</strong><br>(Stationary Front)</td>
+                <td>สามเหลี่ยมสีน้ำเงินและครึ่งวงกลมสีแดงสลับฝั่งตรงข้ามกัน</td>
+                <td>มวลอากาศเย็นและอุ่นปะทะกันแต่ต่างฝ่ายต่างไม่มีกำลังผลักดันให้อีกฝ่ายถอย เกิดเมฆปกคลุมและฝนตกต่อเนื่องยาวนานหลายวันตามแนวปะทะ</td>
+                <td>อุณหภูมิเปลี่ยนแปลงน้อยจนกว่าจะแปรเปลี่ยนเป็นแนวปะทะอุ่นหรือเย็น</td>
+              </tr>
+              <tr>
+                <td><strong>แนวปะทะอากาศรวม</strong><br>(Occluded Front)</td>
+                <td>เส้นสีม่วงพร้อมสามเหลี่ยมสลับครึ่งวงกลมชี้ไปฝั่งเดียวกัน</td>
+                <td>แนวปะทะอากาศเย็นเคลื่อนที่เร็วกว่าจนไล่ตามทันแนวปะทะอากาศอุ่น ยกมวลอากาศอุ่นให้ลอยพ้นจากพื้นผิวโลก เกิดสภาพอากาศแปรปรวน มีเมฆมากและฝนตกหนักได้</td>
+                <td>มวลอากาศเย็นบริเวณผิวพื้นแทนที่ทั้งหมด</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Seasonal Patterns in Thailand & Typhoon Doksuri -->
+        <h3>4. การวิเคราะห์แผนที่อากาศผิวพื้นตามฤดูกาลของประเทศไทยและพายุหมุนเขตร้อน</h3>
+        <div class="grid-3">
+          <div class="card card-warm-top">
+            <h4>ฤดูร้อนของไทย (มี.ค.–พ.ค.)</h4>
+            <p>
+              <strong>สิ่งที่พบบนแผนที่ (รูป 10.3):</strong> ปรากฏสัญลักษณ์<strong>หย่อมความกดอากาศต่ำ ($L$)</strong> ปกคลุมประเทศไทยและบริเวณโดยรอบ บ่งชี้ว่าอากาศร้อนอบอ้าว ขณะเดียวกันเส้น Isobars รอบบริเวณความกดอากาศสูง ($H$) ทางตะวันออกของประเทศจีนมีลักษณะ<strong>คล้ายลิ่ม (Ridge)</strong> ยื่นลงมาทางประเทศไทย
+            </p>
+            <p>
+              <strong>ผลกระทบ:</strong> เมื่อมวลอากาศเย็นจากจีนแผ่ลงมาปะทะกับอากาศร้อนชื้นที่ปกคลุมไทย จะทำให้เกิด<strong>พายุฤดูร้อน ลมกระโชกแรง พายุฝนฟ้าคะนอง และอาจมีลูกเห็บตก</strong> ควรหลีกเลี่ยงที่โล่งแจ้ง ใต้ต้นไม้ใหญ่ ป้ายโฆษณาที่ไม่แข็งแรง และระวังฟ้าผ่า
+            </p>
+          </div>
+
+          <div class="card card-teal-top">
+            <h4>ฤดูฝนของไทย (พ.ค.–ต.ค.)</h4>
+            <p>
+              <strong>สิ่งที่พบบนแผนที่:</strong> ปรากฏสัญลักษณ์<strong>ร่องความกดอากาศต่ำ (Trough)</strong> พาดผ่านประเทศไทย และในบางช่วงอาจมี<strong>พายุหมุนเขตร้อน</strong>เคลื่อนที่จากทะเลจีนใต้เข้าสู่ชายฝั่งเวียดนามหรือไทย
+            </p>
+            <p>
+              <strong>กรณีศึกษาพายุไต้ฝุ่นทกซูรี (DOKSURI 1719 — รูป 10.5):</strong> วันที่ 14 ก.ย. 2560 เวลา $19.00\text{ น.}$ ศูนย์กลางความกดอากาศ $965\text{ hPa}$ เคลื่อนที่ทาง $\text{WNW}$ ด้วยอัตราเร็ว $12\text{ knots}$ ความเร็วลมสูงสุด $70\text{ knots}$ ทำให้เกาะไหหลำและเวียดนามเกิดคลื่นลมแรงและกัดเซาะชายฝั่ง ส่วนไทยมีฝนตกหนักเป็นบริเวณกว้างโดยเฉพาะภาคเหนือและอีสาน รวมถึงคลื่นลมแรงในอ่าวไทยและอันดามัน เสี่ยงน้ำท่วมและดินถล่ม
+            </p>
+          </div>
+
+          <div class="card card-cold-top">
+            <h4>ฤดูหนาวของไทย (ต.ค.–ก.พ.)</h4>
+            <p>
+              <strong>สิ่งที่พบบนแผนที่ (รูป 10.4):</strong> ปรากฏบริเวณความกดอากาศสูง ($H$) กำลังแรงจากประเทศจีน โดยมี<strong>เส้นความกดอากาศเท่าอยู่ชิดกันมากและแผ่เป็นแนวลงมาปกคลุมประเทศไทย</strong>
+            </p>
+            <p>
+              <strong>ผลกระทบ:</strong> มวลอากาศเย็นและแห้งจากจีนทำให้เกือบทุกภาคของประเทศไทย<strong>มีอุณหภูมิอากาศลดต่ำลงและลมกระโชกแรง</strong> ในขณะที่ลมมรสุมตะวันออกเฉียงเหนือที่พัดผ่าน<strong>อ่าวไทย</strong>จะรับความชื้นเข้ามาปะทะชายฝั่ง ทำให้<strong>ภาคใต้ฝั่งตะวันออกมีฝนตกเพิ่มขึ้นและคลื่นลมแรง</strong>
+            </p>
+          </div>
+        </div>
+
+        <div class="callout callout-activity">
+          <div class="callout-title">🧪 กิจกรรม 10.1 สัญลักษณ์แสดงสภาพลมฟ้าอากาศบริเวณกว้าง (สสวท. หน้า 250–251)</div>
+          <p>
+            <strong>สาระสำคัญของกิจกรรม:</strong> เมื่อศึกษาแผนที่อากาศผิวพื้น นักเรียนต้องฝึกแยกแยะสัญลักษณ์ที่เกี่ยวข้องกับหยาดน้ำฟ้า (เช่น หย่อม $L$, ร่องความกดอากาศต่ำ, พายุหมุนเขตร้อน, แนวปะทะอากาศ) ออกจากสัญลักษณ์ที่มักพบในบริเวณท้องฟ้าโปร่ง (บริเวณความกดอากาศสูง $H$) และวิเคราะห์ระยะห่างของเส้น Isobars เพื่อเปรียบเทียบความแรงของลม รวมทั้งจำแนกฤดูกาลของไทยจากรูปแบบความกดอากาศ
+          </p>
+        </div>
+
+        <div class="callout callout-check">
+          <div class="callout-title">❓ ตรวจสอบความเข้าใจ (หน้า 254)</div>
+          <p>ในช่วงฤดูร้อน ฤดูฝน และฤดูหนาว ของประเทศไทย จะปรากฏสัญลักษณ์แสดงสภาพลมฟ้าอากาศบริเวณกว้างบนแผนที่อากาศผิวพื้นที่แตกต่างกันอย่างไรบ้าง?</p>
+          <button type="button" class="reveal-btn" data-target="ans-check-1">ดูแนวคำตอบตามหนังสือเรียน</button>
+          <div id="ans-check-1" class="reveal-answer" hidden>
+            <strong>แนวคำตอบ:</strong>
+            <ul>
+              <li><strong>ฤดูร้อน:</strong> พบหย่อมความกดอากาศต่ำ ($L$) ปกคลุมประเทศไทย และอาจพบลิ่มความกดอากาศสูง ($H$) จากประเทศจีนยื่นลงมาทางตอนบนของไทย ซึ่งเมื่อปะทะกันจะทำให้เกิดพายุฤดูร้อน</li>
+              <li><strong>ฤดูฝน:</strong> พบร่องความกดอากาศต่ำ (Trough) พาดผ่านประเทศไทยเป็นแนวยาวทำให้เกิดฝนตกชุก และอาจพบสัญลักษณ์พายุหมุนเขตร้อนบริเวณทะเลจีนใต้หรือใกล้ประเทศไทย</li>
+              <li><strong>ฤดูหนาว:</strong> พบบริเวณความกดอากาศสูง ($H$) จากประเทศจีนแผ่ลงมาปกคลุมประเทศไทย โดยเส้นความกดอากาศเท่าอยู่ชิดกันมาก ทำให้อากาศหนาวเย็นเกือบทั่วประเทศ และภาคใต้ฝั่งตะวันออกมีฝนเพิ่มมากขึ้น</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Simulation 2: Surface Weather Map Explorer -->
+        <section id="sim-map" class="sim-panel" aria-labelledby="sim2-title">
+          <div class="sim-header">
+            <div>
+              <span class="sim-badge">Interactive Simulation 02 • HTML5 Canvas</span>
+              <h3 id="sim2-title">Surface Weather Map Explorer (สำรวจแผนที่อากาศผิวพื้นแบบโต้ตอบ)</h3>
+              <p style="margin:0;">เลือกสถานการณ์จำลอง 4 รูปแบบตามหนังสือเรียน สสวท. แล้ว<strong>คลิกตำแหน่งใดก็ได้บนแผนที่</strong> หรือกดปุ่มจุดสังเกตเพื่ออ่านค่าความกดอากาศ ทิศทาง-ความเร็วลม และวิเคราะห์สภาพอากาศ</p>
+            </div>
+          </div>
+
+          <div class="pill-bar" style="margin-bottom:1rem;" role="group" aria-label="เลือกสถานการณ์แผนที่อากาศ">
+            <button type="button" class="pill-btn active" data-map-scene="summer">1. ฤดูร้อน (ลิ่ม H ปะทะ L รูป 10.3)</button>
+            <button type="button" class="pill-btn" data-map-scene="rainy">2. ฤดูฝน &amp; ไต้ฝุ่นทกซูรี (รูป 10.5)</button>
+            <button type="button" class="pill-btn" data-map-scene="winter">3. ฤดูหนาว (H แผ่ลงไทย รูป 10.4)</button>
+            <button type="button" class="pill-btn" data-map-scene="fronts">4. แนวปะทะอากาศญี่ปุ่น (รูป 10.6)</button>
+          </div>
+
+          <div class="sim-grid-wide">
+            <div>
+              <div class="canvas-stage">
+                <canvas id="sim-map-canvas" width="760" height="480" aria-label="แผนที่อากาศผิวพื้นแบบโต้ตอบ"></canvas>
+                <div class="legend-strip">
+                  <span><strong style="color:#1d4ed8;">H</strong> = ความกดอากาศสูง</span>
+                  <span><strong style="color:#dc2626;">L</strong> = ความกดอากาศต่ำ</span>
+                  <span><strong style="color:#1d4ed8;">▲</strong> = แนวปะทะเย็น</span>
+                  <span><strong style="color:#dc2626;">●</strong> = แนวปะทะอุ่น</span>
+                  <span><strong style="color:#7c3aed;">▲●</strong> = แนวปะทะรวม</span>
+                  <span><strong style="color:#dc2626;">▬ ▬</strong> = ร่องความกดอากาศต่ำ</span>
+                </div>
+              </div>
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:0.9rem;">
+              <div class="sim-controls">
+                <div class="control-group">
+                  <span class="control-label">แสดง/ซ่อนชั้นข้อมูลบนแผนที่</span>
+                  <label class="checkbox-row">
+                    <input id="map-show-wind" type="checkbox" checked>
+                    <span>เวกเตอร์ทิศทางลมผิวพื้น ($\overset{\rightharpoonup}{v}$)</span>
+                  </label>
+                  <label class="checkbox-row">
+                    <input id="map-show-fronts" type="checkbox" checked>
+                    <span>แนวปะทะอากาศ / ร่องความกดอากาศ / พายุ</span>
+                  </label>
+                  <label class="checkbox-row">
+                    <input id="map-show-hotspots" type="checkbox" checked>
+                    <span>จุดสังเกตสำคัญ (Hotspots ①–③)</span>
+                  </label>
+                </div>
+
+                <div class="control-group">
+                  <span class="control-label">คลิกเลือกจุดวิเคราะห์ด่วน</span>
+                  <div id="map-hotspot-buttons" class="pill-bar"></div>
+                </div>
+              </div>
+
+              <div id="map-readout" class="sim-readout" style="margin-top:0;" aria-live="polite"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- Section 10.1.2 Satellite, Radar, Upper-Air & NWP -->
+    <section id="sec-other-data" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">10.1 ข้อมูลและสารสนเทศทางอุตุนิยมวิทยา</span>
+          <h2>10.1.2 ข้อมูลและสารสนเทศทางอุตุนิยมวิทยาอื่น ๆ</h2>
+          <p class="section-lead">
+            ข้อมูลจากแผนที่อากาศผิวพื้นเพียงอย่างเดียวอาจไม่เพียงพอต่อการพยากรณ์อากาศที่มีความแม่นยำสูง (เช่น การระบุแนวปะทะอากาศและพายุในมหาสมุทรที่สถานีผิวพื้นมีน้อย) จึงต้องใช้ภาพถ่ายดาวเทียม ข้อมูลเรดาร์ตรวจอากาศ ข้อมูลอากาศชั้นบน และแบบจำลองเชิงตัวเลขร่วมกัน
+          </p>
+        </div>
+
+        <!-- A. Satellite Images -->
+        <h3>ก. ภาพถ่ายดาวเทียมอุตุนิยมวิทยา (Meteorological Satellite Imagery)</h3>
+        <p>
+          ดาวเทียมอุตุนิยมวิทยา (เช่น ดาวเทียม<strong>ฮิมาวาริ Himawari</strong> ของประเทศญี่ปุ่นที่ครอบคลุมประเทศไทย) ตรวจวัดคลื่นแม่เหล็กไฟฟ้าในช่วงความยาวคลื่นที่แตกต่างกัน ทำให้ทราบชนิด ปริมาณ ตำแหน่ง อุณหภูมิของเมฆ รวมทั้งความรุนแรงและตำแหน่งของพายุหมุนเขตร้อน โดย 2 ช่วงคลื่นหลักที่สำคัญคือ <strong>ช่วงคลื่นอินฟราเรด</strong> และ<strong>ช่วงคลื่นแสง</strong>
+        </p>
+
+        <figure class="figure-box">
+          <img src="./assets/images/satellite-ir-vis-principle.svg" alt="หลักการตรวจวัดและแปลความหมายภาพถ่ายดาวเทียมช่วงคลื่นอินฟราเรดและช่วงคลื่นแสง">
+          <figcaption class="figure-caption">
+            เปรียบเทียบหลักการทำงานและการแปลความหมายระหว่างภาพถ่ายดาวเทียมช่วงคลื่นอินฟราเรด (อ้างอิงรูป 10.7) และช่วงคลื่นแสง
+          </figcaption>
+        </figure>
+
+        <div class="grid-2">
+          <div class="formula-card" style="margin-top:0;">
+            <div class="formula-header">
+              <span class="formula-title">1) ช่วงคลื่นอินฟราเรด (Infrared: IR)</span>
+              <span class="formula-tag">ตรวจได้ 24 ชม. (กลางวันและกลางคืน)</span>
+            </div>
+            <p>
+              ตรวจวัด<strong>ปริมาณรังสีอินฟราเรดที่แผ่ออกมาจากวัตถุ</strong> ซึ่งแปรผันตามอุณหภูมิพื้นผิวของยอดเมฆหรือพื้นโลกตามกฎของสเตฟาน-โบลต์ซมันน์:
+            </p>
+            <div class="formula-math">
+              $$E = \varepsilon \sigma T^4$$
+            </div>
+            <div class="table-wrap">
+              <table class="var-table">
+                <thead>
+                  <tr>
+                    <th>ตัวแปร</th>
+                    <th>ความหมายทางกายภาพ</th>
+                    <th>หน่วย SI</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>$E$</td>
+                    <td>ฟลักซ์การแผ่รังสีความร้อน (พลังงานต่อหน่วยพื้นที่ต่อเวลา)</td>
+                    <td>$\text{W/m}^2$</td>
+                  </tr>
+                  <tr>
+                    <td>$\varepsilon$</td>
+                    <td>สภาพเปล่งรังสีของพื้นผิวยอดเมฆหรือพื้นผิวโลก ($0 \le \varepsilon \le 1$)</td>
+                    <td>ไร้มิติ</td>
+                  </tr>
+                  <tr>
+                    <td>$\sigma$</td>
+                    <td>ค่าคงตัวสเตฟาน-โบลต์ซมันน์ ($5.67 \times 10^{-8}$)</td>
+                    <td>$\text{W}/(\text{m}^2 \cdot \text{K}^4)$</td>
+                  </tr>
+                  <tr>
+                    <td>$T$</td>
+                    <td>อุณหภูมิสัมบูรณ์ของยอดเมฆหรือพื้นผิววัตถุ</td>
+                    <td>$\text{K}$</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <ul>
+              <li><strong>เฉดสีขาวถึงขาวสว่าง:</strong> แผ่รังสี IR น้อย $\rightarrow$ <strong>อุณหภูมิต่ำมาก</strong> $\rightarrow$ เมฆอยู่สูงหรือยอดเมฆสูง (เมฆชั้นสูง, เมฆฝนฟ้าคะนอง)</li>
+              <li><strong>เฉดสีเทา:</strong> เมฆระดับต่ำที่มีอุณหภูมิสูงขึ้นตามความสูงที่ลดลง</li>
+              <li><strong>เฉดสีเทาเข้มถึงดำ:</strong> แผ่รังสี IR มาก $\rightarrow$ อุณหภูมิสูง (พื้นดินและพื้นน้ำ)</li>
+              <li><strong>การปรับสีภาพ (Enhanced IR — รูป 10.8):</strong> แก้ข้อจำกัดเมื่อวัตถุมีอุณหภูมิใกล้เคียงกัน โดยลงสีตามช่วงอุณหภูมิยอดเมฆ ตัวอย่างดาวเทียมฮิมาวาริ วันที่ 17 ส.ค. 2559 เวลา $08.30\text{ น.}$ บริเวณ<strong>สีส้มถึงน้ำตาลแดงแสดงอุณหภูมิ $-80$ ถึง $-60^\circ\text{C}$</strong> และสีน้ำตาลแดงเข้ม ($\approx -80^\circ\text{C}$) บริเวณภาคตะวันออกเฉียงเหนือตอนบนและภาคใต้ตอนบน บ่งชี้เมฆฝนฟ้าคะนองที่รุนแรงมาก</li>
+            </ul>
+          </div>
+
+          <div class="formula-card" style="margin-top:0;">
+            <div class="formula-header">
+              <span class="formula-title">2) ช่วงคลื่นแสง (Visible: VIS)</span>
+              <span class="formula-tag">ตรวจได้เฉพาะเวลากลางวันที่มีแสงอาทิตย์</span>
+            </div>
+            <p>
+              ตรวจวัด<strong>ปริมาณแสงอาทิตย์ที่สะท้อนจากวัตถุ</strong> ซึ่งขึ้นอยู่กับ<strong>อัตราส่วนรังสีสะท้อน (Albedo, $\alpha$)</strong> และความหนาของเมฆ:
+            </p>
+            <div class="formula-math">
+              $$\alpha = \frac{I_{\text{reflected}}}{I_{\text{incident}}} \times 100\%$$
+            </div>
+            <div class="table-wrap">
+              <table class="var-table">
+                <thead>
+                  <tr>
+                    <th>ตัวแปร</th>
+                    <th>ความหมายทางกายภาพ</th>
+                    <th>หน่วย SI</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>$\alpha$</td>
+                    <td>อัตราส่วนรังสีสะท้อนของเมฆหรือพื้นผิวโลก (Albedo)</td>
+                    <td>ไร้มิติ หรือร้อยละ ($\%$)</td>
+                  </tr>
+                  <tr>
+                    <td>$I_{\text{reflected}}$</td>
+                    <td>ความเข้มรังสีแสงอาทิตย์ที่สะท้อนกลับไปยังเซ็นเซอร์ดาวเทียม</td>
+                    <td>$\text{W/m}^2$</td>
+                  </tr>
+                  <tr>
+                    <td>$I_{\text{incident}}$</td>
+                    <td>ความเข้มรังสีแสงอาทิตย์ที่ตกกระทบด้านบนของเมฆหรือพื้นผิว</td>
+                    <td>$\text{W/m}^2$</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <ul>
+              <li><strong>เฉดสีขาวสว่าง:</strong> เมฆที่มี<strong>ความหนามาก</strong> (อัตราส่วนรังสีสะท้อนสูง)</li>
+              <li><strong>เฉดสีเทาอ่อน–เทาเข้ม:</strong> เมฆบางลงตามลำดับ เมฆที่บางมากจะเห็นกลมกลืนกับพื้นโลก (รูป 10.9 บริเวณ ก หนากว่า ข และ ค ตามลำดับ)</li>
+              <li><strong>รูปทรงและลักษณะพื้นผิว:</strong> ภาพช่วงคลื่นแสงสามารถแยกรูปทรงได้ชัดเจน <strong>เมฆก้อน</strong>จะเห็นเป็นก้อนและพื้นผิวขรุขระไม่เรียบ (เมฆฝนฟ้าคะนองในรูป 10.10 มีลักษณะเป็นก้อน พื้นผิวไม่เรียบ และมีสีขาวสว่าง) ส่วน<strong>เมฆแผ่น</strong>จะมีพื้นผิวเรียบหรือรูปทรงไม่ชัดเจน</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout callout-check">
+          <div class="callout-title">❓ ตรวจสอบความเข้าใจ (หน้า 260)</div>
+          <p>ถ้าภาพถ่ายดาวเทียมอุตุนิยมวิทยาช่วงคลื่นอินฟราเรด พบบริเวณที่เป็นสีขาวสว่างเช่นเดียวกับภาพถ่ายดาวเทียมอุตุนิยมวิทยาช่วงคลื่นแสง เมฆบริเวณนั้นน่าจะเป็นเมฆใด เพราะเหตุใด และส่งผลต่อลมฟ้าอากาศอย่างไร?</p>
+          <button type="button" class="reveal-btn" data-target="ans-check-2">ดูแนวคำตอบตามหนังสือเรียน</button>
+          <div id="ans-check-2" class="reveal-answer" hidden>
+            <strong>แนวคำตอบ:</strong> น่าจะเป็น<strong>เมฆคิวมูโลนิมบัส (เมฆฝนฟ้าคะนอง)</strong> เนื่องจากในภาพช่วงคลื่นอินฟราเรดปรากฏสีขาวสว่างแสดงว่ามียอดเมฆสูงมากและอุณหภูมิต่ำมาก และในภาพช่วงคลื่นแสงปรากฏสีขาวสว่างเช่นกันแสดงว่าเมฆมีความหนามาก (สะท้อนแสงสูง) และหากดูรูปทรงจะพบลักษณะเป็นก้อนพื้นผิวไม่เรียบ จึงส่งผลให้บริเวณนั้นเกิด<strong>ฝนตกหนัก ลมกระโชกแรง และพายุฝนฟ้าคะนอง</strong> <em>(หมายเหตุ: หากขาวใน IR แต่เทาเข้มใน VIS มักเป็นเมฆชั้นสูงบาง เช่น เมฆซีร์รัส ที่ไม่ทำให้เกิดฝนตกหนัก)</em>
+          </div>
+        </div>
+
+        <!-- B. Weather Radar -->
+        <h3>ข. ข้อมูลเรดาร์ตรวจอากาศ (Weather Radar)</h3>
+        <p>
+          ภาพถ่ายดาวเทียมบอกตำแหน่ง ชนิด และอุณหภูมิของเมฆ แต่ยังไม่สามารถระบุปริมาณหรือความแรงของฝนได้โดยตรง จึงต้องใช้<strong>เรดาร์ตรวจอากาศ</strong> ซึ่งเป็นเครื่องมือติดตาม<strong>หยาดน้ำฟ้าที่เกิดขึ้นแล้วในบรรยากาศขณะทำการตรวจวัด</strong> (ยังไม่ใช่ปริมาณฝนที่ตกถึงพื้นดินจริง) โดยปล่อย<strong>คลื่นไมโครเวฟ</strong>ออกไปกระทบเมฆฝนฟ้าคะนองและตรวจวัดความเข้มของคลื่นแม่เหล็กไฟฟ้าที่สะท้อนกลับมาในหน่วยเดซิเบล ($\text{dBZ}$)
+        </p>
+
+        <figure class="figure-box">
+          <img src="./assets/images/weather-radar-principle.svg" alt="หลักการทำงานของเรดาร์ตรวจอากาศแบบ PPI และแถบสเกลสี dBZ">
+          <figcaption class="figure-caption">
+            หลักการส่งและรับคลื่นไมโครเวฟของเรดาร์ตรวจอากาศและการสร้างภาพมองจากด้านบนแบบ PPI (อ้างอิงรูป 10.11–10.12 สสวท.)
+          </figcaption>
+        </figure>
+
+        <ul>
+          <li><strong>ลักษณะการกวาดสัญญาณและภาพ PPI:</strong> เรดาร์ของกรมอุตุนิยมวิทยาตั้งค่ามุมเงยเดียวที่ระดับต่ำใกล้พื้นโลกที่สุดที่สามารถข้ามสิ่งกีดขวาง (เช่น อาคารสูง) ได้ แล้วกวาดหมุนรอบตัว $360^\circ$ ในรัศมีหลายร้อยกิโลเมตร ได้ภาพมุมมองจากด้านบน (Top View) เรียกว่า <strong>ภาพแบบ PPI (Plan Position Indicator)</strong></li>
+          <li><strong>การแปลผลความเข้มสัญญาณสะท้อน ($\text{dBZ}$):</strong> ฝนที่มีกำลังอ่อนที่สุดเริ่มตรวจวัดได้ตั้งแต่ <strong>$20\text{ dBZ}$ ขึ้นไป</strong> สีเขียวหมายถึงฝนตกเล็กน้อย เหลืองถึงส้มหมายถึงฝนปานกลางถึงหนัก (เช่น รูป 10.12 สถานีเรดาร์สุวรรณภูมิ วันที่ 14 ต.ค. 2561 เวลา $08{:}10\text{ UTC}$ หรือ $15.10\text{ น.}$ บริเวณสมุทรสาครและนครปฐม)</li>
+          <li><strong>การติดตามทิศทางการเคลื่อนตัว:</strong> นำภาพเรดาร์ในเวลาต่อเนื่องกัน (เช่น ห่างกัน $30\text{–}60\text{ นาที}$) มาเปรียบเทียบตำแหน่งกลุ่มฝนเพื่อคาดคะเนทิศทางและอัตราเร็วการเคลื่อนตัวของกลุ่มฝนได้ แต่<strong>ไม่สามารถพยากรณ์ฝนที่จะก่อตัวขึ้นใหม่ในอนาคต</strong>ได้</li>
+        </ul>
+
+        <div class="callout callout-warning">
+          <div class="callout-title">⚠️ ข้อควรระวังในการแปลผลข้อมูลเรดาร์ตรวจอากาศ (หน้า 264)</div>
+          <p style="margin-bottom:0;">
+            บางครั้งภาพเรดาร์อาจปรากฏข้อมูลที่ไม่ได้แสดงถึงค่าความแรงของฝนที่แท้จริง (False Echoes / Radar Artifacts) โดยมักมีลักษณะเป็น<strong>แถบยาวออกจากสถานีตามแนวรัศมีตรวจวัด หรือปรากฏบริเวณขอบของรัศมีเรดาร์</strong> และมีค่า $\text{dBZ}$ สูงผิดปกติ ดังนั้นจึงต้อง<strong>ตรวจสอบร่วมกับภาพถ่ายดาวเทียมอุตุนิยมวิทยา</strong>เสมอเพื่อยืนยันว่ามีเมฆฝนจริงหรือไม่
+          </p>
+        </div>
+
+        <div class="formula-card">
+          <div class="formula-header">
+            <span class="formula-title">สมการค่าการสะท้อนกลับเรดาร์ ($\text{dBZ}$), ความสัมพันธ์ Z–R และความเร็วกลุ่มฝน</span>
+            <span class="formula-tag">เชื่อมโยงกิจกรรม 10.2 (หน้า 262)</span>
+          </div>
+          <div class="formula-math">
+            $$\text{dBZ} = 10\log_{10}\left(\frac{Z}{Z_0}\right), \qquad Z = a\,R^{b} \quad (a = 200,\; b = 1.6), \qquad \overset{\rightharpoonup}{v}_{\text{storm}} = \frac{\Delta \overset{\rightharpoonup}{r}}{\Delta t}$$
+          </div>
+          <div class="table-wrap">
+            <table class="var-table">
+              <thead>
+                <tr>
+                  <th>สัญลักษณ์ / ตัวแปร</th>
+                  <th>ความหมายทางกายภาพ</th>
+                  <th>หน่วย SI / หน่วยมาตรฐาน</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>$\text{dBZ}$</td>
+                  <td>ระดับความเข้มสัญญาณคลื่นไมโครเวฟสะท้อนกลับแบบลอการิทึม</td>
+                  <td>$\text{dBZ}$ (เดซิเบลเทียบ $Z_0$)</td>
+                </tr>
+                <tr>
+                  <td>$Z$</td>
+                  <td>ค่าแฟกเตอร์การสะท้อนของเรดาร์ (แปรผันตามกำลังหกของเส้นผ่านศูนย์กลางเม็ดฝน)</td>
+                  <td>$\text{mm}^6/\text{m}^3$</td>
+                </tr>
+                <tr>
+                  <td>$Z_0$</td>
+                  <td>ค่าแฟกเตอร์อ้างอิงมาตรฐาน ($Z_0 = 1\text{ mm}^6/\text{m}^3$)</td>
+                  <td>$\text{mm}^6/\text{m}^3$</td>
+                </tr>
+                <tr>
+                  <td>$R$</td>
+                  <td>อัตราการตกของฝน (Rainfall Rate)</td>
+                  <td>$\text{mm/h}$</td>
+                </tr>
+                <tr>
+                  <td>$a,\; b$</td>
+                  <td>ค่าคงตัวเชิงประจักษ์ของ Marshall–Palmer สำหรับฝนทั่วไป ($a = 200,\; b = 1.6$)</td>
+                  <td>ค่าคงตัวขึ้นกับหน่วย $R$</td>
+                </tr>
+                <tr>
+                  <td>$\overset{\rightharpoonup}{v}_{\text{storm}}$</td>
+                  <td>ความเร็วการเคลื่อนตัวของกลุ่มฝนระหว่างภาพเรดาร์สองเวลา</td>
+                  <td>$\text{m/s}$ หรือ $\text{km/h}$</td>
+                </tr>
+                <tr>
+                  <td>$\Delta \overset{\rightharpoonup}{r}$</td>
+                  <td>เวกเตอร์การกระจัดของศูนย์กลางกลุ่มฝนระหว่างช่วงเวลา $\Delta t$</td>
+                  <td>$\text{m}$ หรือ $\text{km}$</td>
+                </tr>
+                <tr>
+                  <td>$\Delta t$</td>
+                  <td>ช่วงเวลาระหว่างการตรวจวัดเรดาร์ต่อเนื่องกัน</td>
+                  <td>$\text{s}$ หรือ $\text{h}$</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ระดับสีบนจอเรดาร์</th>
+                  <th>ค่า $\text{dBZ}$</th>
+                  <th>อัตราตกของฝนโดยประมาณ ($R$)</th>
+                  <th>ความหมายและแนวโน้มผลกระทบ</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>ฟ้าอ่อน / เทา</td>
+                  <td>$\lt 20\text{ dBZ}$</td>
+                  <td>$\lt 0.65\text{ mm/h}$</td>
+                  <td>ละอองเมฆ ฝุ่น หรือสัญญาณสะท้อนจากพื้นดิน ยังไม่ถือเป็นฝนตก</td>
+                </tr>
+                <tr>
+                  <td>เขียว</td>
+                  <td>$20\text{–}30\text{ dBZ}$</td>
+                  <td>$0.65\text{–}2.7\text{ mm/h}$</td>
+                  <td><strong>ฝนตกเล็กน้อย</strong> (เริ่มนับเป็นกลุ่มฝนตั้งแต่ $20\text{ dBZ}$)</td>
+                </tr>
+                <tr>
+                  <td>เหลือง</td>
+                  <td>$30\text{–}40\text{ dBZ}$</td>
+                  <td>$2.7\text{–}11.5\text{ mm/h}$</td>
+                  <td><strong>ฝนตกปานกลาง</strong> อาจมีน้ำขังในพื้นที่ลุ่มต่ำ</td>
+                </tr>
+                <tr>
+                  <td>ส้ม</td>
+                  <td>$40\text{–}50\text{ dBZ}$</td>
+                  <td>$11.5\text{–}48.6\text{ mm/h}$</td>
+                  <td><strong>ฝนตกหนัก</strong> (ตัวอย่างกิจกรรม 10.2: ที่ $40\text{ dBZ} \Rightarrow Z = 10^4 \Rightarrow R \approx 11.53\text{ mm/h}$ หากตกนาน $30\text{ นาที}$ จะได้น้ำฝนสะสม $\approx 5.8\text{ mm}$)</td>
+                </tr>
+                <tr>
+                  <td>แดง – ม่วง</td>
+                  <td>$\gt 50\text{ dBZ}$</td>
+                  <td>$\gt 48.6\text{ mm/h}$</td>
+                  <td><strong>ฝนตกหนักมากถึงพายุลูกเห็บ</strong> เสี่ยงน้ำท่วมฉับพลันและลมกระโชกแรง</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="callout callout-check">
+          <div class="callout-title">❓ ตรวจสอบความเข้าใจ (หน้า 265)</div>
+          <p>จากข้อมูลเรดาร์ตรวจอากาศภาคใต้ (รูปตรวจสอบความเข้าใจหน้า 265) ซึ่งแสดงกลุ่มฝนสีเขียว เหลือง และส้มเรียงตัวอยู่ตามแนวชายฝั่งด้านทิศตะวันตกของภาคใต้ (ทะเลอันดามัน) ส่วนใหญ่บริเวณใดที่พบกลุ่มฝน และกลุ่มฝนมีความแรงเป็นอย่างไร?</p>
+          <button type="button" class="reveal-btn" data-target="ans-check-3">ดูแนวคำตอบตามหนังสือเรียน</button>
+          <div id="ans-check-3" class="reveal-answer" hidden>
+            <strong>แนวคำตอบ:</strong> พบกลุ่มฝนบริเวณ<strong>ชายฝั่งด้านตะวันตกของภาคใต้</strong> (เช่น จังหวัดระนอง พังงา ภูเก็ต กระบี่ และตรัง) โดยปรากฏเป็นสีเขียว เหลือง และส้มปะปนกัน แปลความหมายได้ว่ามี<strong>ฝนตกเล็กน้อยไปจนถึงฝนตกหนักปานกลาง</strong> (ค่าสะท้อนประมาณ $20\text{–}44\text{ dBZ}$)
+          </div>
+        </div>
+
+        <!-- Simulation 3: Satellite & Radar Layer Switcher -->
+        <section id="sim-satrad" class="sim-panel" aria-labelledby="sim3-title">
+          <div class="sim-header">
+            <div>
+              <span class="sim-badge">Interactive Simulation 03 • HTML5 Canvas</span>
+              <h3 id="sim3-title">Satellite &amp; Radar Layer Switcher (สลับมุมมองดาวเทียม VIS / IR / Enhanced IR และเรดาร์ PPI)</h3>
+              <p style="margin:0;">เปรียบเทียบกลุ่มเมฆและกลุ่มฝน 5 บริเวณในประเทศไทยเมื่อมองผ่านเซ็นเซอร์ต่างชนิดกัน พร้อมจำลองเวลากลางวัน/กลางคืน และการเคลื่อนที่ของกลุ่มฝนบนเรดาร์</p>
+            </div>
+          </div>
+
+          <div class="sim-grid-wide">
+            <div>
+              <div class="canvas-stage">
+                <canvas id="sim-satrad-canvas" width="760" height="480" aria-label="แบบจำลองการสลับชั้นข้อมูลภาพถ่ายดาวเทียมและเรดาร์ตรวจอากาศ"></canvas>
+                <div id="sr-legend" class="legend-strip"></div>
+              </div>
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:0.9rem;">
+              <div class="sim-controls">
+                <div class="control-group">
+                  <span class="control-label">1. เลือกชั้นข้อมูลสารสนเทศ (Layer)</span>
+                  <div class="pill-bar" role="group" aria-label="เลือกชั้นข้อมูลดาวเทียมหรือเรดาร์">
+                    <button type="button" class="pill-btn active" data-sr-layer="vis">ช่วงคลื่นแสง (Visible)</button>
+                    <button type="button" class="pill-btn" data-sr-layer="ir">อินฟราเรด (IR)</button>
+                    <button type="button" class="pill-btn" data-sr-layer="enh_ir">IR ปรับสี (Enhanced IR)</button>
+                    <button type="button" class="pill-btn" data-sr-layer="radar">เรดาร์ตรวจอากาศ (PPI)</button>
+                  </div>
+                </div>
+
+                <div class="control-group">
+                  <span class="control-label">2. ช่วงเวลาสังเกตการณ์ (พิสูจน์ข้อจำกัด Visible)</span>
+                  <div class="pill-bar" role="group" aria-label="เลือกช่วงเวลากลางวันหรือกลางคืน">
+                    <button type="button" class="pill-btn active" data-sr-time="day">กลางวัน (06:10 UTC / 13.10 น.)</button>
+                    <button type="button" class="pill-btn" data-sr-time="night">กลางคืน (16:10 UTC / 23.10 น.)</button>
+                  </div>
+                </div>
+
+                <div class="control-group">
+                  <label class="control-label" for="sr-frame-slider">
+                    <span>3. ลำดับเวลาต่อเนื่อง (ติดตามการเคลื่อนที่ของกลุ่มฝน)</span>
+                    <span id="sr-frame-label" class="val-pill">+0 นาที (T₀)</span>
+                  </label>
+                  <div style="display:flex;gap:0.6rem;align-items:center;">
+                    <button type="button" id="sr-play-btn" class="pill-btn">▶ เล่นภาพต่อเนื่อง</button>
+                    <input id="sr-frame-slider" type="range" min="0" max="2" step="1" value="0" style="flex:1;">
+                  </div>
+                </div>
+
+                <div class="control-group">
+                  <span class="control-label">4. คลิกเลือกพื้นที่เป้าหมายเพื่อเปรียบเทียบทุกเซ็นเซอร์</span>
+                  <div id="sr-zone-buttons" class="pill-bar"></div>
+                </div>
+              </div>
+
+              <div id="sr-readout" class="sim-readout" style="margin-top:0;" aria-live="polite"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- C. Upper-Air Data & Numerical Weather Prediction -->
+        <h3>ค. ข้อมูลการตรวจอากาศชั้นบน (Upper-Air Data) และแบบจำลองพยากรณ์อากาศเชิงตัวเลข (NWP)</h3>
+        <p>
+          เนื่องจากสภาพอากาศที่ผิวพื้นได้รับอิทธิพลโดยตรงจากการไหลเวียนของอากาศในแนวดิ่งและชั้นบรรยากาศระดับบน นักอุตุนิยมวิทยาจึงใช้ข้อมูลการตรวจอากาศชั้นบนร่วมกับแบบจำลองทางคณิตศาสตร์เพื่อคำนวณสภาพอากาศล่วงหน้า:
+        </p>
+
+        <figure class="figure-box">
+          <img src="./assets/images/radiosonde-nwp-pipeline.svg" alt="กระบวนการตรวจอากาศชั้นบนด้วยบอลลูน Radiosonde และการประมวลผลสู่แบบจำลองพยากรณ์อากาศเชิงตัวเลข NWP">
+          <figcaption class="figure-caption">
+            ขั้นตอนการตรวจวัดอากาศชั้นบน (Radiosonde) การผสานข้อมูลหลากแหล่ง และการคำนวณด้วยแบบจำลองพยากรณ์อากาศเชิงตัวเลข (NWP)
+          </figcaption>
+        </figure>
+
+        <div class="grid-2">
+          <div class="card card-accent-top">
+            <h4>การตรวจอากาศชั้นบน (Radiosonde &amp; Aircraft)</h4>
+            <ul>
+              <li><strong>บอลลูนวิทยุหยั่งอากาศ (Radiosonde):</strong> ปล่อยพร้อมกันทั่วโลกวันละ 2 ครั้ง เวลา <strong>$00\text{ UTC}$ ($07.00\text{ น.}$)</strong> และ <strong>$12\text{ UTC}$ ($19.00\text{ น.}$)</strong> เพื่อวัดความกดอากาศ อุณหภูมิ จุดน้ำค้าง ความเร็ว และทิศทางลมตั้งแต่ผิวพื้นจนถึงระดับความสูง $\approx 30\text{ km}$</li>
+              <li><strong>การประเมินเสถียรภาพบรรยากาศ:</strong> ช่วยระบุชั้นอากาศผกผัน (Inversion) พลังงานศักย์ในการยกตัวของเมฆฝนฟ้าคะนอง และกระแสลมกรด (Jet Stream) สำหรับการบิน</li>
+              <li><strong>ข้อมูลจากเครื่องบินพาณิชย์ (AMDAR):</strong> ให้ข้อมูลลมและอุณหภูมิตามเส้นทางบินมากกว่า $3{,}000$ ลำทั่วโลก</li>
+            </ul>
+          </div>
+
+          <div class="card card-teal-top">
+            <h4>แบบจำลองพยากรณ์อากาศเชิงตัวเลข (NWP)</h4>
+            <p>
+              NWP นำข้อมูลสังเกตการณ์จากสถานีผิวพื้น เรือ ทุ่นลอย บอลลูนชั้นบน เรดาร์ และดาวเทียม มาผสานเข้าสู่จุดกริด 3 มิติ (Data Assimilation) แล้วใช้ซูเปอร์คอมพิวเตอร์แก้ระบบสมการทางฟิสิกส์ของบรรยากาศ (พลศาสตร์ของไหลและอุณหพลศาสตร์) เพื่อคำนวณแผนที่พยากรณ์อากาศล่วงหน้า
+            </p>
+            <p>
+              <strong>ระยะเวลาการพยากรณ์:</strong> ตั้งแต่พยากรณ์ระยะสั้น ($24\text{–}72$ ชั่วโมง), พยากรณ์ $7$ วันข้างหน้า, รายปักษ์ ($14$ วัน) ไปจนถึงการคาดหมายลักษณะอากาศรายฤดูกาล ($3$ เดือน)
+            </p>
+          </div>
+        </div>
+
+        <div class="formula-card">
+          <div class="formula-header">
+            <span class="formula-title">สมการการเคลื่อนที่ของลมในแบบจำลองพยากรณ์อากาศเชิงตัวเลข (Horizontal Momentum Equation)</span>
+            <span class="formula-tag">สมการหลักของ NWP</span>
+          </div>
+          <div class="formula-math">
+            $$\frac{d\overset{\rightharpoonup}{v}}{dt} = \overset{\rightharpoonup}{F}_P + \overset{\rightharpoonup}{F}_C + \overset{\rightharpoonup}{F}_f \qquad \text{โดยที่} \qquad \overset{\rightharpoonup}{F}_C = -2\left(\overset{\rightharpoonup}{\Omega} \times \overset{\rightharpoonup}{v}\right)$$
+          </div>
+          <div class="table-wrap">
+            <table class="var-table">
+              <thead>
+                <tr>
+                  <th>สัญลักษณ์ / ตัวแปร</th>
+                  <th>ความหมายทางกายภาพ</th>
+                  <th>หน่วย SI</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>$\dfrac{d\overset{\rightharpoonup}{v}}{dt}$</td>
+                  <td>ความเร่งของอนุภาคอากาศในแนวราบ (อัตราการเปลี่ยนแปลงเวกเตอร์ความเร็วลมตามเวลา)</td>
+                  <td>$\text{m/s}^2$</td>
+                </tr>
+                <tr>
+                  <td>$\overset{\rightharpoonup}{v}$</td>
+                  <td>เวกเตอร์ความเร็วลมในแนวราบ</td>
+                  <td>$\text{m/s}$</td>
+                </tr>
+                <tr>
+                  <td>$\overset{\rightharpoonup}{F}_P$</td>
+                  <td>แรงความชันความกดอากาศต่อหนึ่งหน่วยมวล ($\overset{\rightharpoonup}{F}_P = -\frac{1}{\rho}\overset{\rightharpoonup}{\nabla} P$)</td>
+                  <td>$\text{N/kg}$ ($\text{m/s}^2$)</td>
+                </tr>
+                <tr>
+                  <td>$\overset{\rightharpoonup}{F}_C$</td>
+                  <td>แรงคอริโอลิสต่อหนึ่งหน่วยมวล (ทำให้ลมเบี่ยงเบนทางขวาในซีกโลกเหนือ และทางซ้ายในซีกโลกใต้)</td>
+                  <td>$\text{N/kg}$ ($\text{m/s}^2$)</td>
+                </tr>
+                <tr>
+                  <td>$\overset{\rightharpoonup}{\Omega}$</td>
+                  <td>เวกเตอร์ความเร็วเชิงมุมการหมุนรอบตัวเองของโลก ($|\overset{\rightharpoonup}{\Omega}| \approx 7.292 \times 10^{-5}$)</td>
+                  <td>$\text{rad/s}$</td>
+                </tr>
+                <tr>
+                  <td>$\overset{\rightharpoonup}{F}_f$</td>
+                  <td>แรงเสียดทานต่อหนึ่งหน่วยมวลใกล้พื้นผิวโลก (ทำให้ลมผิวพื้นลดความเร็วและพัดเฉียงเข้าสู่หย่อม $L$)</td>
+                  <td>$\text{N/kg}$ ($\text{m/s}^2$)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10.2 Applications -->
+    <section id="sec-applications" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">10.2 การประยุกต์ใช้ในชีวิตจริง</span>
+          <h2>10.2 การใช้ประโยชน์จากข้อมูลและสารสนเทศทางอุตุนิยมวิทยา</h2>
+          <p class="section-lead">
+            ข้อมูลสารสนเทศทางอุตุนิยมวิทยามีบทบาทสำคัญในการตัดสินใจวางแผนการดำเนินชีวิต การประกอบอาชีพ การบริหารทรัพยากร และลดความสูญเสียจากภัยพิบัติทางธรรมชาติในทุกภาคส่วน
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <!-- 1. Transport -->
+          <article class="card card-accent-top">
+            <h3>1. การวางแผนการเดินทางและการคมนาคมขนส่ง</h3>
+            <ul>
+              <li><strong>การคมนาคมทางบก:</strong> ตรวจสอบพยากรณ์ฝน ทัศนวิสัยจากหมอก/ฝนหนัก เส้นทางเสี่ยงน้ำท่วมฉับพลันและดินถล่มบนภูเขา รวมถึงหลีกเลี่ยงการจอดหรือขับผ่านใต้ต้นไม้ใหญ่และป้ายโฆษณาขณะเกิดพายุฤดูร้อน</li>
+              <li><strong>การคมนาคมทางน้ำและปฏิบัติการนอกชายฝั่ง:</strong> ชาวประมง เรือโดยสาร และแท่นขุดเจาะกลางทะเลใช้แผนที่อากาศผิวพื้น (ระยะห่างเส้น Isobars และพายุหมุน) ร่วมกับพยากรณ์ความสูงคลื่นและแรงลมในอ่าวไทยและทะเลอันดามัน เพื่อตัดสินใจงดออกจากฝั่งเมื่อมีคลื่นลมแรง</li>
+              <li><strong>การคมนาคมทางอากาศ:</strong> นักบินและหอบังคับการบินใช้ข้อมูลเรดาร์ตรวจอากาศ ภาพดาวเทียม และลมชั้นบน (Radiosonde/NWP) เพื่อหลีกเลี่ยงเมฆฝนฟ้าคะนอง ลมเฉือน (Wind Shear) น้ำแข็งเกาะปีก และวางแผนบินตามกระแสลมกรด (Jet Stream) ตัวอย่างเช่น พายุไต้ฝุ่นเชบีทำให้ต้อง<strong>ยกเลิกเที่ยวบินในญี่ปุ่นมากกว่า $700$ เที่ยวบิน</strong>เพื่อความปลอดภัย</li>
+            </ul>
+          </article>
+
+          <!-- 2. Agriculture & Water -->
+          <article class="card card-teal-top">
+            <h3>2. การเกษตรกรรมและการจัดการทรัพยากรน้ำ</h3>
+            <ul>
+              <li><strong>การวางแผนเพาะปลูกระยะสั้น–ยาว:</strong> เกษตรกรใช้พยากรณ์อากาศเพื่อการเกษตร <strong>$7$ วันข้างหน้า รายปักษ์ ($14$ วัน) และราย $3$ เดือน</strong> เพื่อเลือกชนิดพืชให้เหมาะสมกับปริมาณน้ำ เช่น หากคาดการณ์ว่าปีนั้นจะแห้งแล้งควรปลูกพืชใช้น้ำน้อยหรือติดตั้งระบบให้น้ำ แต่หากคาดว่าจะมีน้ำมากควรเตรียมระบบระบายน้ำและเลือกพืชที่เหมาะสม</li>
+              <li><strong>การจัดการทรัพยากรน้ำในเขื่อน:</strong> กรมชลประทานและการไฟฟ้าฝ่ายผลิตใช้ข้อมูลเรดาร์ ดาวเทียม และ NWP คาดการณ์ปริมาณน้ำไหลเข้าอ่างเก็บน้ำ เพื่อวางแผนพร่องน้ำก่อนพายุเข้าหรือกักเก็บน้ำไว้ใช้ในฤดูแล้ง</li>
+              <li><strong>การปฏิบัติการทำฝนหลวง:</strong> ใช้ข้อมูลอากาศชั้นบน (ความชื้นและเสถียรภาพอากาศ) ภาพดาวเทียม และเรดาร์ตรวจอากาศ เพื่อกำหนดพื้นที่ เวลา และระดับความสูงในการโปรยสารเคมีก่อเมฆและกระตุ้นให้ฝนตกเหนือพื้นที่เป้าหมาย</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Activity 10.3 Case Study 1: Sweet Corn -->
+        <div class="callout callout-activity">
+          <div class="callout-title">🌽 กิจกรรม 10.3 สถานการณ์ที่ 1: การวางแผนปลูกข้าวโพดหวานในภาคตะวันออกเฉียงเหนือ (หน้า 266–267)</div>
+          <p>
+            เกษตรกรต้องการปลูกข้าวโพดหวานในช่วงเดือนกันยายน – พฤศจิกายน พ.ศ. 2561 โดยข้าวโพดหวานชอบแสงแดด อุณหภูมิเหมาะสม $24\text{–}35^\circ\text{C}$ ดินร่วนปนทรายระบายน้ำดี และมีช่วงเวลาการเจริญเติบโตดังตารางต่อไปนี้:
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ระยะการเจริญเติบโต</th>
+                  <th>จำนวนวันหลังปลูก (วัน)</th>
+                  <th>การตัดสินใจโดยใช้ข้อมูลสารสนเทศทางอุตุนิยมวิทยา</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>หยอดเมล็ด – เริ่มงอก</td>
+                  <td>$3\text{–}5$ วัน</td>
+                  <td>ดูเรดาร์และพยากรณ์ $7$ วัน <strong>เลือกหยอดเมล็ดหลังวันฝนตก</strong> หรือให้น้ำทันที แต่เลี่ยงวันก่อนพายุหนักที่จะชะล้างเมล็ด</td>
+                </tr>
+                <tr>
+                  <td>ใส่ปุ๋ยและสร้างช่อ</td>
+                  <td>ใส่ปุ๋ย $20\text{–}25$ วัน<br>สร้างช่อ $25\text{–}40$ วัน</td>
+                  <td>ตรวจสอบพยากรณ์ฝนรายวัน หลีกเลี่ยงการใส่ปุ๋ยก่อนฝนตกหนักชะล้างปุ๋ย และควบคุมความชื้นในดินไม่ให้ชะงัก</td>
+                </tr>
+                <tr>
+                  <td>ออกดอกและผสมเกสร</td>
+                  <td>$53\text{–}58$ วัน</td>
+                  <td><strong>ช่วงวิกฤตห้ามขาดน้ำ:</strong> ใช้พยากรณ์รายปักษ์ ($14$ วัน) หากแนวโน้มฝนทิ้งช่วง (ปลาย ต.ค. – พ.ย.) ต้องเตรียมสูบน้ำเสริมทันที</td>
+                </tr>
+                <tr>
+                  <td>สร้างเมล็ด – เก็บเกี่ยว</td>
+                  <td>สร้างเมล็ด $60\text{–}75$ วัน<br>เก็บเกี่ยว $70\text{–}75$ วัน</td>
+                  <td><strong>ติดตามอุณหภูมิ:</strong> หากสูงกว่า $35^\circ\text{C}$ การสร้างเมล็ดจะไม่ดี ควรเลือกเก็บเกี่ยวในช่วงอากาศแห้ง ท้องฟ้าโปร่ง ($70\text{–}75$ วันหลังปลูก) เพื่อได้ผลผลิตคุณภาพดี</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <!-- 3. Disaster Prevention -->
+          <article class="card card-warm-top">
+            <h3>3. การป้องกันและบรรเทาสาธารณภัย</h3>
+            <ul>
+              <li><strong>การแจ้งเตือนภัยพายุหมุนเขตร้อน:</strong> กรณีศึกษา<strong>พายุไต้ฝุ่นเชบี (Jebi)</strong> ซึ่งพัฒนากำลังแรงขึ้นจากพายุดีเปรสชันในมหาสมุทรแปซิฟิก เคลื่อนเข้าสู่ชายฝั่งทางตอนใต้ของประเทศญี่ปุ่นระหว่างวันที่ 4–5 กันยายน พ.ศ. 2561 (รูป 10.13) แม้อาคารบ้านเรือนและสนามบินได้รับความเสียหายกว้างขวางและยกเลิกกว่า $700$ เที่ยวบิน แต่จากการติดตามข้อมูลดาวเทียม แผนที่อากาศ และเรดาร์ ทำให้<strong>สำนักอุตุนิยมวิทยาญี่ปุ่น (JMA) ประกาศเตือนประชาชนกว่า $1$ ล้านคนให้อพยพได้ทันท่วงที</strong> จึงลดความสูญเสียต่อชีวิตได้อย่างมาก</li>
+              <li><strong>อุทกภัย ดินถล่ม พายุฤดูร้อน และภัยแล้ง:</strong> การพบร่องความกดอากาศต่ำพาดผ่าน การเห็นยอดเมฆสีน้ำตาลแดง ($-80^\circ\text{C}$) ในภาพ Enhanced IR หรือกลุ่มฝนสีส้ม-แดงต่อเนื่องบนเรดาร์ ช่วยให้ศูนย์เตือนภัยพิบัติแจ้งเตือนประชาชนในพื้นที่ลาดเชิงเขาและลุ่มน้ำให้เฝ้าระวังน้ำท่วมฉับพลันและดินโคลนถล่มล่วงหน้า</li>
+            </ul>
+          </article>
+
+          <!-- 4. Daily Life, Economy & Tourism -->
+          <article class="card card-amber-top">
+            <h3>4. การดำเนินชีวิตประจำวัน เศรษฐกิจ และการท่องเที่ยว</h3>
+            <ul>
+              <li><strong>การเลือกโปรแกรมท่องเที่ยว (กิจกรรม 10.3 สถานการณ์ที่ 2 — จ.ภูเก็ต 27–29 เม.ย. 2561):</strong> นักท่องเที่ยวตรวจสอบพยากรณ์อากาศ ระดับคลื่นลม แรงลม และเรดาร์ตรวจอากาศ หากวันใดพายุฝนหรือคลื่นลมแรงควรเลือกกิจกรรมในร่ม/ชมการแสดง หรือท่องเที่ยวเชิงวัฒนธรรม และเลือกวันฟ้าเปิดคลื่นสงบสำหรับการท่องเที่ยวทางทะเล (เช่นเดียวกันกับแบบฝึกหัดข้อ 8 กรณีวางแผนเที่ยวทะเลระยองจากเรดาร์สถานีระยอง)</li>
+              <li><strong>เศรษฐกิจ พลังงาน และกิจกรรมกลางแจ้ง:</strong> ธุรกิจจัดงานกลางแจ้ง การก่อสร้าง รวมถึงการผลิต<strong>พลังงานแสงอาทิตย์และพลังงานลม</strong> อาศัยข้อมูลความปกคลุมของเมฆ รังสีดวงอาทิตย์ และความเร็วลมในการวางแผนกำลังการผลิตไฟฟ้าและการซ่อมบำรุง</li>
+              <li><strong>ชีวิตประจำวัน:</strong> ประชาชนใช้ข้อมูลพยากรณ์อากาศรายวันและเรดาร์แบบเรียลไทม์ในการวางแผนการแต่งกาย เตรียมร่ม-เสื้อกันหนาว ป้องกันฝุ่นหมอก และจัดเวลาเดินทาง</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter Summary -->
+    <section id="sec-summary" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">ทบทวนความรู้ • สรุปเนื้อหาภายในบทเรียน</span>
+          <h2>สรุปเนื้อหาบทที่ 10 ข้อมูลสารสนเทศทางอุตุนิยมวิทยากับการใช้ประโยชน์</h2>
+        </div>
+
+        <div class="card card-accent-top" style="margin-bottom:1.5rem;">
+          <h4>ประเด็นสำคัญตามหนังสือเรียน สสวท. (หน้า 270)</h4>
+          <ol>
+            <li><strong>แผนที่อากาศผิวพื้น</strong> เป็นสารสนเทศที่แสดงสภาพลมฟ้าอากาศในรูปแบบสัญลักษณ์ ได้แก่ สัญลักษณ์สถานีตรวจอากาศผิวพื้น เส้นความกดอากาศเท่า (Isobars) บริเวณความกดอากาศสูง ($H$) หย่อมความกดอากาศต่ำ ($L$) พายุหมุนเขตร้อน แนวปะทะอากาศ และร่องความกดอากาศต่ำ ช่วยให้ทราบสภาพอากาศบริเวณกว้างและคาดการณ์แนวโน้มเบื้องต้นได้</li>
+            <li><strong>ภาพถ่ายดาวเทียมอุตุนิยมวิทยา</strong> แปลงจากการตรวจวัดคลื่นแม่เหล็กไฟฟ้าหลายช่วงความยาวคลื่น ช่วยให้ทราบตำแหน่ง ชนิด ความหนา รูปทรง และอุณหภูมิยอดเมฆ รวมถึงตำแหน่งพายุหมุนเขตร้อน การนำภาพช่วงคลื่นอินฟราเรดและช่วงคลื่นแสงมา<strong>ประมวลผลร่วมกัน</strong>ทำให้แปลผลแม่นยำยิ่งขึ้น</li>
+            <li><strong>เรดาร์ตรวจอากาศ</strong> ติดตามหยาดน้ำฟ้าที่เกิดขึ้นแล้วในบรรยากาศขณะตรวจวัดจากคลื่นไมโครเวฟที่สะท้อนกลับ ($\text{dBZ}$) ให้ข้อมูลพื้นที่พบกลุ่มฝน ความแรง และทิศทางการเคลื่อนตัวของกลุ่มฝนจากภาพต่อเนื่อง โดยควร<strong>ตรวจสอบร่วมกับภาพถ่ายดาวเทียม</strong>เพื่อคัดกรองสัญญาณรบกวน</li>
+            <li><strong>ข้อมูลตรวจอากาศชั้นบน (Radiosonde) และแบบจำลองพยากรณ์อากาศเชิงตัวเลข (NWP)</strong> รวบรวมข้อมูลสภาพอากาศในแนวดิ่งและทุกแหล่งทั่วโลกมาคำนวณด้วยสมการทางฟิสิกส์ เพื่อพยากรณ์อากาศล่วงหน้าตั้งแต่ระยะสั้นจนถึงระดับฤดูกาล</li>
+            <li><strong>การใช้ประโยชน์</strong> ข้อมูลสารสนเทศทางอุตุนิยมวิทยาเป็นเครื่องมือสำคัญในการวางแผนการคมนาคม เกษตรกรรม จัดการน้ำ ท่องเที่ยว เศรษฐกิจ และการเตือนภัยพิบัติทางธรรมชาติเพื่อลดผลกระทบและความสูญเสีย</li>
+          </ol>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ประเภทสารสนเทศ</th>
+                <th>หลักการ / แหล่งข้อมูล</th>
+                <th>จุดเด่นสำคัญ</th>
+                <th>ข้อจำกัด / สิ่งที่ต้องใช้ร่วมกัน</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>แผนที่อากาศผิวพื้น</strong></td>
+                <td>ตรวจวัดที่ผิวพื้น + ดาวเทียม + NWP</td>
+                <td>เห็นภาพรวมระบบความกดอากาศ $H/L$, เส้น Isobars, ทิศลม และแนวปะทะอากาศระดับทวีป</td>
+                <td>ระบุแนวปะทะหรือพายุกลางทะเลได้ไม่แม่นยำนักหากขาดภาพดาวเทียม</td>
+              </tr>
+              <tr>
+                <td><strong>ดาวเทียมช่วงคลื่นอินฟราเรด (IR)</strong></td>
+                <td>วัดรังสีอินฟราเรดที่วัตถุแผ่ออก ($\propto T^4$)</td>
+                <td>ใช้งานได้ทั้ง<strong>กลางวันและกลางคืน</strong> ปรับสี Enhanced IR ระบุเมฆยอดเย็นจัด ($-60$ ถึง $-80^\circ\text{C}$) ได้</td>
+                <td>แยกเมฆชั้นสูงบาง (ซีร์รัส) กับเมฆฝนฟ้าคะนองหนาได้ยากหากไม่เทียบกับ VIS</td>
+              </tr>
+              <tr>
+                <td><strong>ดาวเทียมช่วงคลื่นแสง (Visible)</strong></td>
+                <td>วัดแสงอาทิตย์ที่สะท้อนจากเมฆ (Albedo)</td>
+                <td>แยก<strong>ความหนา</strong>และ<strong>รูปทรงพื้นผิว</strong>ของเมฆก้อนกับเมฆแผ่นได้ชัดเจน</td>
+                <td>ใช้งานได้<strong>เฉพาะเวลากลางวัน</strong>ที่มีแสงอาทิตย์เท่านั้น</td>
+              </tr>
+              <tr>
+                <td><strong>เรดาร์ตรวจอากาศ (PPI)</strong></td>
+                <td>ส่งไมโครเวฟกระทบหยาดน้ำฟ้าวัดค่า $\text{dBZ}$</td>
+                <td>ระบุตำแหน่ง ความแรงฝน ($\ge 20\text{ dBZ}$) และทิศทางเคลื่อนตัวของกลุ่มฝนได้ละเอียด</td>
+                <td>รัศมีจำกัด, ไม่พยากรณ์ฝนที่ยังไม่เกิด, อาจมีสัญญาณรบกวนตามแนวรัศมี ต้องตรวจร่วมกับดาวเทียม</td>
+              </tr>
+              <tr>
+                <td><strong>อากาศชั้นบน &amp; NWP</strong></td>
+                <td>บอลลูน Radiosonde ($00/12\text{ UTC}$) + สมการฟิสิกส์</td>
+                <td>เข้าใจโครงสร้างบรรยากาศ $3$ มิติ และคำนวณพยากรณ์อากาศล่วงหน้าได้หลายวันถึงหลายเดือน</td>
+                <td>ต้องใช้ข้อมูลตรวจวัดจำนวนมากจากทุกแหล่งทั่วโลกและซูเปอร์คอมพิวเตอร์</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Quizzes -->
+    <section id="sec-quiz" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">ประเมินผลการเรียนรู้ • 2 ชุด รวม 20 ข้อ</span>
+          <h2>แบบทดสอบวัดความรู้ท้ายบทเรียน (Interactive Quiz Engine)</h2>
+          <p class="section-lead">
+            เลือกชุดแบบทดสอบที่ต้องการฝึกทำ (ชุดละ 10 ข้อ แสดงผลทีละ 1 ข้อ) เมื่อกดส่งคำตอบระบบจะแสดงผลทันทีพร้อมคำอธิบายอย่างละเอียดทีละขั้นตอน และสรุปคะแนนรวมเมื่อทำครบทุกข้อ
+          </p>
+        </div>
+
+        <div id="quiz-app" class="quiz-shell" aria-live="polite">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <p style="color:#ffffff;font-weight:700;font-size:1.05rem;margin-bottom:0.25rem;">
+            สื่อการเรียนรู้ดิจิทัล วิชาวิทยาศาสตร์โลกและอวกาศ (ม.4–ม.6)
+          </p>
+          <p class="footer-note">
+            บทที่ 10 ข้อมูลสารสนเทศทางอุตุนิยมวิทยากับการใช้ประโยชน์ • อ้างอิงหลักสูตรแกนกลางฯ และหนังสือเรียน สสวท.
+          </p>
+        </div>
+
+        <div class="footer-credit-box">
+          <p class="footer-credit-main">จัดทำโดย ครูสุวรรณษา เดชรักษา</p>
+          <p class="footer-note">สำหรับประกอบการจัดการเรียนรู้และทบทวนบทเรียนด้วยตนเอง</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
