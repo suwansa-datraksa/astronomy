@@ -1,0 +1,1723 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เทคโนโลยีอวกาศและการประยุกต์ใช้ | วิทยาศาสตร์โลกและอวกาศ ม.4–6</title>
+  <meta name="description"
+    content="สื่อการเรียนการสอน เทคโนโลยีอวกาศและการประยุกต์ใช้ วิชาวิทยาศาสตร์โลกและอวกาศ ระดับชั้นมัธยมศึกษาปีที่ 4-6 โดยครูสุวรรณษา เดชรักษา">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+      options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea'] }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar">
+    <div class="navbar-inner">
+      <a class="navbar-brand" href="#">
+        <span class="brand-icon">🚀</span>
+        <span>
+          เทคโนโลยีอวกาศ
+          <span class="brand-sub">วิทยาศาสตร์โลกและอวกาศ ม.4–6</span>
+        </span>
+      </a>
+      <button class="hamburger" onclick="toggleNav()" aria-label="เมนู">☰</button>
+      <nav id="main-nav">
+        <a href="#sec-telescope">🔭 กล้องโทรทรรศน์</a>
+        <a href="#sec-spacecraft">🛸 ยานอวกาศ</a>
+        <a href="#sec-satellite">🛰️ ดาวเทียม</a>
+        <a href="#sec-spinoff">⚗️ การประยุกต์ใช้</a>
+        <a href="#sec-news">📰 ข่าวดาราศาสตร์</a>
+        <a href="#quiz-section">📝 แบบทดสอบ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">📚 วิชาวิทยาศาสตร์โลกและอวกาศ | ระดับมัธยมศึกษาตอนปลาย</div>
+      <h1>เทคโนโลยีอวกาศและการประยุกต์ใช้</h1>
+      <p>จัดทำโดย ครูสุวรรณษา เดชรักษา</p>
+      <div class="hero-meta">
+        <span>🔭 กล้องโทรทรรศน์</span>
+        <span>🛸 ยานอวกาศ &amp; สถานีอวกาศ</span>
+        <span>🛰️ วงโคจรดาวเทียม</span>
+        <span>⚗️ เทคโนโลยี Spinoff</span>
+        <span>📝 แบบทดสอบ</span>
+      </div>
+      <div class="scroll-hint">▼ เลื่อนลงเพื่อเรียนรู้</div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 1: TELESCOPES ===== -->
+  <section class="section" id="sec-telescope">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-num">1</div>
+        <h2>🔭 กล้องโทรทรรศน์</h2>
+        <p>ใช้ศึกษาวัตถุท้องฟ้า วัตถุท้องฟ้าแต่ละชนิดแผ่พลังงานในช่วงความยาวคลื่นแม่เหล็กไฟฟ้าที่ต่างกัน
+          กล้องโทรทรรศน์แต่ละประเภทจึงถูกออกแบบมาเพื่อรับช่วงคลื่นเฉพาะเจาะจง</p>
+      </div>
+
+      <div class="img-card" style="margin-bottom:2rem;">
+        <img src="images/telescope_wavelengths.png" alt="ประเภทกล้องโทรทรรศน์ตามช่วงความยาวคลื่น" loading="lazy">
+        <div class="img-caption">📊 กล้องโทรทรรศน์แต่ละประเภทตามช่วงความยาวคลื่นแม่เหล็กไฟฟ้า</div>
+      </div>
+
+      <div class="tab-bar" id="tel-tabs">
+        <button class="tab-btn active" data-tab="tel-visible" onclick="switchTab('tel-section','tel-visible')">👁️
+          คลื่นแสง</button>
+        <button class="tab-btn" data-tab="tel-radio" onclick="switchTab('tel-section','tel-radio')">📡
+          คลื่นวิทยุ</button>
+        <button class="tab-btn" data-tab="tel-ir" onclick="switchTab('tel-section','tel-ir')">🌡️ อินฟราเรด</button>
+        <button class="tab-btn" data-tab="tel-uv" onclick="switchTab('tel-section','tel-uv')">💜 UV</button>
+        <button class="tab-btn" data-tab="tel-xray" onclick="switchTab('tel-section','tel-xray')">☢️ รังสีเอกซ์</button>
+        <button class="tab-btn" data-tab="tel-compare" onclick="switchTab('tel-section','tel-compare')">📊
+          ตารางเปรียบเทียบ</button>
+      </div>
+
+      <div id="tel-section">
+        <!-- VISIBLE LIGHT -->
+        <div class="tab-panel active" id="tel-visible">
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-header">
+                <h3>👁️ กล้องโทรทรรศน์ช่วงคลื่นแสง (Visible Light)</h3>
+                <div><span class="chip chip-blue">ความยาวคลื่น: 380–750 nm</span></div>
+              </div>
+              <div class="card-body">
+                <p>ใช้ตรวจจับแสงที่ตามองเห็นได้ แบ่งออกเป็น 2 แบบหลักตามหลักการทำงาน:</p>
+                <div class="accordion-item">
+                  <button class="accordion-header" onclick="toggleAccordion(this)">
+                    🔬 แบบหักเหแสง (Refractor) <em class="accordion-icon">▼</em>
+                  </button>
+                  <div class="accordion-body">
+                    <p>ใช้ <strong>เลนส์นูน 2 ชุด</strong> ได้แก่ เลนส์วัตถุ (Objective Lens) และเลนส์ตา (Eyepiece)
+                      ในการรวมแสงและขยายภาพ</p>
+                    <p><strong>ข้อดี:</strong> ภาพคมชัด เหมาะสำหรับดูวัตถุขนาดเล็กในระยะใกล้ เช่น ดวงจันทร์และดาวเคราะห์
+                    </p>
+                    <p><strong>ข้อเสีย:</strong> ผลิตขนาดใหญ่ได้ยากและมีราคาแพง เนื่องจากต้องผลิตเลนส์ที่มีคุณภาพสูง
+                      อาจเกิดความคลาดสี (Chromatic Aberration)</p>
+                    <div class="grid-2" style="gap:0.8rem;margin:0.8rem 0;">
+                      <div class="img-card">
+                        <img src="images/กล้องโทรทรรศน์แบบหักเหแสง.jpg" alt="กล้องโทรทรรศน์แบบหักเหแสง" loading="lazy">
+                        <div class="img-caption">🔬 กล้องโทรทรรศน์แบบหักเหแสง (Refractor)</div>
+                      </div>
+                      <div class="img-card">
+                        <img src="images/กล้องโทรทรรศน์แบบหักเหแสง หลักการทำงาน.jpg"
+                          alt="หลักการทำงานกล้องโทรทรรศน์แบบหักเหแสง" loading="lazy">
+                        <div class="img-caption">📐 หลักการทำงานของกล้องโทรทรรศน์แบบหักเหแสง</div>
+                      </div>
+                    </div>
+                    <div class="math-block">
+                      \[ M = \frac{f_o}{f_e} \]
+                      <div class="math-vars">
+                        <div class="var-row"><span class="var-sym">M</span><span class="var-desc">= กำลังขยาย
+                            (ไม่มีหน่วย)</span></div>
+                        <div class="var-row"><span class="var-sym">f<sub>o</sub></span><span class="var-desc">=
+                            ความยาวโฟกัสของเลนส์วัตถุ (m)</span></div>
+                        <div class="var-row"><span class="var-sym">f<sub>e</sub></span><span class="var-desc">=
+                            ความยาวโฟกัสของเลนส์ตา (m)</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <button class="accordion-header" onclick="toggleAccordion(this)">
+                    🔭 แบบสะท้อนแสง (Reflector) <em class="accordion-icon">▼</em>
+                  </button>
+                  <div class="accordion-body">
+                    <p>ใช้ <strong>กระจกเว้า (Concave Mirror)</strong> เป็นกระจกปฐมภูมิ (Primary Mirror)
+                      ในการสะท้อนและรวมแสง</p>
+                    <p><strong>ข้อดี:</strong> ผลิตขนาดใหญ่ได้ง่ายและราคาถูกกว่า ไม่เกิดความคลาดสี
+                      เหมาะกับหอดูดาวขนาดใหญ่</p>
+                    <p><strong>ข้อเสีย:</strong> เคลื่อนย้ายยาก</p>
+                    <p><strong>ตัวอย่าง:</strong> กล้องขนาด 2.4 เมตร ณ <strong>หอดูดาวแห่งชาติ ดอยอินทนนท์</strong>
+                      จังหวัดเชียงใหม่</p>
+                    <div class="grid-2" style="gap:0.8rem;margin:0.8rem 0;">
+                      <div class="img-card">
+                        <img src="images/กล้องโทรทรรศน์แบบสะท้อนแสง.jfif" alt="กล้องโทรทรรศน์แบบสะท้อนแสง"
+                          loading="lazy">
+                        <div class="img-caption">🔭 กล้องโทรทรรศน์แบบสะท้อนแสง (Reflector)</div>
+                      </div>
+                      <div class="img-card">
+                        <img src="images/กล้องโทรทรรศน์แบบสะท้อนแสง หลักการทำงาน.jpg"
+                          alt="หลักการทำงานกล้องโทรทรรศน์แบบสะท้อนแสง" loading="lazy">
+                        <div class="img-caption">📐 หลักการทำงานของกล้องโทรทรรศน์แบบสะท้อนแสง</div>
+                      </div>
+                    </div>
+                    <div class="info-box success">
+                      <div class="icon-label">💡 <span>กล้องโทรทรรศน์ฮับเบิล (HST) ใช้กระจกเว้าขนาด 2.4 เมตร
+                          โคจรรอบโลกที่ความสูงประมาณ 540 กม. เพื่อหลีกเลี่ยงผลกระทบจากบรรยากาศโลก</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="highlight-box">
+                <h4>🏔️ หอดูดาวแห่งชาติไทย</h4>
+                <p>ตั้งอยู่บนดอยอินทนนท์ จังหวัดเชียงใหม่ ที่ความสูง 2,457 เมตรจากระดับน้ำทะเล
+                  มีกล้องโทรทรรศน์แบบสะท้อนแสงขนาด 2.4 เมตร เป็นกล้องที่ใหญ่ที่สุดในเอเชียตะวันออกเฉียงใต้</p>
+                <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.6rem;">
+                  <span class="chip chip-blue">กระจกหลัก 2.4 ม.</span>
+                  <span class="chip chip-green">ใหญ่ที่สุดใน SEA</span>
+                  <span class="chip chip-orange">ดอยอินทนนท์</span>
+                </div>
+                <div class="grid-2" style="gap:0.8rem;margin-top:1rem;">
+                  <div class="img-card">
+                    <img src="images/หอดูดาวแห่งชาติไทย.jfif" alt="หอดูดาวแห่งชาติไทย ดอยอินทนนท์" loading="lazy">
+                    <div class="img-caption">🏔️ หอดูดาวแห่งชาติไทย บนดอยอินทนนท์ จ.เชียงใหม่</div>
+                  </div>
+                  <div class="img-card">
+                    <img src="images/หอดูดาวแห่งชาติไทย สงขลา.jfif" alt="หอดูดาวแห่งชาติไทย สงขลา" loading="lazy">
+                    <div class="img-caption">🏔️ หอดูดาวแห่งชาติไทย สงขลา</div>
+                  </div>
+                </div>
+              </div>
+              <div class="info-box" style="margin-top:1rem;">
+                <div class="icon-label">🌍 <strong>เหตุใดต้องส่งกล้องขึ้นสู่อวกาศ?</strong></div>
+                <p style="margin-top:0.4rem;font-size:0.9rem;">บรรยากาศโลกดูดกลืนรังสีหลายช่วงคลื่น เช่น UV รังสีเอกซ์
+                  และอินฟราเรดบางส่วน กล้องโทรทรรศน์อวกาศจึงสามารถสังเกตการณ์ได้โดยไม่ถูกบรรยากาศรบกวน
+                  ให้ภาพที่คมชัดกว่ามาก</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RADIO -->
+        <div class="tab-panel" id="tel-radio">
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-header">
+                <h3>📡 กล้องโทรทรรศน์วิทยุ (Radio Telescope)</h3>
+                <div><span class="chip chip-blue">ความยาวคลื่น: 1 mm – 10 m</span></div>
+              </div>
+              <div class="card-body">
+                <p>ใช้จานรับสัญญาณ (Dish) ขนาดใหญ่ในการรวบรวมคลื่นวิทยุจากวัตถุท้องฟ้าที่อยู่ไกลมาก
+                  สามารถทำงานได้ทั้งกลางวันและกลางคืน และไม่ถูกกระทบจากเมฆ</p>
+                <div class="info-box">
+                  <div class="icon-label">🌐 <strong>FAST (Five-hundred-meter Aperture Spherical Telescope)</strong>
+                  </div>
+                  <p style="font-size:0.9rem;margin-top:0.4rem;">กล้องโทรทรรศน์วิทยุที่ใหญ่ที่สุดในโลก
+                    ตั้งอยู่ในประเทศจีน มีเส้นผ่านศูนย์กลางถึง 500 เมตร ใช้ค้นหาสัญญาณจากนอกโลก (SETI) และศึกษา Pulsar
+                  </p>
+                  <div class="img-card" style="margin-top:0.8rem;">
+                    <img src="images/FAST (Five-hundred-meter Aperture Spherical Telescope).jpg"
+                      alt="FAST กล้องโทรทรรศน์วิทยุที่ใหญ่ที่สุดในโลก" loading="lazy">
+                    <div class="img-caption">📡 FAST — กล้องโทรทรรศน์วิทยุเส้นผ่านศูนย์กลาง 500 เมตร ประเทศจีน</div>
+                  </div>
+                </div>
+                <h4 style="margin:1rem 0 0.5rem;">วัตถุที่ศึกษาได้:</h4>
+                <ul style="padding-left:1.2rem;font-size:0.9rem;color:var(--text-mid);">
+                  <li>ซูเปอร์โนวา (Supernova remnants)</li>
+                  <li>หลุมดำมวลยวดยิ่ง (Supermassive Black Holes)</li>
+                  <li>ไมโครเวฟพื้นหลังจักรวาล (CMB)</li>
+                  <li>พัลซาร์ (Pulsars) และควาซาร์ (Quasars)</li>
+                  <li>กาแล็กซีที่อยู่ไกลมากในเอกภพยุคต้น</li>
+                </ul>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">
+                <h3>🔗 กล้องโทรทรรศน์วิทยุแบบเชื่อมต่อ (Array)</h3>
+              </div>
+              <div class="card-body">
+                <p>การเชื่อมต่อกล้องวิทยุหลายตัวเข้าด้วยกัน (Interferometry) ทำให้ได้ความละเอียดสูงมาก
+                  เสมือนมีกล้องขนาดเท่าระยะห่างระหว่างกล้อง</p>
+                <div class="info-box warning">
+                  <div class="icon-label">⭐ <strong>Event Horizon Telescope (EHT)</strong></div>
+                  <p style="font-size:0.9rem;margin-top:0.4rem;">
+                    เครือข่ายกล้องวิทยุทั่วโลกที่ร่วมกันถ่ายภาพหลุมดำครั้งแรกในประวัติศาสตร์ของกาแล็กซี M87 ในปี ค.ศ.
+                    2019 และหลุมดำ Sagittarius A* ใจกลางทางช้างเผือกในปี ค.ศ. 2022</p>
+                </div>
+                <div class="img-card" style="margin-top:1rem;">
+                  <img src="images/Event Horizon Telescope (EHT).png" alt="ภาพหลุมดำจาก Event Horizon Telescope (EHT)"
+                    loading="lazy">
+                  <div class="img-caption">📡 ภาพหลุมดำของกาแล็กซี M87 ถ่ายโดย Event Horizon Telescope (EHT) —
+                    ภาพหลุมดำครั้งแรกในประวัติศาสตร์ (2019)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- INFRARED -->
+        <div class="tab-panel" id="tel-ir">
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-header">
+                <h3>🌡️ กล้องโทรทรรศน์อินฟราเรด (Infrared Telescope)</h3>
+                <div><span class="chip chip-orange">ความยาวคลื่น: 750 nm – 1 mm</span></div>
+              </div>
+              <div class="card-body">
+                <p>ตรวจจับรังสีความร้อนจากวัตถุที่มีอุณหภูมิต่ำ สามารถมองทะลุกลุ่มฝุ่นแก๊สหนาทึบที่แสงผ่านไม่ได้
+                  เหมาะสำหรับศึกษาบริเวณกำเนิดดาวฤกษ์</p>
+                <div class="info-box">
+                  <div class="icon-label">🌟 <strong>กล้องอวกาศสปิตเซอร์ (Spitzer Space Telescope)</strong></div>
+                  <p style="font-size:0.9rem;margin-top:0.4rem;">ปฏิบัติภารกิจปี 2003–2020 ค้นพบดาวเคราะห์นอกระบบสุริยะ
+                    TRAPPIST-1 ทั้ง 7 ดวง และศึกษาการก่อตัวของดาวฤกษ์และกาแล็กซี</p>
+                </div>
+                <div class="img-card" style="margin-top:1rem;">
+                  <img src="images/Spitzer2.jpg" alt="กล้องโทรทรรศน์อวกาศสปิตเซอร์ (Spitzer Space Telescope)"
+                    loading="lazy">
+                  <div class="img-caption">🔭 กล้องโทรทรรศน์อวกาศสปิตเซอร์ (Spitzer Space Telescope) — ปฏิบัติภารกิจปี
+                    2003–2020</div>
+                </div>
+                <div class="info-box success">
+                  <div class="icon-label">🔭 <strong>กล้องโทรทรรศน์อวกาศเจมส์ เว็บบ์ (JWST)</strong></div>
+                  <p style="font-size:0.9rem;margin-top:0.4rem;">ทายาทของสปิตเซอร์ มีความไวสูงกว่ามาก
+                    สามารถตรวจวิเคราะห์องค์ประกอบบรรยากาศดาวเคราะห์นอกระบบสุริยะและมองเห็นกาแล็กซีที่เกิดขึ้นเพียง 290
+                    ล้านปีหลังบิกแบง</p>
+                </div>
+                <h4 style="margin:0.8rem 0 0.4rem;">วัตถุที่ศึกษาได้:</h4>
+                <ul style="padding-left:1.2rem;font-size:0.9rem;color:var(--text-mid);">
+                  <li>ดาวฤกษ์เกิดใหม่ที่อยู่หลังกลุ่มฝุ่น</li>
+                  <li>กาแล็กซียุคต้นของเอกภพ (redshifted)</li>
+                  <li>บรรยากาศดาวเคราะห์นอกระบบสุริยะ</li>
+                  <li>แผ่นดิสก์รอบดาวฤกษ์ที่กำลังก่อตัว</li>
+                </ul>
+              </div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:1rem;">
+              <div class="img-card">
+                <img src="images/jwst_telescope.png" alt="กล้องโทรทรรศน์อวกาศเจมส์ เว็บบ์" loading="lazy">
+                <div class="img-caption">กล้องโทรทรรศน์อวกาศเจมส์ เว็บบ์ (JWST) — กระจกหลักขนาด 6.5 เมตร</div>
+              </div>
+              <div class="highlight-box">
+                <h4>❄️ ทำไม JWST ต้องเย็นมาก?</h4>
+                <p style="font-size:0.9rem;">กล้องอินฟราเรดต้องรักษาอุณหภูมิไว้ที่ต่ำกว่า −233°C (40 K)
+                  เพื่อป้องกันไม่ให้ตัวกล้องเองแผ่รังสีความร้อนรบกวนการตรวจวัด JWST มีแผงบังแดด 5 ชั้นขนาดเท่าสนามเทนนิส
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- UV -->
+        <div class="tab-panel" id="tel-uv">
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-header">
+                <h3>💜 กล้องโทรทรรศน์อัลตราไวโอเลต (UV Telescope)</h3>
+                <div><span class="chip chip-red">ความยาวคลื่น: 10–400 nm</span></div>
+              </div>
+              <div class="card-body">
+                <p>ศึกษาวัตถุที่มีอุณหภูมิสูงมาก ซึ่งแผ่พลังงานส่วนใหญ่ในช่วงอัลตราไวโอเลต บรรยากาศโลกดูดกลืน UV
+                  เกือบทั้งหมด จึงต้องส่งกล้องขึ้นไปในอวกาศ</p>
+                <div class="info-box">
+                  <div class="icon-label">🔭 <strong>กล้องโทรทรรศน์ฮับเบิล (HST)</strong></div>
+                  <p style="font-size:0.9rem;margin-top:0.4rem;">ทำงานครอบคลุมทั้งช่วง UV แสง และอินฟราเรดใกล้
+                    โคจรที่ความสูง ~540 km เปิดปฏิบัติการตั้งแต่ปี 1990 และยังคงทำงานอยู่จนถึงปัจจุบัน</p>
+                </div>
+                <h4 style="margin:0.8rem 0 0.4rem;">วัตถุที่ศึกษาได้:</h4>
+                <ul style="padding-left:1.2rem;font-size:0.9rem;color:var(--text-mid);">
+                  <li>สสารระหว่างดาว (Interstellar Medium)</li>
+                  <li>เนบิวลาอุณหภูมิสูง</li>
+                  <li>ดาวฤกษ์อุณหภูมิสูงประเภท O และ B</li>
+                  <li>ชั้นบรรยากาศดาวเคราะห์ในระบบสุริยะ</li>
+                </ul>
+              </div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:1rem;">
+              <div class="img-card">
+                <img src="images/กล้องโทรทรรศน์ฮับเบิล (HST).jpeg" alt="กล้องโทรทรรศน์อวกาศฮับเบิล (HST)"
+                  loading="lazy">
+                <div class="img-caption">🔭 กล้องโทรทรรศน์อวกาศฮับเบิล (Hubble Space Telescope) — โคจรที่ความสูง ~540
+                  กม.</div>
+              </div>
+              <div class="card">
+                <div class="card-header">
+                  <h3>✨ ผลงานสำคัญของกล้องฮับเบิล</h3>
+                </div>
+                <div class="card-body">
+                  <ul style="padding-left:1.2rem;font-size:0.9rem;color:var(--text-mid);line-height:2;">
+                    <li>ยืนยันการขยายตัวของเอกภพด้วยการวัด Hubble Constant</li>
+                    <li>ถ่ายภาพ <em>Hubble Deep Field</em> เผยกาแล็กซีนับพันในพื้นที่เล็กมาก</li>
+                    <li>ค้นพบพลังงานมืด (Dark Energy) จากการศึกษา Supernova ไกล</li>
+                    <li>ถ่ายภาพ Pillars of Creation ใน Eagle Nebula</li>
+                    <li>ศึกษาชั้นบรรยากาศของดาวเคราะห์ในระบบสุริยะ</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- X-RAY -->
+        <div class="tab-panel" id="tel-xray">
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-header">
+                <h3>☢️ กล้องโทรทรรศน์รังสีเอกซ์ (X-ray Telescope)</h3>
+                <div><span class="chip chip-red">ความยาวคลื่น: 0.01–10 nm</span></div>
+              </div>
+              <div class="card-body">
+                <p>ศึกษาวัตถุที่มีอุณหภูมิสูงมาก (หลายล้านองศา) หรือมีสนามโน้มถ่วงรุนแรง
+                  บรรยากาศโลกดูดกลืนรังสีเอกซ์ทั้งหมด จึงต้องส่งขึ้นอวกาศเสมอ</p>
+                <div class="info-box">
+                  <div class="icon-label">🌌 <strong>กล้องจันทรา (Chandra X-ray Observatory)</strong></div>
+                  <p style="font-size:0.9rem;margin-top:0.4rem;">ปล่อยขึ้นสู่อวกาศปี 1999 ศึกษาหลุมดำ ดาวนิวตรอน
+                    และก๊าซร้อนในกระจุกกาแล็กซี โคจรที่ความสูงสูงสุดถึง 139,000 กม.</p>
+                </div>
+                <div class="img-card" style="margin-top:1rem;">
+                  <img src="images/กล้องจันทรา (Chandra X-ray Observatory).jpg"
+                    alt="กล้องจันทรา (Chandra X-ray Observatory)" loading="lazy">
+                  <div class="img-caption">🌌 กล้องจันทรา (Chandra X-ray Observatory) — กล้องโทรทรรศน์รังสีเอกซ์ของ NASA
+                    ปล่อยปี 1999</div>
+                </div>
+                <div class="info-box warning">
+                  <div class="icon-label">🔭 <strong>กล้อง XMM-Newton (ESA)</strong></div>
+                  <p style="font-size:0.9rem;margin-top:0.4rem;">กล้องรังสีเอกซ์ขององค์การอวกาศยุโรป
+                    มีพื้นที่รับสัญญาณใหญ่ที่สุดในบรรดากล้องรังสีเอกซ์ทั้งหมด</p>
+                </div>
+                <div class="img-card" style="margin-top:1rem;">
+                  <img src="images/กล้อง XMM-Newton (ESA).jpg" alt="กล้อง XMM-Newton (ESA)" loading="lazy">
+                  <div class="img-caption">🔭 กล้อง XMM-Newton (ESA) — กล้องโทรทรรศน์รังสีเอกซ์ขององค์การอวกาศยุโรป
+                  </div>
+                </div>
+                <h4 style="margin:0.8rem 0 0.4rem;">วัตถุที่ศึกษาได้:</h4>
+                <ul style="padding-left:1.2rem;font-size:0.9rem;color:var(--text-mid);">
+                  <li>หลุมดำมวลยวดยิ่ง (Supermassive Black Holes)</li>
+                  <li>ดาวนิวตรอน (Neutron Stars)</li>
+                  <li>ก๊าซร้อนในกระจุกกาแล็กซี</li>
+                  <li>เศษซากซูเปอร์โนวา</li>
+                </ul>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">
+                <h3>⚡ หลักการทำงาน</h3>
+              </div>
+              <div class="card-body">
+                <p>รังสีเอกซ์มีพลังงานสูงมากจนทะลุผ่านกระจกธรรมดา
+                  ต้องใช้กระจกพิเศษที่มีพื้นผิวเกือบขนานกับทิศทางของรังสี (Grazing Incidence) เพื่อสะท้อนรังสีเอกซ์ได้
+                </p>
+                <div class="math-block">
+                  \[ E = h\nu = \frac{hc}{\lambda} \]
+                  <div class="math-vars">
+                    <div class="var-row"><span class="var-sym">E</span><span class="var-desc">= พลังงานของโฟตอน (J หรือ
+                        eV)</span></div>
+                    <div class="var-row"><span class="var-sym">h</span><span class="var-desc">= ค่าคงที่ของพลังค์ =
+                        6.626×10⁻³⁴ J·s</span></div>
+                    <div class="var-row"><span class="var-sym">ν</span><span class="var-desc">= ความถี่ของคลื่น
+                        (Hz)</span></div>
+                    <div class="var-row"><span class="var-sym">c</span><span class="var-desc">= ความเร็วแสง = 3×10⁸
+                        m/s</span></div>
+                    <div class="var-row"><span class="var-sym">λ</span><span class="var-desc">= ความยาวคลื่น (m)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- COMPARE TABLE -->
+        <div class="tab-panel" id="tel-compare">
+          <div style="overflow-x:auto;">
+            <table class="tel-table">
+              <thead>
+                <tr>
+                  <th>ประเภทกล้อง</th>
+                  <th>ช่วงคลื่น</th>
+                  <th>ความยาวคลื่น</th>
+                  <th>วัตถุที่ศึกษา</th>
+                  <th>ตัวอย่างกล้อง</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>คลื่นแสง</strong></td>
+                  <td><span class="wave-badge" style="background:#f59e0b;">Visible</span></td>
+                  <td>380–750 nm</td>
+                  <td>ดวงจันทร์ ดาวเคราะห์ เนบิวลา ดาวฤกษ์</td>
+                  <td>Hubble (HST), หอดูดาวดอยอินทนนท์</td>
+                </tr>
+                <tr>
+                  <td><strong>คลื่นวิทยุ</strong></td>
+                  <td><span class="wave-badge" style="background:#6b7280;">Radio</span></td>
+                  <td>1 mm – 10 m</td>
+                  <td>ซูเปอร์โนวา หลุมดำ CMB พัลซาร์</td>
+                  <td>FAST, VLA, EHT</td>
+                </tr>
+                <tr>
+                  <td><strong>อินฟราเรด</strong></td>
+                  <td><span class="wave-badge" style="background:#ef4444;">IR</span></td>
+                  <td>750 nm – 1 mm</td>
+                  <td>ดาวฤกษ์เกิดใหม่ กาแล็กซียุคต้น บรรยากาศดาวเคราะห์</td>
+                  <td>JWST, Spitzer</td>
+                </tr>
+                <tr>
+                  <td><strong>อัลตราไวโอเลต</strong></td>
+                  <td><span class="wave-badge" style="background:#7c3aed;">UV</span></td>
+                  <td>10–400 nm</td>
+                  <td>สสารระหว่างดาว เนบิวลาร้อน ดาวฤกษ์ O-B</td>
+                  <td>Hubble, GALEX</td>
+                </tr>
+                <tr>
+                  <td><strong>รังสีเอกซ์</strong></td>
+                  <td><span class="wave-badge" style="background:#dc2626;">X-ray</span></td>
+                  <td>0.01–10 nm</td>
+                  <td>หลุมดำ ดาวนิวตรอน ก๊าซร้อนในกระจุกกาแล็กซี</td>
+                  <td>Chandra, XMM-Newton</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div><!-- end tel-section -->
+    </div>
+  </section>
+
+
+  <!-- ===== SECTION 2: SPACECRAFT & STATIONS ===== -->
+  <section class="section section-alt" id="sec-spacecraft">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-num">2</div>
+        <h2>🛸 ยานอวกาศ สถานีอวกาศ และระบบขนส่ง</h2>
+        <p>ยานอวกาศและสถานีอวกาศเป็นเครื่องมือสำคัญในการสำรวจระบบสุริยะและวิจัยในสภาพแวดล้อมอวกาศ</p>
+      </div>
+
+      <div class="tab-bar" id="craft-tabs">
+        <button class="tab-btn active" data-tab="craft-probe" onclick="switchTab('craft-section','craft-probe')">🤖
+          ยานสำรวจ</button>
+        <button class="tab-btn" data-tab="craft-iss" onclick="switchTab('craft-section','craft-iss')">🏭 สถานีอวกาศ
+          ISS</button>
+        <button class="tab-btn" data-tab="craft-rocket" onclick="switchTab('craft-section','craft-rocket')">🚀
+          จรวดและระบบขนส่ง</button>
+      </div>
+
+      <div id="craft-section">
+        <!-- PROBES -->
+        <div class="tab-panel active" id="craft-probe">
+          <div class="grid-2" style="margin-bottom:1.5rem;">
+            <div>
+              <h3 style="color:var(--primary-dark);margin-bottom:1rem;">🌍 ยานสำรวจที่สำคัญ</h3>
+              <div class="accordion-item">
+                <button class="accordion-header" onclick="toggleAccordion(this)">🌙 ยานอะพอลโล (Apollo) — ดวงจันทร์ <em
+                    class="accordion-icon">▼</em></button>
+                <div class="accordion-body">
+                  <p>NASA ส่งนักบินอวกาศเหยียบดวงจันทร์ครั้งแรกปี 1969 ผ่านโครงการ Apollo ยาน Apollo 11 พา Neil
+                    Armstrong และ Buzz Aldrin ลงสัมผัสพื้นผิวดวงจันทร์ได้สำเร็จ รวมทั้งสิ้น 6 ภารกิจที่ลงจอดบนดวงจันทร์
+                    (Apollo 11–17 ยกเว้น 13)</p>
+                  <div class="img-card" style="margin-top:0.8rem;">
+                    <img src="images/Apollo_11_Launch_-_GPN-2000-000630.jpg" alt="การปล่อยยาน Apollo 11" loading="lazy">
+                    <div class="img-caption">🚀 การปล่อยยาน Apollo 11 — ภารกิจเหยียบดวงจันทร์ครั้งแรกของมนุษย์ (1969)
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header" onclick="toggleAccordion(this)">🔴 ยานคิวริออสซิตี้ &amp;
+                  เพอร์เซเวียแรนซ์ — ดาวอังคาร <em class="accordion-icon">▼</em></button>
+                <div class="accordion-body">
+                  <p><strong>Curiosity (2011–ปัจจุบัน):</strong> ศึกษาสภาพแวดล้อมใน Gale Crater
+                    ยืนยันว่าดาวอังคารเคยมีน้ำที่อาจรองรับสิ่งมีชีวิตได้</p>
+                  <div class="img-card" style="margin:0.8rem 0;">
+                    <img src="images/Curiosity_-_The_Next_Mars_Rover.jpg" alt="ยาน Curiosity สำรวจดาวอังคาร"
+                      loading="lazy">
+                    <div class="img-caption">🤖 ยาน Curiosity — สำรวจ Gale Crater บนดาวอังคาร (2011–ปัจจุบัน)</div>
+                  </div>
+                  <p><strong>Perseverance (2021–ปัจจุบัน):</strong> ปฏิบัติการใน Jezero Crater
+                    เก็บตัวอย่างหินเพื่อส่งกลับโลก (Mars Sample Return) มาพร้อมเฮลิคอปเตอร์ Ingenuity
+                    ที่บินครั้งแรกในอากาศโลกอื่น</p>
+                  <div class="img-card" style="margin:0.8rem 0;">
+                    <img src="images/Perseverance.jpeg" alt="ยาน Perseverance สำรวจดาวอังคาร" loading="lazy">
+                    <div class="img-caption">🤖 ยาน Perseverance — สำรวจ Jezero Crater บนดาวอังคาร (2021–ปัจจุบัน)</div>
+                  </div>
+                  <div class="img-card" style="margin:0.8rem 0;">
+                    <img src="images/Ingenuity.jfif" alt="เฮลิคอปเตอร์ Ingenuity บนดาวอังคาร" loading="lazy">
+                    <div class="img-caption">🚁 เฮลิคอปเตอร์ Ingenuity — บินครั้งแรกในชั้นบรรยากาศของดาวเคราะห์ดวงอื่น
+                      (2021)</div>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header" onclick="toggleAccordion(this)">♃ ยานจูโน (Juno) — ดาวพฤหัสบดี <em
+                    class="accordion-icon">▼</em></button>
+                <div class="accordion-body">
+                  <p>ปล่อยปี 2011 เดินทางถึงดาวพฤหัสบดีปี 2016 โคจรผ่านขั้วของดาวพฤหัสเพื่อศึกษาสนามแม่เหล็ก องค์ประกอบ
+                    และโครงสร้างภายใน ถ่ายภาพพายุขนาดยักษ์รวมทั้ง Great Red Spot</p>
+                  <div class="img-card" style="margin-top:0.8rem;">
+                    <img src="images/ยานจูโน (Juno).png" alt="ยานจูโน (Juno) สำรวจดาวพฤหัสบดี" loading="lazy">
+                    <div class="img-caption">♃ ยานจูโน (Juno) — ศึกษาสนามแม่เหล็กและโครงสร้างของดาวพฤหัสบดี</div>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header" onclick="toggleAccordion(this)">♄ ยานแคสสินี–ฮอยเกนส์ — ดาวเสาร์ <em
+                    class="accordion-icon">▼</em></button>
+                <div class="accordion-body">
+                  <p>ปฏิบัติการ 1997–2017 ส่ง Probe ฮอยเกนส์ลงบนดวงจันทร์ไททัน ค้นพบทะเลเมทาน
+                    ค้นพบไอน้ำพุ่งออกจากดวงจันทร์เอนเซลาดัส ซึ่งบ่งชี้ถึงมหาสมุทรใต้พื้นผิวที่อาจเอื้อต่อสิ่งมีชีวิต</p>
+                  <div class="img-card" style="margin-top:0.8rem;">
+                    <img src="images/Cassini_Saturn_Orbit_Insertion.jpg" alt="ยาน Cassini เข้าสู่วงโคจรดาวเสาร์"
+                      loading="lazy">
+                    <div class="img-caption">♄ ยาน Cassini–Huygens — ขณะเข้าสู่วงโคจรดาวเสาร์ (Saturn Orbit Insertion)
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header" onclick="toggleAccordion(this)">🌌 ยานนิวฮอไรซันส์ (New Horizons) —
+                  พลูโต <em class="accordion-icon">▼</em></button>
+                <div class="accordion-body">
+                  <p>ปล่อยปี 2006 เดินทางถึงพลูโตปี 2015 ถ่ายภาพพลูโตแบบใกล้ชิดเป็นครั้งแรก พบพื้นที่รูปหัวใจ (Tombaugh
+                    Regio) และภูเขาน้ำแข็ง ปัจจุบันกำลังเดินทางออกสู่แถบไคเปอร์</p>
+                  <div class="img-card" style="margin-top:0.8rem;">
+                    <img src="images/New_Horizons_spacecraft_model_1.png" alt="ยาน New Horizons" loading="lazy">
+                    <div class="img-caption">🌌 ยาน New Horizons — ยานลำแรกที่สำรวจพลูโตแบบใกล้ชิด (2015)</div>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header" onclick="toggleAccordion(this)">☀️ ยานปาร์กเกอร์ (Parker Solar Probe) —
+                  ดวงอาทิตย์ <em class="accordion-icon">▼</em></button>
+                <div class="accordion-body">
+                  <p><strong>Parker Solar Probe (2018–ปัจจุบัน):</strong> ยานสำรวจดวงอาทิตย์ของ NASA
+                    ที่ถูกปล่อยขึ้นสู่อวกาศเมื่อวันที่ 12 สิงหาคม 2018 มีวัตถุประสงค์เพื่อศึกษาชั้นบรรยากาศชั้นนอก
+                    (โคโรนา) ของดวงอาทิตย์ในระยะใกล้ชิดเป็นครั้งแรกในประวัติศาสตร์</p>
+                  <div class="grid-2" style="gap:0.8rem;margin:0.8rem 0;">
+                    <div class="img-card">
+                      <img src="images/Parker Solar Probe1.jpg" alt="ยานปาร์กเกอร์ (Parker Solar Probe)" loading="lazy">
+                      <div class="img-caption">☀️ ยานปาร์กเกอร์ (Parker Solar Probe) —
+                        ยานสำรวจดวงอาทิตย์ที่เข้าใกล้มากที่สุด</div>
+                    </div>
+                    <div class="img-card">
+                      <img src="images/Parker Solar Probe Orbit.jfif"
+                        alt="เส้นทางวงโคจรของยานปาร์กเกอร์ (Parker Solar Probe)" loading="lazy">
+                      <div class="img-caption">🪐 เส้นทางวงโคจรของยานปาร์กเกอร์ (Parker Solar Probe)
+                        ที่ใช้แรงโน้มถ่วงของดาวศุกร์เป็นตัวช่วย</div>
+                    </div>
+                  </div>
+                  <div class="info-box warning">
+                    <div class="icon-label">🔥 <strong>สถิติที่น่าทึ่ง</strong></div>
+                    <p style="font-size:0.9rem;margin-top:0.4rem;">ยานปาร์กเกอร์เข้าใกล้ดวงอาทิตย์ที่สุดในระยะประมาณ
+                      <strong>6.1 ล้านกิโลเมตร</strong> (ประมาณ 8.86 รัศมีดวงอาทิตย์)
+                      และทำสถิติยานอวกาศที่เร็วที่สุดในประวัติศาสตร์ด้วยความเร็วสูงสุดถึง <strong>692,000
+                        กม./ชม.</strong> (~0.064% ของความเร็วแสง)
+                    </p>
+                  </div>
+                  <h4 style="margin:1rem 0 0.5rem;">🎯 วัตถุประสงค์หลักของภารกิจ:</h4>
+                  <ul style="padding-left:1.2rem;font-size:0.9rem;color:var(--text-mid);">
+                    <li>ศึกษากลไกการให้ความร้อนของโคโรนาดวงอาทิตย์ที่มีอุณหภูมิสูงกว่าพื้นผิวหลายล้านเท่า</li>
+                    <li>วิเคราะห์แหล่งกำเนิดและการเร่งความเร็วของลมสุริยะ (Solar Wind)</li>
+                    <li>ศึกษากลไกการเร่งอนุภาคพลังงานสูงในบรรยากาศดวงอาทิตย์</li>
+                    <li>เก็บข้อมูลสนามแม่เหล็กและสนามไฟฟ้าในชั้นโคโรนา</li>
+                  </ul>
+                  <div class="info-box success" style="margin-top:0.8rem;">
+                    <div class="icon-label">🛡️ <strong>ระบบป้องกันความร้อน</strong></div>
+                    <p style="font-size:0.9rem;margin-top:0.4rem;">ยานติดตั้ง <strong>แผ่นกันความร้อน (Thermal
+                        Protection System)</strong> หนา 11.4 cm ทำจากคาร์บอนผสม สามารถทนต่ออุณหภูมิได้ถึง
+                      <strong>1,370°C</strong> เพื่อปกป้องอุปกรณ์ภายในที่ทำงานที่อุณหภูมิห้องปกติ
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <h3 style="color:var(--primary-dark);margin-bottom:1rem;">🚀 ยานที่ออกนอกระบบสุริยะ</h3>
+              <div class="card">
+                <div class="card-header">
+                  <h3>🌠 Voyager 1 &amp; 2</h3>
+                </div>
+                <div class="card-body">
+                  <div class="img-card" style="margin-bottom:1rem;">
+                    <img src="images/Voyager 1 &amp; 2.webp" alt="ยาน Voyager 1 และ Voyager 2" loading="lazy">
+                    <div class="img-caption">🌠 ยาน Voyager 1 &amp; 2 — วัตถุที่มนุษย์สร้างที่อยู่ไกลที่สุดในจักรวาล
+                    </div>
+                  </div>
+                  <p>ปล่อยปี 1977 ผ่านดาวพฤหัส ดาวเสาร์ ดาวยูเรนัส และดาวเนปจูน ปัจจุบัน Voyager 1 อยู่ห่างจากโลกมากกว่า
+                    23,000 ล้านกิโลเมตร เป็นวัตถุที่มนุษย์สร้างที่อยู่ไกลที่สุดในจักรวาล อยู่ในอวกาศระหว่างดาวฤกษ์
+                    (Interstellar Space) แล้ว</p>
+                  <div class="math-block">
+                    \[ v_{escape} = \sqrt{\frac{2GM}{r}} \approx 11.2 \text{ km/s} \]
+                    <div class="math-vars">
+                      <div class="var-row"><span class="var-sym">v<sub>esc</sub></span><span class="var-desc">=
+                          ความเร็วหลุดพ้น (m/s)</span></div>
+                      <div class="var-row"><span class="var-sym">G</span><span class="var-desc">= ค่าคงที่โน้มถ่วง =
+                          6.674×10⁻¹¹ N·m²/kg²</span></div>
+                      <div class="var-row"><span class="var-sym">M</span><span class="var-desc">= มวลของโลก = 5.972×10²⁴
+                          kg</span></div>
+                      <div class="var-row"><span class="var-sym">r</span><span class="var-desc">= รัศมีโลก = 6.371×10⁶
+                          m</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ISS -->
+        <div class="tab-panel" id="craft-iss">
+          <div class="grid-2">
+            <div>
+              <div class="img-card" style="margin-bottom:1rem;">
+                <img src="images/สถานีอวกาศนานาชาติ (ISS).jpg" alt="สถานีอวกาศนานาชาติ ISS" loading="lazy">
+                <div class="img-caption">🏭 สถานีอวกาศนานาชาติ (ISS) — ห้องปฏิบัติการในสภาพไร้น้ำหนัก</div>
+              </div>
+            </div>
+            <div>
+              <h3 style="color:var(--primary-dark);margin-bottom:1rem;">🏭 สถานีอวกาศนานาชาติ (ISS)</h3>
+              <div class="grid-2" style="gap:0.8rem;margin-bottom:1rem;">
+                <div class="card" style="padding:0.8rem;text-align:center;">
+                  <div style="font-size:1.5rem;">📏</div>
+                  <div style="font-weight:700;font-size:0.85rem;">ขนาด</div>
+                  <div style="font-size:0.8rem;color:var(--text-light);">109 × 73 เมตร</div>
+                </div>
+                <div class="card" style="padding:0.8rem;text-align:center;">
+                  <div style="font-size:1.5rem;">⚡</div>
+                  <div style="font-weight:700;font-size:0.85rem;">พลังงาน</div>
+                  <div style="font-size:0.8rem;color:var(--text-light);">Solar panels 2,500 m²</div>
+                </div>
+                <div class="card" style="padding:0.8rem;text-align:center;">
+                  <div style="font-size:1.5rem;">🌍</div>
+                  <div style="font-weight:700;font-size:0.85rem;">ความสูงวงโคจร</div>
+                  <div style="font-size:0.8rem;color:var(--text-light);">~408 กม.</div>
+                </div>
+                <div class="card" style="padding:0.8rem;text-align:center;">
+                  <div style="font-size:1.5rem;">⏱️</div>
+                  <div style="font-weight:700;font-size:0.85rem;">รอบโลก</div>
+                  <div style="font-size:0.8rem;color:var(--text-light);">92 นาที/รอบ</div>
+                </div>
+              </div>
+              <h4 style="margin-bottom:0.5rem;">🔬 งานวิจัยที่ทำบน ISS:</h4>
+              <ul style="padding-left:1.2rem;font-size:0.9rem;color:var(--text-mid);line-height:2;">
+                <li><strong>ชีวการแพทย์:</strong> ผลกระทบของไร้น้ำหนักต่อกระดูก กล้ามเนื้อ และระบบหัวใจ</li>
+                <li><strong>เภสัชกรรม:</strong> การเติบโตของผลึกโปรตีนเพื่อพัฒนายาใหม่</li>
+                <li><strong>วัสดุศาสตร์:</strong> กระบวนการเผาไหม้ที่มีประสิทธิภาพสูงกว่าบนโลก</li>
+                <li><strong>ชีววิทยา:</strong> การเปลี่ยนแปลงทางพันธุกรรมในอวกาศ</li>
+                <li><strong>ฟิสิกส์:</strong> การทดลอง Bose-Einstein Condensate ที่เย็นที่สุดในจักรวาล</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- ROCKET -->
+        <div class="tab-panel" id="craft-rocket">
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-header">
+                <h3>🚀 หลักการทำงานของจรวด</h3>
+              </div>
+              <div class="card-body">
+                <p>จรวดทำงานตามกฎการเคลื่อนที่ข้อที่สามของนิวตัน — แรงปฏิกิริยา โดยพ่นก๊าซร้อนออกด้านหลังด้วยความเร็วสูง
+                  ทำให้จรวดเคลื่อนที่ไปข้างหน้า</p>
+                <div class="math-block">
+                  \[ \Delta v = v_e \ln\!\left(\frac{m_0}{m_f}\right) \]
+                  <div class="math-vars">
+                    <div class="var-row"><span class="var-sym">Δv</span><span class="var-desc">= การเปลี่ยนแปลงความเร็ว
+                        (m/s)</span></div>
+                    <div class="var-row"><span class="var-sym">v<sub>e</sub></span><span class="var-desc">=
+                        ความเร็วไอเสีย (Exhaust Velocity) (m/s)</span></div>
+                    <div class="var-row"><span class="var-sym">m<sub>0</sub></span><span class="var-desc">=
+                        มวลเริ่มต้นรวมเชื้อเพลิง (kg)</span></div>
+                    <div class="var-row"><span class="var-sym">m<sub>f</sub></span><span class="var-desc">=
+                        มวลสุดท้ายหลังเผาเชื้อเพลิง (kg)</span></div>
+                  </div>
+                </div>
+                <p style="font-size:0.85rem;">สมการนี้เรียกว่า <strong>สมการ Tsiolkovsky Rocket Equation</strong>
+                  ใช้คำนวณ Δv ที่จรวดสามารถทำได้จากอัตราส่วนมวล</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">
+                <h3>♻️ จรวดนำกลับมาใช้ใหม่ (Reusable Rockets)</h3>
+              </div>
+              <div class="card-body">
+                <p>การพัฒนาจรวดที่นำกลับมาใช้ใหม่ได้ช่วยลดต้นทุนการส่งสัตรา คาดว่าลดได้ถึง 90%
+                  เมื่อเทียบกับจรวดแบบใช้ครั้งเดียว</p>
+                <div style="display:flex;flex-direction:column;gap:1rem;margin-top:0.8rem;">
+                  <div>
+                    <div class="img-card" style="margin-bottom:0.5rem;">
+                      <img src="images/SpaceX Falcon 9.png" alt="ยาน SpaceX Falcon 9" loading="lazy">
+                      <div class="img-caption">🚀 SpaceX Falcon 9 — จรวดบูสเตอร์ชั้นแรกสามารถนำกลับมาใช้ใหม่ได้</div>
+                    </div>
+                    <div class="info-box" style="margin:0;">
+                      <strong>SpaceX Falcon 9</strong>
+                      <p style="font-size:0.8rem;margin:0.3rem 0 0;">จรวดบูสเตอร์ชั้นแรกสามารถลงจอดและนำกลับมาใช้ใหม่ได้
+                        ลดต้นทุนลงอย่างมีนัยสำคัญ</p>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="img-card" style="margin-bottom:0.5rem;">
+                      <img src="images/SpaceX Starship(1).jpg" alt="ยาน SpaceX Starship" loading="lazy">
+                      <div class="img-caption">🚀 SpaceX Starship — จรวดขนาดใหญ่ที่สุดในประวัติศาสตร์</div>
+                    </div>
+                    <div class="img-card" style="margin-bottom:0.5rem;">
+                      <img src="images/SpaceX Starship.webp" alt="ขนาดยาน SpaceX Starship เปรียบเทียบ" loading="lazy">
+                      <div class="img-caption">📏 ขนาดเปรียบเทียบของ SpaceX Starship กับยานอวกาศอื่น</div>
+                    </div>
+                    <div class="info-box warning" style="margin:0;">
+                      <strong>SpaceX Starship</strong>
+                      <p style="font-size:0.8rem;margin:0.3rem 0 0;">จรวดขนาดใหญ่ที่สุดเท่าที่เคยสร้าง
+                        ออกแบบให้นำกลับมาใช้ใหม่ได้ทั้งหมด เป้าหมายส่งมนุษย์ไปดาวอังคาร</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== SECTION 3: SATELLITES & ORBITS ===== -->
+  <section class="section" id="sec-satellite">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-num">3</div>
+        <h2>🛰️ ดาวเทียมและวงโคจร</h2>
+        <p>ดาวเทียมถูกส่งขึ้นสู่วงโคจรระดับต่างๆ ตามวัตถุประสงค์การใช้งาน แต่ละระดับมีลักษณะและข้อดีแตกต่างกัน</p>
+      </div>
+
+      <div class="grid-2" style="align-items:start;">
+        <div>
+          <div class="img-card" style="margin-bottom:1.5rem;">
+            <img src="images/satellite_orbits.png" alt="วงโคจรดาวเทียม LEO MEO GEO" loading="lazy">
+            <div class="img-caption">วงโคจรดาวเทียม 3 ระดับ: LEO, MEO และ GEO</div>
+          </div>
+          <div class="math-block">
+            \[ T = 2\pi\sqrt{\frac{a^3}{GM}} \]
+            <div class="math-vars">
+              <div class="var-row"><span class="var-sym">T</span><span class="var-desc">= คาบการโคจร (วินาที)</span>
+              </div>
+              <div class="var-row"><span class="var-sym">a</span><span class="var-desc">= กึ่งแกนเอก
+                  (ระยะจากจุดศูนย์กลางโลก) (m)</span></div>
+              <div class="var-row"><span class="var-sym">G</span><span class="var-desc">= ค่าคงที่โน้มถ่วง (6.674×10⁻¹¹
+                  N·m²/kg²)</span></div>
+              <div class="var-row"><span class="var-sym">M</span><span class="var-desc">= มวลโลก (5.972×10²⁴ kg)</span>
+              </div>
+            </div>
+          </div>
+          <p style="font-size:0.85rem;color:var(--text-light);text-align:center;">กฎของเคปเลอร์ข้อที่สาม:
+            คาบการโคจรแปรตาม a<sup>3/2</sup></p>
+        </div>
+        <div>
+          <div class="orbit-cards">
+            <div class="orbit-card leo">
+              <div class="orbit-alt">🟢 LEO — 160–2,000 km</div>
+              <h4>วงโคจรใกล้โลก (Low Earth Orbit)</h4>
+              <p style="font-size:0.85rem;margin-top:0.5rem;color:var(--text-mid);">คาบการโคจรประมาณ 90–120 นาที
+                ใช้สำหรับ:</p>
+              <ul style="font-size:0.85rem;color:var(--text-mid);padding-left:1.1rem;margin-top:0.3rem;">
+                <li>สำรวจทรัพยากรธรรมชาติ (THEOS, LANDSAT)</li>
+                <li>ถ่ายภาพอุตุนิยมวิทยาในระยะใกล้</li>
+                <li>สถานีอวกาศ ISS</li>
+                <li>เครือข่าย Starlink (ดาวเทียมอินเทอร์เน็ต)</li>
+              </ul>
+              <div style="margin-top:0.6rem;"><span class="chip chip-green">ความหน่วงต่ำ</span><span
+                  class="chip chip-green">ภาพชัดเจน</span></div>
+            </div>
+            <div class="orbit-card meo">
+              <div class="orbit-alt">🟠 MEO — 2,000–35,780 km</div>
+              <h4>วงโคจรระดับกลาง (Medium Earth Orbit)</h4>
+              <p style="font-size:0.85rem;margin-top:0.5rem;color:var(--text-mid);">คาบการโคจรประมาณ 2–24 ชั่วโมง
+                ใช้สำหรับ:</p>
+              <ul style="font-size:0.85rem;color:var(--text-mid);padding-left:1.1rem;margin-top:0.3rem;">
+                <li>ระบบนำทาง GPS (24 ดวง ใน 6 ระนาบ)</li>
+                <li>ระบบ GLONASS (รัสเซีย)</li>
+                <li>ระบบ Galileo (ยุโรป)</li>
+                <li>ระบบ BeiDou (จีน)</li>
+              </ul>
+              <div style="margin-top:0.6rem;"><span class="chip chip-orange">ครอบคลุมทั่วโลก</span></div>
+            </div>
+            <div class="orbit-card geo">
+              <div class="orbit-alt">🔴 GEO — ~35,786 km</div>
+              <h4>วงโคจรค้างฟ้า (Geostationary Orbit)</h4>
+              <p style="font-size:0.85rem;margin-top:0.5rem;color:var(--text-mid);">คาบการโคจร = 24 ชั่วโมง
+                ดาวเทียมดูเหมือนนิ่งอยู่กับที่ ใช้สำหรับ:</p>
+              <ul style="font-size:0.85rem;color:var(--text-mid);padding-left:1.1rem;margin-top:0.3rem;">
+                <li>การสื่อสาร (ดาวเทียมไทยคม)</li>
+                <li>พยากรณ์อากาศ (ฮิมาวาริ, GOES)</li>
+                <li>โทรทัศน์ดาวเทียม</li>
+              </ul>
+              <div style="margin-top:0.6rem;"><span class="chip chip-red">ครอบคลุม 1/3 โลก</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="highlight-box" style="margin-top:2rem;">
+        <h4>🛰️ ดาวเทียมของไทย: แบ่งตามลักษณะการใช้งาน 4 กลุ่มหลัก</h4>
+        <div class="img-card" style="margin-bottom:1rem;">
+          <img src="images/ดาวเทียมไทย.jpg" alt="ดาวเทียมของไทย" loading="lazy">
+          <div class="img-caption">🛰️ ดาวเทียมของไทย — ภาพรวมดาวเทียมที่ดำเนินการโดยหน่วยงานไทย</div>
+        </div>
+        <p style="margin-bottom:1rem;">ประเทศไทยมีดาวเทียมที่ดำเนินการและพัฒนาโดยหน่วยงานของรัฐและเอกชน
+          โดยสามารถแบ่งตามลักษณะการใช้งานได้เป็น 4 กลุ่มหลัก ดังนี้</p>
+
+        <!-- กลุ่มที่ 1: ดาวเทียมสื่อสาร -->
+        <div class="accordion-item" style="margin-bottom:0.6rem;">
+          <button class="accordion-header" onclick="toggleAccordion(this)">📡 ดาวเทียมสื่อสาร (Communication Satellites)
+            <em class="accordion-icon">▼</em></button>
+          <div class="accordion-body">
+            <p>ดาวเทียมสื่อสารของไทยส่วนใหญ่โคจรอยู่ในวงโคจรค้างฟ้า (GEO) ที่ระยะสูงประมาณ 35,786 กม.
+              เพื่อให้บริการโทรคมนาคม โทรทัศน์ผ่านดาวเทียม และอินเทอร์เน็ต</p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin:0.6rem 0;">
+              <span class="chip chip-blue">GEO 35,786 km</span>
+              <span class="chip chip-orange">ครอบคลุม 1/3 ของโลก</span>
+            </div>
+            <h5 style="margin:0.8rem 0 0.4rem;color:var(--primary-dark);">ดาวเทียมไทยคม (Thaicom)</h5>
+            <p style="font-size:0.9rem;">บริหารโดย <strong>บริษัท ไทยคม จำกัด (มหาชน)</strong>
+              เป็นดาวเทียมสื่อสารเชิงพาณิชย์ของไทย ให้บริการโทรทัศน์ โทรคมนาคม
+              และอินเทอร์เน็ตผ่านดาวเทียมทั่วภูมิภาคเอเชียแปซิฟิก</p>
+            <div class="grid-2" style="gap:0.8rem;margin-top:0.8rem;">
+              <div>
+                <div class="img-card" style="margin-bottom:0.5rem;">
+                  <img src="images/ไทยคม 4 (iPSTAR).jpg" alt="ดาวเทียมไทยคม 4 iPSTAR" loading="lazy">
+                  <div class="img-caption">📡 ดาวเทียมไทยคม 4 (iPSTAR) — ดาวเทียมบรอดแบนด์ขนาดใหญ่ที่สุดในโลกในปี 2005</div>
+                </div>
+                <div class="info-box" style="margin:0;">
+                  <strong>ไทยคม 4 (iPSTAR)</strong>
+                  <p style="font-size:0.8rem;margin:0.3rem 0 0;">ปล่อยปี 2005
+                    เป็นดาวเทียมบรอดแบนด์ความเร็วสูงขนาดใหญ่ที่สุดในโลกในขณะนั้น ให้บริการอินเทอร์เน็ตในพื้นที่ห่างไกล</p>
+                </div>
+              </div>
+              <div>
+                <div class="img-card" style="margin-bottom:0.5rem;">
+                  <img src="images/THAICOM7-300x221.png" alt="ดาวเทียมไทยคม 7" loading="lazy">
+                  <div class="img-caption">📡 ดาวเทียมไทยคม 7 — ให้บริการโทรทัศน์และโทรคมนาคมทั่วเอเชียแปซิฟิก</div>
+                </div>
+                <div class="info-box" style="margin:0;">
+                  <strong>ไทยคม 6, 7, 8</strong>
+                  <p style="font-size:0.8rem;margin:0.3rem 0 0;">ดาวเทียมรุ่นต่อมาที่ให้บริการ Direct-to-Home (DTH)
+                    โทรทัศน์ และโทรคมนาคมในเอเชียตะวันออกเฉียงใต้และทวีปแอฟริกา</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- กลุ่มที่ 2: ดาวเทียมสำรวจทรัพยากร -->
+        <div class="accordion-item" style="margin-bottom:0.6rem;">
+          <button class="accordion-header" onclick="toggleAccordion(this)">🌏 ดาวเทียมสำรวจทรัพยากร (Earth Observation
+            Satellites) <em class="accordion-icon">▼</em></button>
+          <div class="accordion-body">
+            <p>ดาวเทียมสำรวจทรัพยากรโคจรในวงโคจรต่ำ (LEO) เพื่อถ่ายภาพพื้นผิวโลกความละเอียดสูง
+              ใช้ในการบริหารจัดการทรัพยากรธรรมชาติ การเกษตร ป่าไม้ และการรับมือภัยพิบัติ</p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin:0.6rem 0;">
+              <span class="chip chip-blue">LEO ~620 km</span>
+              <span class="chip chip-green">บริหารโดย GISTDA</span>
+            </div>
+            <h5 style="margin:0.8rem 0 0.4rem;color:var(--primary-dark);">ดาวเทียม THEOS (Thailand Earth Observation
+              Satellite)</h5>
+            <p style="font-size:0.9rem;">พัฒนาและบริหารโดย <strong>สำนักงานพัฒนาเทคโนโลยีอวกาศและภูมิสารสนเทศ
+                (GISTDA)</strong> ดาวเทียมสำรวจโลกของไทยที่ใช้ถ่ายภาพความละเอียดสูง</p>
+            <div class="grid-2" style="gap:1rem;margin-top:1rem;">
+              <div>
+                <div class="img-card" style="margin-bottom:0.5rem;">
+                  <img src="images/THEOS.webp" alt="ดาวเทียม THEOS-1" loading="lazy">
+                  <div class="img-caption">🛰️ ดาวเทียม THEOS-1 — ดาวเทียมสำรวจโลกดวงแรกของไทย (2008)</div>
+                </div>
+                <div class="info-box" style="margin:0;">
+                  <strong>THEOS-1 (ไทยโชต) — ปล่อย 2008</strong>
+                  <p style="font-size:0.8rem;margin:0.3rem 0 0;">ความละเอียด 2 เมตร (ขาวดำ) / 15 เมตร (สี) วงโคจร LEO
+                    822 กม. เป็นดาวเทียมดวงแรกที่ไทยสร้างร่วมกับ EADS Astrium ประเทศอังกฤษ</p>
+                </div>
+              </div>
+              <div>
+                <div class="img-card" style="margin-bottom:0.5rem;">
+                  <img src="images/THEOS2.webp" alt="ดาวเทียม THEOS-2" loading="lazy">
+                  <div class="img-caption">🛰️ ดาวเทียม THEOS-2 — ดาวเทียมสำรวจโลกรุ่นที่สองของไทย (2023)</div>
+                </div>
+                <div class="info-box success" style="margin:0;">
+                  <strong>THEOS-2 — ปล่อย 2023</strong>
+                  <p style="font-size:0.8rem;margin:0.3rem 0 0;">ความละเอียด 0.5 เมตร (ขาวดำ) / 2 เมตร (สี) วงโคจร LEO
+                    621 กม. วิศวกรไทยมีส่วนร่วมในการออกแบบและประกอบดาวเทียม สร้างร่วมกับ AIRBUS Defence and Space</p>
+                </div>
+              </div>
+            </div>
+            <h5 style="margin:1rem 0 0.4rem;color:var(--primary-dark);">การประยุกต์ใช้งาน:</h5>
+            <ul style="padding-left:1.2rem;font-size:0.9rem;color:var(--text-mid);">
+              <li>ติดตามการเปลี่ยนแปลงพื้นที่ป่าไม้และการบุกรุกป่า</li>
+              <li>วางแผนการใช้ที่ดินและการเกษตร</li>
+              <li>ติดตามและประเมินความเสียหายจากอุทกภัยและภัยพิบัติ</li>
+              <li>สำรวจและจัดทำแผนที่ทรัพยากรธรรมชาติ</li>
+              <li>ติดตามการเปลี่ยนแปลงชายฝั่งทะเลและพื้นที่ชุ่มน้ำ</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- กลุ่มที่ 3: ดาวเทียมเพื่อความมั่นคง -->
+        <div class="accordion-item" style="margin-bottom:0.6rem;">
+          <button class="accordion-header" onclick="toggleAccordion(this)">🛡️ ดาวเทียมเพื่อความมั่นคง (Security
+            Satellites) <em class="accordion-icon">▼</em></button>
+          <div class="accordion-body">
+            <p>ดาวเทียมด้านความมั่นคงของไทยใช้สนับสนุนภารกิจทางทหาร การรักษาความสงบเรียบร้อย การเฝ้าระวังพรมแดน
+              และการสื่อสารที่มีความปลอดภัยสูง</p>
+            <div class="grid-2" style="gap:0.6rem;margin:0.8rem 0;">
+              <div class="info-box warning" style="margin:0;">
+                <strong>ดาวเทียมไทยคม 1–3 (ระบบสื่อสารทหาร)</strong>
+                <p style="font-size:0.8rem;margin:0.3rem 0 0;">
+                  บางช่องสัญญาณถูกจัดสรรให้กองทัพไทยใช้สำหรับการสื่อสารที่มีความมั่นคงสูงในภารกิจทางการทหาร</p>
+              </div>
+              <div class="info-box warning" style="margin:0;">
+                <strong>ดาวเทียม THEOS ภารกิจพิเศษ</strong>
+                <p style="font-size:0.8rem;margin:0.3rem 0 0;">ภาพถ่ายดาวเทียมความละเอียดสูงจาก THEOS-1/2
+                  ถูกนำไปใช้ในการเฝ้าระวังพรมแดน ติดตามการเคลื่อนไหวในพื้นที่ชายแดน และวางแผนยุทธศาสตร์</p>
+              </div>
+            </div>
+
+            <!-- NAPA Section -->
+            <h5 style="margin:1rem 0 0.5rem;color:var(--primary-dark);">🛰️ โครงการดาวเทียม NAPA (National Advanced
+              Platform for Applications)</h5>
+            <p style="font-size:0.9rem;">โครงการ <strong>NAPA</strong>
+              มีขนาดตัวเครื่องเท่ากันคือ \(20 \times 10 \times 34.05\) เซนติเมตร โดยแต่ละดวงมีน้ำหนักรวมประมาณ 10
+              กิโลกรัม เป็นโครงการดาวเทียมของไทยที่มุ่งพัฒนาขีดความสามารถด้านอวกาศเพื่อรองรับภารกิจที่หลากหลาย
+              ทั้งด้านความมั่นคง
+              การสำรวจทรัพยากร และการสื่อสาร ดำเนินการภายใต้การกำกับดูแลของหน่วยงานด้านความมั่นคงของรัฐ</p>
+            <div class="grid-2" style="gap:0.8rem;margin:0.8rem 0;">
+              <div>
+                <div class="img-card" style="margin-bottom:0.5rem;">
+                  <img src="images/NAPA-1.jpg" alt="ดาวเทียม NAPA-1" loading="lazy">
+                  <div class="img-caption">🛰️ NAPA-1 — ดาวเทียม 2U CubeSat รุ่นแรก</div>
+                </div>
+                <div class="info-box warning" style="margin:0;">
+                  <strong>NAPA-1 (2020)</strong>
+                  <p style="font-size:0.8rem;margin:0.3rem 0 0;">ดาวเทียม <strong>2U CubeSat</strong> รุ่นแรกในซีรีส์
+                    NAPA
+                    ปล่อยขึ้นสู่วงโคจรจากสถานีอวกาศนานาชาติ (ISS) ในปี 2021 พัฒนาร่วมกับ <strong>สมาคมดาราศาสตร์ไทย
+                      (TSAC)</strong> เพื่อทดสอบเทคโนโลยีและเก็บข้อมูลในอวกาศ</p>
+                </div>
+              </div>
+              <div>
+                <div class="img-card" style="margin-bottom:0.5rem;">
+                  <img src="images/NAPA-2.jpg" alt="ดาวเทียม NAPA-2" loading="lazy">
+                  <div class="img-caption">🛰️ NAPA-2 — ดาวเทียม CubeSat รุ่นที่สอง</div>
+                </div>
+                <div class="info-box warning" style="margin:0;">
+                  <strong>NAPA-2 (2021)</strong>
+                  <p style="font-size:0.8rem;margin:0.3rem 0 0;">ดาวเทียมรุ่นถัดมาในซีรีส์ NAPA
+                    ที่มีขีดความสามารถสูงขึ้น
+                    ออกแบบให้รองรับภารกิจด้านความมั่นคงได้อย่างมีประสิทธิภาพมากกว่ารุ่นก่อน
+                    รวมถึงการเฝ้าระวังและการสื่อสารเชิงยุทธศาสตร์</p>
+                </div>
+              </div>
+            </div>
+            <h5 style="margin:0.8rem 0 0.4rem;color:var(--primary-dark);">ขีดความสามารถที่มุ่งพัฒนาในโครงการ NAPA:</h5>
+            <ul style="padding-left:1.2rem;font-size:0.9rem;color:var(--text-mid);">
+              <li>ระบบถ่ายภาพความละเอียดสูงเพื่อการเฝ้าระวังชายแดนและพื้นที่ยุทธศาสตร์</li>
+              <li>ระบบสื่อสารที่เข้ารหัสและมีความปลอดภัยสูง (Secure Communication)</li>
+              <li>ระบบรับรู้สถานการณ์ทางทะเล (Maritime Domain Awareness) ติดตามเรือในเขตน่านน้ำไทย</li>
+              <li>การประมวลผลข้อมูลบนดาวเทียม (On-board Processing) เพื่อส่งเฉพาะข้อมูลที่จำเป็น</li>
+              <li>สนับสนุนภารกิจช่วยเหลือผู้ประสบภัยและการจัดการภัยพิบัติแห่งชาติ</li>
+            </ul>
+            <div class="grid-2" style="gap:0.6rem;margin-top:0.8rem;">
+              <div style="display:flex;flex-wrap:wrap;gap:0.4rem;align-content:flex-start;">
+                <span class="chip chip-blue">LEO ~500–600 km</span>
+                <span class="chip chip-orange">CubeSat / Small Satellite</span>
+                <span class="chip chip-red">ภารกิจด้านความมั่นคง</span>
+                <span class="chip chip-green">พัฒนาฝีมือคนไทย</span>
+              </div>
+              <div class="info-box" style="margin:0;">
+                <div class="icon-label">🌏 <strong>ความสำคัญเชิงยุทธศาสตร์</strong></div>
+                <p style="font-size:0.8rem;margin-top:0.3rem;">การพัฒนาดาวเทียม NAPA
+                  ช่วยลดการพึ่งพาข้อมูลดาวเทียมจากต่างประเทศ เสริมสร้างอธิปไตยด้านข้อมูลอวกาศ (Space Data Sovereignty)
+                  และพัฒนาขีดความสามารถด้านอุตสาหกรรมอวกาศในประเทศ</p>
+              </div>
+            </div>
+
+            <div class="info-box" style="margin-top:0.8rem;">
+              <div class="icon-label">🔐 <strong>แผนพัฒนาในอนาคต</strong></div>
+              <p style="font-size:0.9rem;margin-top:0.4rem;">
+                ไทยอยู่ระหว่างการศึกษาความเป็นไปได้ในการพัฒนาดาวเทียมเฉพาะด้านความมั่นคง
+                เพื่อลดการพึ่งพาข้อมูลภาพถ่ายดาวเทียมจากต่างประเทศในการวางแผนยุทธศาสตร์และการป้องกันประเทศ</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- กลุ่มที่ 4: ดาวเทียมเพื่อการศึกษา -->
+        <div class="accordion-item">
+          <button class="accordion-header" onclick="toggleAccordion(this)">🎓 ดาวเทียมเพื่อการศึกษา (Educational
+            Satellites) <em class="accordion-icon">▼</em></button>
+          <div class="accordion-body">
+            <p>ดาวเทียมขนาดเล็ก (CubeSat / Nano-satellite) ที่พัฒนาโดยมหาวิทยาลัยและสถาบันการศึกษาของไทย
+              เพื่อเสริมสร้างองค์ความรู้และทักษะด้านเทคโนโลยีอวกาศในประเทศ</p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin:0.6rem 0;">
+              <span class="chip chip-green">CubeSat / Nano-satellite</span>
+              <span class="chip chip-blue">LEO</span>
+              <span class="chip chip-orange">พัฒนาโดยสถาบันการศึกษา</span>
+            </div>
+            <div class="grid-2" style="gap:0.8rem;margin:0.8rem 0;">
+              <div>
+                <div class="img-card" style="margin-bottom:0.5rem;">
+                  <img src="images/KnackSat-2.webp" alt="ดาวเทียม KnackSat-2" loading="lazy">
+                  <div class="img-caption">🛰️ KnackSat-2 — ดาวเทียม CubeSat ของ KMUTNB</div>
+                </div>
+                <div class="info-box success" style="margin:0;">
+                  <strong>KNACKSAT (2018)</strong>
+                  <p style="font-size:0.8rem;margin:0.3rem 0 0;">ดาวเทียมขนาด 1U CubeSat พัฒนาโดย
+                    <strong>มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ (KMUTNB)</strong> ส่งขึ้นสู่วงโคจรปี 2018
+                    เป็นก้าวแรกของการสร้างดาวเทียมในไทย
+                  </p>
+                </div>
+              </div>
+              <div>
+                <div class="img-card" style="margin-bottom:0.5rem;">
+                  <img src="images/NAPA-1.jpg" alt="ดาวเทียม NAPA-1" loading="lazy">
+                  <div class="img-caption">🛰️ NAPA-1 — ดาวเทียม 2U CubeSat ของสมาคมดาราศาสตร์ไทย</div>
+                </div>
+                <div class="info-box success" style="margin:0;">
+                  <strong>TSAC / NAPA-1 (2021)</strong>
+                  <p style="font-size:0.8rem;margin:0.3rem 0 0;">ดาวเทียม 2U CubeSat พัฒนาโดย
+                    <strong>สมาคมดาราศาสตร์ไทย</strong> ร่วมกับพันธมิตร ปล่อยขึ้นสู่วงโคจรจากสถานีอวกาศนานาชาติ (ISS)
+                    ในปี
+                    2021
+                  </p>
+                </div>
+              </div>
+            </div>
+            <h5 style="margin:0.8rem 0 0.4rem;color:var(--primary-dark);">เป้าหมายของดาวเทียมการศึกษา:</h5>
+            <ul style="padding-left:1.2rem;font-size:0.9rem;color:var(--text-mid);">
+              <li>พัฒนาทักษะวิศวกรรมและเทคโนโลยีอวกาศให้แก่นักศึกษาไทย</li>
+              <li>ทดสอบเทคโนโลยีต้นแบบในสภาพแวดล้อมอวกาศจริง</li>
+              <li>เก็บข้อมูลวิทยาศาสตร์เพื่อการวิจัย เช่น สนามแม่เหล็กโลกและรังสีคอสมิก</li>
+              <li>สร้างบุคลากรด้านอวกาศรุ่นใหม่ให้กับประเทศไทย</li>
+            </ul>
+            <div class="info-box" style="margin-top:0.8rem;">
+              <div class="icon-label">🚀 <strong>นโยบายอวกาศแห่งชาติ</strong></div>
+              <p style="font-size:0.9rem;margin-top:0.4rem;">ไทยมีเป้าหมายพัฒนาอุตสาหกรรมอวกาศในประเทศ
+                โดยมีแผนผลิตดาวเทียม THEOS-3 ในอนาคต
+                ซึ่งจะเป็นครั้งแรกที่วิศวกรไทยออกแบบและสร้างดาวเทียมสำรวจโลกเองในประเทศอย่างสมบูรณ์</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 4: SPINOFF ===== -->
+  <section class="section section-alt" id="sec-spinoff">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-num">4</div>
+        <h2>⚗️ เทคโนโลยีอวกาศกับการประยุกต์ใช้</h2>
+        <p>เทคโนโลยีที่พัฒนาเพื่อการสำรวจอวกาศ ได้ถูกนำมาพัฒนาต่อยอดใช้ในชีวิตประจำวัน เรียกว่า "Spinoff Technology"</p>
+      </div>
+
+      <div class="img-card" style="margin-bottom:2rem;">
+        <img src="images/space_applications.png" alt="เทคโนโลยี Spinoff จากการสำรวจอวกาศ" loading="lazy">
+        <div class="img-caption">เทคโนโลยี Spinoff: จากอวกาศสู่ชีวิตประจำวัน</div>
+      </div>
+
+      <div class="tab-bar" id="spinoff-tabs">
+        <button class="tab-btn active" data-tab="spin-material"
+          onclick="switchTab('spinoff-section','spin-material')">🧪 วัสดุศาสตร์</button>
+        <button class="tab-btn" data-tab="spin-food" onclick="switchTab('spinoff-section','spin-food')">🍎
+          อาหาร</button>
+        <button class="tab-btn" data-tab="spin-medical" onclick="switchTab('spinoff-section','spin-medical')">🏥
+          การแพทย์</button>
+        <button class="tab-btn" data-tab="spin-other" onclick="switchTab('spinoff-section','spin-other')">📟
+          อื่นๆ</button>
+      </div>
+
+      <div id="spinoff-section">
+        <!-- MATERIALS -->
+        <div class="tab-panel active" id="spin-material">
+          <div class="flip-grid">
+            <div class="flip-card" onclick="toggleFlip(this)">
+              <div class="flip-inner">
+                <div class="flip-front" style="padding:0;">
+                  <div class="fi"><img src="images/การเคลือบหน้ากากหมวกนักบินอวกาศ.jfif" alt="เลนส์แว่นกันรอย"
+                      loading="lazy"></div>
+                  <div class="ft" style="padding:0.3rem 0.5rem;">เลนส์แว่นตากันรอย</div>
+                </div>
+                <div class="flip-back">
+                  <div class="fb-title">เลนส์แว่นกันรอย</div>
+                  <div class="fb-desc">พัฒนาจากการเคลือบหน้ากากหมวกนักบินอวกาศด้วยวัสดุพิเศษ
+                    ทำให้เลนส์ทนทานต่อรอยขีดข่วน ปัจจุบันใช้กับแว่นตาพลาสติกทั่วไป</div>
+                </div>
+              </div>
+            </div>
+            <div class="flip-card" onclick="toggleFlip(this)">
+              <div class="flip-inner">
+                <div class="flip-front" style="padding:0;">
+                  <div class="fi"><img src="images/Aerogel.jpg" alt="แอโรเจล" loading="lazy"></div>
+                  <div class="ft" style="padding:0.3rem 0.5rem;">แอโรเจล (Aerogel)</div>
+                </div>
+                <div class="flip-back">
+                  <div class="fb-title">แอโรเจล</div>
+                  <div class="fb-desc">วัสดุโปร่งแสงที่มีรูพรุน เบาที่สุดในโลก ทนความร้อนสูงมาก ใช้ทำชุดนักดับเพลิง
+                    ชุดแข่งรถ และฉนวนกันความร้อนอาคาร</div>
+                </div>
+              </div>
+            </div>
+            <div class="flip-card" onclick="toggleFlip(this)">
+              <div class="flip-inner">
+                <div class="flip-front" style="padding:0;">
+                  <div class="fi"><img src="images/Memory Foam.webp" alt="Memory Foam" loading="lazy"></div>
+                  <div class="ft" style="padding:0.3rem 0.5rem;">โฟมนิ่ม Memory Foam</div>
+                </div>
+                <div class="flip-back">
+                  <div class="fb-title">Memory Foam</div>
+                  <div class="fb-desc">พัฒนาจากเบาะรองนั่งนักบินอวกาศเพื่อลดแรงกระแทก
+                    ปัจจุบันใช้ทำที่นอนและหมอนสุขภาพสำหรับผู้ป่วย ป้องกันแผลกดทับ</div>
+                </div>
+              </div>
+            </div>
+            <div class="flip-card" onclick="toggleFlip(this)">
+              <div class="flip-inner">
+                <div class="flip-front" style="padding:0;">
+                  <div class="fi"><img src="images/Solar Cells.jpg" alt="Solar Cells" loading="lazy"></div>
+                  <div class="ft" style="padding:0.3rem 0.5rem;">เซลล์สุริยะ</div>
+                </div>
+                <div class="flip-back">
+                  <div class="fb-title">Solar Cells</div>
+                  <div class="fb-desc">เซลล์สุริยะเป็นแหล่งพลังงานหลักในอวกาศ
+                    การวิจัยเพื่อยานอวกาศทำให้ประสิทธิภาพสูงขึ้นและราคาถูกลง นำมาใช้กันแพร่หลายบนโลก</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="info-box" style="margin-top:1.5rem;">
+            <div class="icon-label">🖱️ <span>คลิกที่การ์ดเพื่อดูข้อมูลเพิ่มเติม</span></div>
+          </div>
+        </div>
+
+        <!-- FOOD -->
+        <div class="tab-panel" id="spin-food">
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-header">
+                <h3>❄️ การทำแห้งเยือกแข็ง (Freeze Drying)</h3>
+              </div>
+              <div class="card-body">
+                <p>NASA พัฒนากระบวนการนี้เพื่อให้อาหารของนักบินอวกาศมีน้ำหนักเบา อายุยาวนาน และยังคงคุณค่าทางโภชนาการ
+                </p>
+                <div class="img-card" style="margin-bottom:0.8rem;">
+                  <img src="images/Freeze Drying.webp" alt="Freeze Drying การทำแห้งเยือกแข็ง" loading="lazy">
+                  <div class="img-caption">❄️ กระบวนการ Freeze Drying — เทคโนโลยีถนอมอาหารจากอวกาศ</div>
+                </div>
+                <h4 style="margin:0.8rem 0 0.4rem;">หลักการ:</h4>
+                <ol style="padding-left:1.2rem;font-size:0.9rem;color:var(--text-mid);line-height:1.9;">
+                  <li>แช่แข็งอาหารอย่างรวดเร็วที่อุณหภูมิต่ำมาก</li>
+                  <li>ลดความดันในห้องให้ต่ำกว่าจุด Triple Point ของน้ำ</li>
+                  <li>น้ำแข็งระเหิดกลายเป็นไอโดยตรง (Sublimation)</li>
+                  <li>อาหารแห้งสนิทโดยไม่ผ่านสถานะของเหลว</li>
+                </ol>
+                <div class="math-block" style="margin-top:1rem;">
+                  \[ H_2O_{(s)} \xrightarrow{\text{Sublimation}} H_2O_{(g)} \]
+                  <div class="math-vars">
+                    <p style="font-size:0.83rem;color:var(--text-mid);">การระเหิด:
+                      น้ำแข็งเปลี่ยนสถานะเป็นไอโดยตรงภายใต้ความดันต่ำ ไม่ผ่านของเหลว</p>
+                  </div>
+                </div>
+                <div class="info-box success" style="margin-top:0.8rem;">
+                  <div class="icon-label">✅ <strong>ข้อดี:</strong></div>
+                  <ul style="font-size:0.85rem;padding-left:1rem;margin-top:0.3rem;">
+                    <li>น้ำหนักลดลง ~80% (เหมาะขนส่งไปอวกาศ)</li>
+                    <li>อายุยาวนานถึง 25 ปี</li>
+                    <li>คงคุณค่าสารอาหาร วิตามิน และรสชาติได้ครบถ้วน</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">
+                <h3>🍼 อาหารเสริมสำหรับเด็ก (DHA/ARA)</h3>
+              </div>
+              <div class="card-body">
+                <p>งานวิจัยของ NASA เกี่ยวกับจุลินทรีย์ในสาหร่ายสีเขียว ที่นำมาผลิตเป็นอาหารสำหรับนักบินอวกาศ
+                  นำไปสู่การค้นพบ <strong>DHA (Docosahexaenoic acid)</strong> และ <strong>ARA (Arachidonic
+                    acid)</strong></p>
+                <div class="img-card" style="margin-bottom:0.8rem;">
+                  <img src="images/อาหารเสริมสำหรับเด็ก (DHA_ARA).jfif" alt="อาหารเสริมสำหรับเด็ก DHA ARA"
+                    loading="lazy">
+                  <div class="img-caption">🍼 อาหารเสริม DHA/ARA — พัฒนาจากงานวิจัยของ NASA</div>
+                </div>
+                <div class="info-box warning" style="margin:0.8rem 0;">
+                  <div class="icon-label">🧬 <span>DHA และ ARA เป็นกรดไขมันโอเมก้า-3 และ โอเมก้า-6
+                      ที่จำเป็นต่อพัฒนาการของสมองและดวงตาในทารก ปัจจุบันเติมลงในนมผงสำหรับทารกทั่วโลก</span></div>
+                </div>
+                <h4 style="margin-bottom:0.5rem;">ผลิตภัณฑ์อื่นที่ได้รับประโยชน์:</h4>
+                <ul style="padding-left:1.2rem;font-size:0.9rem;color:var(--text-mid);">
+                  <li>อาหารพร้อมรับประทานระยะยาว (MRE)</li>
+                  <li>อาหารกีฬาและโปรตีนบาร์</li>
+                  <li>อาหารสำหรับผู้ป่วยที่มีปัญหาการกลืน</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MEDICAL -->
+        <div class="tab-panel" id="spin-medical">
+          <div class="grid-2">
+            <div>
+              <h3 style="color:var(--primary-dark);margin-bottom:1rem;">🏥 เทคโนโลยีอวกาศในวงการแพทย์</h3>
+              <div class="accordion-item">
+                <button class="accordion-header" onclick="toggleAccordion(this)">🌡️ เครื่องวัดอุณหภูมิทางหู <em
+                    class="accordion-icon">▼</em></button>
+                <div class="accordion-body">
+                  <p>ใช้เทคโนโลยี <strong>อินฟราเรด</strong> เดียวกับที่นักดาราศาสตร์ใช้วัดอุณหภูมิดาวฤกษ์ในอวกาศ
+                    เซนเซอร์รับรังสีความร้อนที่แผ่ออกมาจากเยื่อแก้วหูและแปลงเป็นค่าอุณหภูมิ ทำให้วัดอุณหภูมิได้รวดเร็ว
+                    (ใน 2 วินาที) โดยไม่ต้องสัมผัสร่างกาย</p>
+                  <div class="img-card" style="margin:0.8rem 0;">
+                    <img src="images/เครื่องวัดอุณหภูมิทางหู.jpg" alt="เครื่องวัดอุณหภูมิทางหู" loading="lazy">
+                    <div class="img-caption">🌡️ เครื่องวัดอุณหภูมิทางหู — ใช้เทคโนโลยีอินฟราเรดจากอวกาศ</div>
+                  </div>
+                  <div class="math-block">
+                    \[ P = \sigma T^4 \]
+                    <div class="math-vars">
+                      <div class="var-row"><span class="var-sym">P</span><span class="var-desc">=
+                          กำลังรังสีความร้อนต่อพื้นที่ (W/m²)</span></div>
+                      <div class="var-row"><span class="var-sym">σ</span><span class="var-desc">=
+                          ค่าคงที่สเตฟาน–โบลต์ซมานน์ = 5.67×10⁻⁸ W/(m²·K⁴)</span></div>
+                      <div class="var-row"><span class="var-sym">T</span><span class="var-desc">= อุณหภูมิสัมบูรณ์
+                          (K)</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header" onclick="toggleAccordion(this)">❤️ เครื่องปั๊มหัวใจเทียม (VAD) <em
+                    class="accordion-icon">▼</em></button>
+                <div class="accordion-body">
+                  <p>วิศวกรของ NASA ร่วมกับศัลยแพทย์หัวใจนำหลักการ <strong>Fluid Dynamics</strong>
+                    ของระบบไหลเวียนเชื้อเพลิงเหลวในเครื่องยนต์จรวดมาออกแบบปั๊มช่วยหัวใจ (Ventricular Assist Device)
+                    ที่มีขนาดเล็ก น้ำหนักเบา และทนทาน ช่วยชีวิตผู้ป่วยหัวใจล้มเหลวได้จำนวนมาก</p>
+                  <div class="grid-2" style="gap:0.8rem;margin-top:0.8rem;">
+                    <div class="img-card">
+                      <img src="images/เครื่องปั๊มหัวใจเทียม (VAD).jfif" alt="เครื่องปั๊มหัวใจเทียม VAD" loading="lazy">
+                      <div class="img-caption">❤️ เครื่องปั๊มหัวใจเทียม (VAD)</div>
+                    </div>
+                    <div class="img-card">
+                      <img src="images/เครื่องปั๊มหัวใจเทียม (VAD)2.jpg" alt="เครื่องปั๊มหัวใจเทียม VAD การใช้งาน"
+                        loading="lazy">
+                      <div class="img-caption">❤️ การใช้งานเครื่องปั๊มหัวใจเทียม (VAD) ในทางการแพทย์</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header" onclick="toggleAccordion(this)">🔬 กล้องส่องตรวจอวัยวะ 3 มิติ <em
+                    class="accordion-icon">▼</em></button>
+                <div class="accordion-body">
+                  <p>NASA พัฒนากล้องขนาดเล็กประสิทธิภาพสูงสำหรับภารกิจอวกาศ ต่อมานำมาพัฒนาเป็น
+                    <strong>กล้องส่องตรวจอวัยวะภายใน (Endoscope)</strong> แบบ 3 มิติ ทำให้แพทย์สามารถผ่าตัดผ่านรูเล็กๆ
+                    ได้แม่นยำขึ้น ลดขนาดแผลและระยะเวลาพักฟื้น
+                  </p>
+                  <div class="img-card" style="margin-top:0.8rem;">
+                    <img src="images/Endoscope-Inspection-and-Testing.jpg" alt="Endoscope กล้องส่องตรวจอวัยวะภายใน"
+                      loading="lazy">
+                    <div class="img-caption">🔬 Endoscope — กล้องส่องตรวจอวัยวะภายใน พัฒนาจากกล้องขนาดเล็กของ NASA</div>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header" onclick="toggleAccordion(this)">🦺 สายรัดข้อมือวัดรังสี UV <em
+                    class="accordion-icon">▼</em></button>
+                <div class="accordion-body">
+                  <p>เซนเซอร์ที่ใช้ตรวจวัดรังสีอัลตราไวโอเลตในอวกาศถูกนำมาประยุกต์สร้าง <strong>สายรัดข้อมือวัดค่า
+                      UV</strong> เพื่อแจ้งเตือนเมื่อผิวหนังได้รับรังสี UV สะสมเกินระดับที่ปลอดภัย
+                    ช่วยป้องกันมะเร็งผิวหนัง</p>
+                  <div class="img-card" style="margin-top:0.8rem;">
+                    <img src="images/สายรัดข้อมือวัดค่า UV.jfif" alt="สายรัดข้อมือวัดค่า UV" loading="lazy">
+                    <div class="img-caption">🦺 สายรัดข้อมือวัดค่า UV — เทคโนโลยีเซนเซอร์ UV จากอวกาศ</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="card" style="margin-bottom:1rem;">
+                <div class="card-header">
+                  <h3>🔬 การวิจัยบน ISS ที่เป็นประโยชน์ทางการแพทย์</h3>
+                </div>
+                <div class="card-body">
+                  <div class="grid-2" style="gap:0.6rem;margin-bottom:0.8rem;">
+                    <div class="img-card">
+                      <img src="images/iss inside.avif" alt="ภายในสถานีอวกาศ ISS" loading="lazy">
+                      <div class="img-caption">🔬 ภายในสถานีอวกาศนานาชาติ (ISS)</div>
+                    </div>
+                    <div class="img-card">
+                      <img src="images/iss inside1.jpg" alt="นักวิจัยบน ISS" loading="lazy">
+                      <div class="img-caption">🔬 นักบินอวกาศปฏิบัติการวิจัยบน ISS</div>
+                    </div>
+                  </div>
+                  <ul style="padding-left:1.2rem;font-size:0.9rem;color:var(--text-mid);line-height:2;">
+                    <li><strong>ผลึกโปรตีน:</strong> ในสภาพไร้น้ำหนัก ผลึกโปรตีนเติบโตได้สมบูรณ์แบบกว่า
+                      ใช้ออกแบบยารักษาโรคมะเร็งและ Alzheimer's</li>
+                    <li><strong>กระดูกพรุน:</strong> การศึกษาการสูญเสียมวลกระดูกในอวกาศ
+                      นำไปสู่ยาและการรักษาโรคกระดูกบนโลก</li>
+                    <li><strong>กล้ามเนื้อฝ่อ:</strong> ความเข้าใจเรื่องกล้ามเนื้อฝ่อในอวกาศ ช่วยรักษาผู้ป่วย ALS
+                      และอัมพาต</li>
+                    <li><strong>ระบบภูมิคุ้มกัน:</strong> การเปลี่ยนแปลงของแบคทีเรียในอวกาศ ช่วยพัฒนายาปฏิชีวนะรุ่นใหม่
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="info-box success">
+                <div class="icon-label">💊 <strong>ข้อมูลน่าสนใจ:</strong></div>
+                <p style="font-size:0.9rem;margin-top:0.3rem;">NASA บันทึกว่ามีมากกว่า <strong>2,000 ผลิตภัณฑ์</strong>
+                  ที่พัฒนามาจากเทคโนโลยีอวกาศ ตั้งแต่ฉนวนฉาบบ้านไปจนถึงเครื่องกรองน้ำ</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- OTHER -->
+        <div class="tab-panel" id="spin-other">
+          <div class="grid-3">
+            <div class="card">
+              <div class="img-card" style="border-radius:0;border:none;box-shadow:none;">
+                <img src="images/กล้องดิจิทัล (CMOS Sensor).jpg" alt="กล้องดิจิทัล CMOS Sensor" loading="lazy"
+                  style="height:160px;object-fit:cover;">
+              </div>
+              <div class="card-body" style="text-align:center;">
+                <h4>กล้องดิจิทัล (CMOS Sensor)</h4>
+                <p style="font-size:0.85rem;color:var(--text-mid);margin-top:0.5rem;">เซนเซอร์ภาพ CMOS
+                  ในสมาร์ทโฟนทุกเครื่องพัฒนามาจากระบบดิจิทัลบันทึกภาพที่ NASA สร้างขึ้นสำหรับภารกิจสำรวจดวงจันทร์</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="img-card" style="border-radius:0;border:none;box-shadow:none;">
+                <img src="images/กล้องตรวจจับความร้อน.jpg" alt="กล้องตรวจจับความร้อน อินฟราเรด" loading="lazy"
+                  style="height:160px;object-fit:cover;">
+              </div>
+              <div class="card-body" style="text-align:center;">
+                <h4>กล้องตรวจจับความร้อน</h4>
+                <p style="font-size:0.85rem;color:var(--text-mid);margin-top:0.5rem;">
+                  กล้องอินฟราเรดตรวจจับความร้อนพัฒนามาจากระบบนำวิถีจรวด ใช้คัดกรองไข้ในผู้ป่วย (เช่น ในช่วง COVID-19)
+                </p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="img-card" style="border-radius:0;border:none;box-shadow:none;">
+                <img src="images/Multi-layer Insulation.jpg" alt="ฉนวนกันความร้อน Multi-layer Insulation" loading="lazy"
+                  style="height:160px;object-fit:cover;">
+              </div>
+              <div class="card-body" style="text-align:center;">
+                <h4>ฉนวนกันความร้อน</h4>
+                <p style="font-size:0.85rem;color:var(--text-mid);margin-top:0.5rem;">ฉนวนมัลติเลเยอร์ (Multi-layer
+                  Insulation) ที่พัฒนาสำหรับยานอวกาศ นำมาใช้เป็นฉนวนในผนังอาคาร ลดการใช้พลังงาน</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="img-card" style="border-radius:0;border:none;box-shadow:none;">
+                <img src="images/ระบบรีไซเคิลน้ำบน ISS.jpg" alt="เครื่องกรองน้ำ ระบบรีไซเคิลน้ำ ISS" loading="lazy"
+                  style="height:160px;object-fit:cover;">
+              </div>
+              <div class="card-body" style="text-align:center;">
+                <h4>เครื่องกรองน้ำ</h4>
+                <p style="font-size:0.85rem;color:var(--text-mid);margin-top:0.5rem;">ระบบรีไซเคิลน้ำบน ISS
+                  ที่กรองแม้กระทั่งเหงื่อและปัสสาวะให้สะอาด ถูกนำมาพัฒนาเป็นเครื่องกรองน้ำสำหรับพื้นที่ห่างไกล</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="img-card" style="border-radius:0;border:none;box-shadow:none;">
+                <img src="images/แบตเตอรี่ Lithium-ion.jpg" alt="แบตเตอรี่ Lithium-ion ประสิทธิภาพสูง" loading="lazy"
+                  style="height:160px;object-fit:cover;">
+              </div>
+              <div class="card-body" style="text-align:center;">
+                <h4>แบตเตอรี่ประสิทธิภาพสูง</h4>
+                <p style="font-size:0.85rem;color:var(--text-mid);margin-top:0.5rem;">
+                  การวิจัยแบตเตอรี่สำหรับยานอวกาศนำไปสู่การพัฒนาแบตเตอรี่ Lithium-ion ที่ใช้ในอุปกรณ์พกพาทุกชนิด</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="img-card" style="border-radius:0;border:none;box-shadow:none;">
+                <img src="images/GPS.jpg" alt="GPS และการนำทาง" loading="lazy" style="height:160px;object-fit:cover;">
+              </div>
+              <div class="card-body" style="text-align:center;">
+                <h4>GPS และการนำทาง</h4>
+                <p style="font-size:0.85rem;color:var(--text-mid);margin-top:0.5rem;">เทคโนโลยี GPS
+                  จากดาวเทียมกองทัพถูกเปิดให้ใช้งานสาธารณะ ปัจจุบันใช้ในแผนที่ การขนส่ง เกษตรกรรม และการกู้ภัย</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== SECTION 5: NEWS ===== -->
+  <section class="section" id="sec-news">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-num">5</div>
+        <h2>📰 ข่าวสารดาราศาสตร์ที่น่าสนใจในปัจจุบัน</h2>
+        <p>ความก้าวหน้าล่าสุดของการสำรวจอวกาศและดาราศาสตร์ที่สำคัญในยุคปัจจุบัน</p>
+      </div>
+
+      <div class="grid-2">
+
+        <!-- JWST -->
+        <div class="news-card">
+          <div class="news-img-placeholder" style="padding:0;overflow:hidden;">
+            <img src="images/jwst_telescope.png" alt="กล้องโทรทรรศน์อวกาศเจมส์ เว็บบ์ JWST" loading="lazy"
+              style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="news-body">
+            <span class="news-tag">🌌 กล้องโทรทรรศน์อวกาศ</span>
+            <div class="news-title">กล้องโทรทรรศน์อวกาศเจมส์ เว็บบ์ (JWST)</div>
+            <div class="news-desc">JWST เปิดมุมมองใหม่ของเอกภพด้วยช่วงคลื่นอินฟราเรด
+              สามารถมองย้อนไปถึงยุคต้นของจักรวาลได้ชัดเจนกว่าที่เคยมีมา</div>
+            <button class="news-expand-btn" onclick="toggleNews('jwst-detail')">▼ อ่านเพิ่มเติม</button>
+            <div class="news-detail" id="jwst-detail">
+              <p><strong>ข้อมูลพื้นฐาน:</strong> JWST ปล่อยขึ้นสู่อวกาศเมื่อวันที่ 25 ธันวาคม 2564
+                โคจรอยู่ที่จุดลากรองจ์ L2 ห่างจากโลก 1.5 ล้านกม. มีกระจกหลักขนาด 6.5 เมตร
+                ทำงานในช่วงคลื่นอินฟราเรดเป็นหลัก</p>
+              <p><strong>การค้นพบสำคัญ (2024–2025):</strong></p>
+              <ul style="padding-left:1.2rem;font-size:0.88rem;color:var(--text-mid);line-height:1.9;">
+                <li>ยืนยันการมีอยู่ของ<strong>กาแล็กซีขนาดใหญ่</strong>ที่ก่อตัวเพียง 290–400 ล้านปีหลังบิกแบง
+                  ท้าทายแบบจำลองจักรวาลวิทยา</li>
+                <li>ตรวจพบ<strong>หลุมดำที่กำลังโตอย่างรวดเร็ว</strong>ในกาแล็กซีอายุเพียง 570 ล้านปีหลังบิกแบง</li>
+                <li>วิเคราะห์<strong>องค์ประกอบบรรยากาศดาวเคราะห์นอกระบบสุริยะ</strong>ได้ละเอียดกว่าที่เคยทำได้</li>
+                <li>ค้นพบ<strong>แผ่นดิสก์ก่อตัวดวงจันทร์</strong>รอบดาวเคราะห์ CT Cha b พร้อมสารประกอบคาร์บอนที่ผิดปกติ
+                </li>
+                <li>ค้นพบกาแล็กซี <strong>"Firefly Sparkle"</strong> — กาแล็กซีคล้ายทางช้างเผือกในยุคต้นอายุ 600
+                  ล้านปีหลังบิกแบง</li>
+              </ul>
+              <div class="math-block" style="margin-top:0.8rem;">
+                \[ z = \frac{\lambda_{obs} - \lambda_{emit}}{\lambda_{emit}} \]
+                <div class="math-vars">
+                  <div class="var-row"><span class="var-sym">z</span><span class="var-desc">= ค่า Redshift
+                      (ยิ่งมากยิ่งไกล/เก่า)</span></div>
+                  <div class="var-row"><span class="var-sym">λ<sub>obs</sub></span><span class="var-desc">=
+                      ความยาวคลื่นที่วัดได้ (nm)</span></div>
+                  <div class="var-row"><span class="var-sym">λ<sub>emit</sub></span><span class="var-desc">=
+                      ความยาวคลื่นที่ปล่อยออกมาจริง (nm)</span></div>
+                </div>
+              </div>
+              <div class="info-box success" style="margin-top:0.8rem;">
+                <div class="icon-label">💡 <span>JWST ถูกออกแบบให้ทำงานได้อย่างน้อย 10 ปี
+                    แต่จากการประหยัดเชื้อเพลิงระหว่างปล่อย คาดว่าจะทำงานได้ถึง 20+ ปี</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="news-footer">📅 ปล่อยขึ้นสู่อวกาศ: 25 ธ.ค. 2564 &nbsp;|&nbsp; 🌍 L2 Lagrange Point</div>
+        </div>
+
+        <!-- ARTEMIS -->
+        <div class="news-card">
+          <div class="news-img-placeholder" style="padding:0;overflow:hidden;">
+            <img src="images/Artemis - NASA.webp" alt="ยาน Artemis NASA" loading="lazy"
+              style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="news-body">
+            <span class="news-tag">🚀 โครงการอวกาศ</span>
+            <div class="news-title">โครงการ Artemis — NASA พามนุษย์กลับดวงจันทร์</div>
+            <div class="news-desc">NASA เดินหน้าโครงการ Artemis เพื่อพามนุษย์กลับไปเหยียบดวงจันทร์อีกครั้ง
+              หลังจากห่างหายมากกว่า 50 ปีนับตั้งแต่ Apollo 17</div>
+            <button class="news-expand-btn" onclick="toggleNews('artemis-detail')">▼ อ่านเพิ่มเติม</button>
+            <div class="news-detail" id="artemis-detail">
+              <p><strong>เป้าหมายโครงการ Artemis:</strong></p>
+              <ul style="padding-left:1.2rem;font-size:0.88rem;color:var(--text-mid);line-height:1.9;">
+                <li><strong>Artemis I (2022):</strong> ทดสอบจรวด SLS และยาน Orion แบบไม่มีลูกเรือ — สำเร็จ</li>
+                <li><strong>Artemis II (เม.ย. 2026):</strong> ภารกิจมีลูกเรือครั้งแรก — นักบิน 4 คนโคจรรอบดวงจันทร์
+                  สำเร็จเมื่อวันที่ 1–11 เม.ย. 2569</li>
+                <li><strong>Artemis III (2027):</strong> ทดสอบ Rendezvous ในวงโคจรต่ำ เชื่อมต่อกับ Lunar Lander ของ
+                  SpaceX และ Blue Origin</li>
+                <li><strong>Artemis IV (2028):</strong> ลงจอดบนดวงจันทร์ครั้งแรกในรอบกว่า 50 ปี</li>
+              </ul>
+              <p><strong>เป้าหมายระยะยาว:</strong> สร้างฐานที่มั่นถาวรบนดวงจันทร์ (Gateway Space Station)
+                เพื่อเป็นจุดส่งต่อสำหรับภารกิจมนุษย์ไปดาวอังคาร</p>
+              <div class="info-box warning" style="margin-top:0.8rem;">
+                <div class="icon-label">🌟 <span><strong>นักบินอวกาศ Artemis II:</strong> Reid Wiseman, Victor Glover,
+                    Christina Koch (หญิงคนแรกที่โคจรรอบดวงจันทร์), Jeremy Hansen (แคนาดา)</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="news-footer">📅 Artemis II: เม.ย. 2569 &nbsp;|&nbsp; 🎯 เป้าหมาย: ดวงจันทร์ → ดาวอังคาร</div>
+        </div>
+
+        <!-- MARS -->
+        <div class="news-card">
+          <div class="news-img-placeholder" style="padding:0;overflow:hidden;">
+            <img src="images/แผนที่ดาวอังคาร.png" alt="แผนที่ดาวอังคาร" loading="lazy"
+              style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="news-body">
+            <span class="news-tag">🪐 การสำรวจดาวเคราะห์</span>
+            <div class="news-title">การสำรวจดาวอังคาร — Perseverance &amp; AI Navigation</div>
+            <div class="news-desc">ยาน Perseverance เดินหน้าสำรวจ Jezero Crater บนดาวอังคาร พร้อมเทคโนโลยี AI
+              ล่าสุดที่ทำให้ยานนำทางตัวเองได้อัตโนมัติ</div>
+            <button class="news-expand-btn" onclick="toggleNews('mars-detail')">▼ อ่านเพิ่มเติม</button>
+            <div class="news-detail" id="mars-detail">
+              <p><strong>ความคืบหน้าล่าสุด (2024–2569):</strong></p>
+              <ul style="padding-left:1.2rem;font-size:0.88rem;color:var(--text-mid);line-height:1.9;">
+                <li>Perseverance เดินทางสำรวจ <strong>ขอบปล่องภูเขาไฟ Jezero Crater</strong> ในแคมเปญ "Northern Rim"
+                  เก็บตัวอย่างหิน "Bunsen Peak" และ "Silver Mountain"</li>
+                <li>ปลาย 2568: ยานขับเคลื่อนด้วย <strong>AI วางแผนเส้นทางเองทั้งหมด</strong> ครั้งแรกในประวัติศาสตร์
+                </li>
+                <li>ต้น 2569: เปิดใช้งาน <strong>Mars Global Localization</strong> —
+                  ยานระบุตำแหน่งตัวเองบนดาวอังคารโดยเทียบกับแผนที่จากวงโคจร</li>
+                <li>Perseverance เดินทางรวมกว่า <strong>40 กิโลเมตร</strong> นับตั้งแต่ลงจอดปี 2564
+                  และคาดว่าจะทำงานได้ถึงปี 2574</li>
+                <li>เฮลิคอปเตอร์ <strong>Ingenuity</strong> ปิดภารกิจต้นปี 2567 หลังบินสำเร็จ 72 ครั้ง เกินเป้าหมายเดิม
+                  5 ครั้ง</li>
+              </ul>
+              <div class="info-box" style="margin-top:0.8rem;">
+                <div class="icon-label">🧪 <strong>Mars Sample Return:</strong> <span
+                    style="font-size:0.88rem;">ตัวอย่างหินที่ Perseverance เก็บไว้จะถูกนำกลับมายังโลกในภารกิจ Mars
+                    Sample Return ซึ่งวางแผนในช่วงทศวรรษ 2030 เพื่อค้นหาร่องรอยสิ่งมีชีวิตในอดีต</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="news-footer">📅 ลงจอด: 18 ก.พ. 2564 &nbsp;|&nbsp; 📍 Jezero Crater, Mars</div>
+        </div>
+
+        <!-- STARLINK -->
+        <div class="news-card">
+          <div class="news-img-placeholder" style="padding:0;overflow:hidden;">
+            <img src="images/Starlink.webp" alt="ดาวเทียม Starlink" loading="lazy"
+              style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="news-body">
+            <span class="news-tag">🛰️ เครือข่ายดาวเทียม</span>
+            <div class="news-title">เครือข่ายดาวเทียม Starlink — อินเทอร์เน็ตทั่วโลก</div>
+            <div class="news-desc">SpaceX สร้างกลุ่มดาวเทียมหนาแน่นที่สุดในประวัติศาสตร์
+              เพื่อให้บริการอินเทอร์เน็ตความเร็วสูงครอบคลุมแม้แต่พื้นที่ห่างไกล</div>
+            <button class="news-expand-btn" onclick="toggleNews('starlink-detail')">▼ อ่านเพิ่มเติม</button>
+            <div class="news-detail" id="starlink-detail">
+              <p><strong>ข้อมูลสำคัญ:</strong></p>
+              <ul style="padding-left:1.2rem;font-size:0.88rem;color:var(--text-mid);line-height:1.9;">
+                <li>มีดาวเทียมในวงโคจรมากกว่า <strong>7,000 ดวง</strong> (ณ ปี 2569) ในวงโคจร LEO ที่ความสูงประมาณ 550
+                  กม.</li>
+                <li>ให้บริการอินเทอร์เน็ตความเร็วสูง (100–300 Mbps) ด้วยความหน่วง (Latency) ต่ำ 20–40 ms</li>
+                <li>ครอบคลุมมากกว่า <strong>100 ประเทศทั่วโลก</strong> รวมถึงพื้นที่ห่างไกลเช่นขั้วโลก เกาะกลางมหาสมุทร
+                </li>
+                <li>ถูกใช้งานในสถานการณ์ฉุกเฉิน เช่น ภัยพิบัติ สงคราม และพื้นที่ที่ไม่มีโครงสร้างพื้นฐาน</li>
+              </ul>
+              <div class="img-card" style="margin:0.8rem 0;">
+                <img src="images/Starlink map.jpg" alt="แผนที่ครอบคลุมของ Starlink" loading="lazy">
+                <div class="img-caption">🗺️ แผนที่การครอบคลุมของเครือข่าย Starlink ทั่วโลก</div>
+              </div>
+              <p><strong>ผลกระทบด้านดาราศาสตร์:</strong></p>
+              <ul style="padding-left:1.2rem;font-size:0.88rem;color:var(--text-mid);line-height:1.9;">
+                <li>ดาวเทียม Starlink สะท้อนแสงอาทิตย์ รบกวนการถ่ายภาพดาราศาสตร์ภาคพื้นดิน</li>
+                <li>นักดาราศาสตร์ทั่วโลกวิตกเรื่อง <strong>มลภาวะแสง (Light Pollution)</strong> ในท้องฟ้ายามค่ำคืน</li>
+                <li>SpaceX พยายามแก้ปัญหาโดยเพิ่มวัสดุลดการสะท้อนแสงในดาวเทียมรุ่นใหม่</li>
+              </ul>
+              <div class="info-box warning" style="margin-top:0.8rem;">
+                <div class="icon-label">⚠️ <span>นักดาราศาสตร์เรียกร้องให้มีกฎระเบียบระหว่างประเทศเกี่ยวกับจำนวนดาวเทียม
+                    LEO เพื่อปกป้องคุณภาพท้องฟ้ายามค่ำคืน</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="news-footer">🛰️ ดาวเทียม: 7,000+ ดวง &nbsp;|&nbsp; 🌍 ครอบคลุม 100+ ประเทศ</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 6: QUIZ ===== -->
+  <section class="section section-alt" id="quiz-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-num">6</div>
+        <h2>📝 แบบทดสอบความรู้</h2>
+        <p>ทดสอบความเข้าใจของคุณเกี่ยวกับเทคโนโลยีอวกาศและการประยุกต์ใช้ มี 2 ชุด ชุดละ 10 ข้อ</p>
+      </div>
+
+      <div class="quiz-selector">
+        <button class="quiz-set-btn active" data-set="1" onclick="initQuiz(1)">📋 ชุดที่ 1 —
+          เครื่องมือสำรวจอวกาศ</button>
+        <button class="quiz-set-btn" data-set="2" onclick="initQuiz(2)">📋 ชุดที่ 2 — ข่าวสารและการประยุกต์ใช้</button>
+      </div>
+
+      <div class="quiz-box">
+        <div id="quiz-content">
+          <div class="quiz-progress" id="quiz-progress-text">ข้อที่ 1 จาก 10</div>
+          <div class="quiz-bar-wrap">
+            <div class="quiz-bar" id="quiz-bar" style="width:0%"></div>
+          </div>
+          <div class="quiz-q-num" id="quiz-q-num">ชุดที่ 1 • ข้อ 1</div>
+          <div class="quiz-question" id="quiz-question"></div>
+          <div class="quiz-choices" id="quiz-choices"></div>
+          <div class="quiz-feedback" id="quiz-feedback"></div>
+          <div class="quiz-nav">
+            <span id="quiz-score-label" style="font-size:0.88rem;color:var(--text-light);">คะแนน: 0</span>
+            <button class="btn-quiz btn-quiz-primary" id="btn-next" onclick="nextQuestion()" disabled>ข้อถัดไป
+              →</button>
+          </div>
+        </div>
+        <div id="quiz-score-box" style="display:none;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="container">
+      <h3>🚀 เทคโนโลยีอวกาศและการประยุกต์ใช้</h3>
+      <p>วิชาวิทยาศาสตร์โลกและอวกาศ | ระดับมัธยมศึกษาปีที่ 4–6</p>
+      <hr class="footer-divider">
+      <div class="creator-badge">✍️ จัดทำโดย ครูสุวรรณษา เดชรักษา</div>
+      <p style="margin-top:1rem;font-size:0.8rem;opacity:0.7;">
+        อ้างอิง: หนังสือเรียนวิทยาศาสตร์โลกและอวกาศ ม.6 หน้า 75–98 | NASA Spinoff Database | ESA Webb | JPL Mars
+        Exploration
+      </p>
+    </div>
+  </footer>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="กลับด้านบน">▲</button>
+
+  <script src="quiz.js"></script>
+
+  <script>
+    /* ===== SCROLL SPY ===== */
+    (function () {
+      const navLinks = document.querySelectorAll('#main-nav a[href^="#"]');
+      const sections = Array.from(navLinks)
+        .map(a => document.getElementById(a.getAttribute('href').slice(1)))
+        .filter(Boolean);
+
+      let ticking = false;
+
+      function onScroll() {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+          const scrollY = window.scrollY;
+          const navHeight = document.getElementById('navbar').offsetHeight;
+          let currentId = sections[0]?.id || '';
+
+          for (const sec of sections) {
+            // ถ้า top ของ section อยู่สูงกว่าจุดตรวจ (ใต้ navbar + 80px) แสดงว่าเราผ่านจุดนั้นแล้ว
+            if (sec.offsetTop - navHeight - 80 <= scrollY) {
+              currentId = sec.id;
+            }
+          }
+
+          navLinks.forEach(a => {
+            a.classList.toggle('active', a.getAttribute('href') === '#' + currentId);
+          });
+
+          ticking = false;
+        });
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll(); // เรียกครั้งแรกเมื่อโหลดหน้า
+
+      /* Back-to-top button */
+      const btt = document.getElementById('btt');
+      window.addEventListener('scroll', () => {
+        btt.classList.toggle('show', window.scrollY > 400);
+      }, { passive: true });
+    })();
+  </script>
+</body>
+
+</html>
